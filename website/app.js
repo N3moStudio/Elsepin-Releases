@@ -23,7 +23,9 @@
     if (event.key === 'Escape' && menu?.getAttribute('aria-expanded') === 'true') closeMenu(true);
   });
   document.addEventListener('pointerdown', () => document.documentElement.classList.remove('keyboard-input'), {passive:true});
-  matchMedia('(min-width: 761px)').addEventListener('change', () => closeMenu());
+  matchMedia('(min-width: 761px)').addEventListener('change', event => {
+    if (event.matches) closeMenu();
+  });
 
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const feedback = new Map();
@@ -36,63 +38,21 @@
     feedback.set(element, animation);
     animation.onfinish = () => feedback.delete(element);
   }
-  // Ordinary page scrolling drives the map; no scroll interception or idle loop.
-  const story = $('experience');
-  const mapWrap = document.querySelector('.story-map-wrap');
-  const storyDot = document.querySelector('.story-dot');
-  const heroMap = document.querySelector('.hero-map-image');
-  const storySteps = [...document.querySelectorAll('.story-step')];
-  const states = [
-    ['A place to begin', 'Search. Select. Make it yours.'],
-    ['A route at your pace', 'A stop here. A different speed there.'],
-    ['Worth keeping', 'Save your route. Come back anytime.']
-  ];
-  let frame = 0;
-  let storyVisible = false;
-  let heroVisible = true;
-  function updateScroll() {
-    frame = 0;
-    if (document.hidden || reducedMotion.matches) return;
-    if (heroVisible && heroMap) {
-      heroMap.style.transform = `translate3d(0,${Math.min(scrollY * .12, 100)}px,0) scale(1.13) rotate(-4deg)`;
-    }
-    if (storyVisible && story) {
-      const rect = story.getBoundingClientRect();
-      const progress = Math.max(0, Math.min(1, -rect.top / Math.max(1, rect.height - innerHeight)));
-      mapWrap.style.transform = `translate3d(${-progress * 10}%,${progress * 7}%,0) scale(${1.15 - progress * .1})`;
-      storyDot.style.transform = `translate3d(${progress * 180}px,${progress < .5 ? progress * 120 : 60}px,0)`;
-      const index = storySteps.reduce((closest, step, i) => Math.abs(step.getBoundingClientRect().top) < Math.abs(storySteps[closest].getBoundingClientRect().top) ? i : closest, 0);
-      if (story.dataset.step !== String(index)) {
-        story.dataset.step = String(index);
-        $('story-state').textContent = states[index][0];
-        $('story-detail').textContent = states[index][1];
-        document.querySelector('.story-count').textContent = `0${index+1} / 03`;
-      }
-    }
-  }
-  function requestScroll() { if (!frame && !reducedMotion.matches && !document.hidden && (heroVisible || storyVisible)) frame = requestAnimationFrame(updateScroll); }
-  if (story) {
-    const observer = new IntersectionObserver(entries => {
-      for (const entry of entries) {
-        if (entry.target === story) storyVisible = entry.isIntersecting;
-        else heroVisible = entry.isIntersecting;
-      }
-      requestScroll();
+  const atlas = $('route-atlas');
+  if (atlas && window.ElsepinGlass) {
+    window.ElsepinGlass.create(atlas, {
+      background: 'city-map.svg',
+      rimWidth: 23,
+      bend: 4,
+      dispersion: 0.24,
+      zoom: 1
     });
-    observer.observe(story); observer.observe(document.querySelector('.hero'));
-    addEventListener('scroll', requestScroll, {passive:true});
-    addEventListener('resize', requestScroll, {passive:true});
-    document.addEventListener('visibilitychange', requestScroll);
   }
   reducedMotion.addEventListener('change', () => {
     if (reducedMotion.matches) {
-      cancelAnimationFrame(frame); frame = 0;
       feedback.forEach(animation => animation.cancel());
       feedback.clear();
-      if (heroMap) heroMap.style.transform = '';
-      if (mapWrap) mapWrap.style.transform = '';
-      if (storyDot) storyDot.style.transform = '';
-    } else requestScroll();
+    }
   });
 
   // One live studio moves into the native dialog, preserving state and IDs.

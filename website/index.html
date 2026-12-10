@@ -3,36 +3,111 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#0b121c">
-  <title>Elsepin — Make your next move</title>
-  <meta name="description" content="Simulate your iPhone’s location with Elsepin. Pick a pin, plan a route, set your pace, and explore eight themes in the appearance studio.">
-  <meta property="og:title" content="Elsepin — Make your next move">
-  <meta property="og:description" content="Your places. Your pace. Your palette. A location simulation app for iPhone.">
+  <meta name="theme-color" content="#070707">
+  <title>Elsepin — Free iPhone location simulator</title>
+  <meta name="description" content="Simulate an iPhone location with a pin, joystick or custom route. Elsepin is free and requires no Elsepin account. See the app and read the pairing guide.">
+  <meta property="og:title" content="Elsepin — Free iPhone location simulator">
+  <meta property="og:description" content="Hold a pin or follow a custom route. See Elsepin’s free iPhone location simulator and installation guide.">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/png" href="assets/prism.png">
   <link rel="apple-touch-icon" href="assets/prism.png">
   <link rel="preload" href="fonts/manrope.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="fonts/sora.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="styles.css">
-  <script defer src="catalog.js"></script><script defer src="app.js"></script>
+  <script defer src="liquid-glass.js"></script><script defer src="catalog.js"></script><script defer src="app.js"></script>
 </head>
 <body class="landing">
 <a tabindex="0" class="skip" href="#main">Skip to content</a>
-<header class="site-header shell glass"><a tabindex="0" class="wordmark" href="index.html" aria-label="Elsepin home"><img src="assets/prism.png" width="38" height="38" alt="">elsepin</a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu <svg class="icon" aria-hidden="true"><use href="symbols.svg#menu"/></svg></button><nav id="navigation" aria-label="Main navigation"><a tabindex="0" href="#experience">Explore</a><a tabindex="0" href="#studio">Appearance</a><a tabindex="0" href="guide.html">Get started</a><button class="nav-preview" type="button" data-open-preview>Open preview <svg class="icon" aria-hidden="true"><use href="symbols.svg#external"/></svg></button></nav></header>
+<header class="site-header shell">
+  <a tabindex="0" class="wordmark" href="index.html" aria-label="Elsepin home"><img src="assets/prism.png" width="38" height="38" alt="">elsepin</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu <svg class="icon" aria-hidden="true"><use href="symbols.svg#menu"/></svg></button>
+  <nav id="navigation" aria-label="Main navigation">
+    <a tabindex="0" href="#experience">Inside the app</a>
+    <a tabindex="0" href="#studio">Appearance</a>
+    <a tabindex="0" href="#pricing">Pricing</a>
+    <a tabindex="0" class="nav-cta" href="guide.html">Setup guide <svg class="icon" aria-hidden="true"><use href="symbols.svg#arrow"/></svg></a>
+  </nav>
+</header>
 <main id="main" tabindex="-1">
-<section class="hero" aria-labelledby="hero-title">
-  <div class="hero-map-scene" aria-hidden="true"><img class="hero-map-image" src="city-map.svg" width="1400" height="1050" alt=""><div class="map-marker hero-marker"><img src="assets/prism.png" width="72" height="72" alt=""></div></div>
-  <div class="hero-scrim" aria-hidden="true"></div>
-  <div class="shell hero-content"><h1 id="hero-title">Elsewhere.<br><span>On your terms.</span></h1><p class="lead">A different location. A route at your pace. <br>Make your next move with Elsepin for iPhone.</p><div class="actions"><button class="button pale" type="button" data-open-preview>Open preview <svg class="icon" aria-hidden="true"><use href="symbols.svg#play"/></svg></button><a tabindex="0" class="button ghost" href="guide.html">Get started <svg class="icon" aria-hidden="true"><use href="symbols.svg#arrow"/></svg></a></div><p class="small-note">Location simulation. Requires sideloading,<br>iPhone pairing, and LocalDevVPN.</p></div>
-  <div class="hero-floating glass"><span class="floating-pin"><svg class="icon" aria-hidden="true"><use href="symbols.svg#pin"/></svg></span><div><strong>Your next destination</strong><span>Wherever you choose.</span></div><svg class="icon" aria-hidden="true"><use href="symbols.svg#check"/></svg></div>
-  <div class="hero-bottom shell"><a tabindex="0" href="#experience">Take the scenic route <svg class="icon" aria-hidden="true"><use href="symbols.svg#arrow"/></svg></a><span>Illustrated map · no live session</span></div>
+<section class="hero shell" aria-labelledby="hero-title">
+  <div class="hero-intro">
+    <h1 id="hero-title">Choose your iPhone’s location.</h1>
+    <p class="lead">Drop a pin or plan a route with your own stops and speeds. Save the places you want to come back to.</p>
+  </div>
+  <div class="hero-actions">
+    <div class="actions">
+      <a tabindex="0" class="button pale" href="https://github.com/N3moStudio/Elsepin-Releases/releases/tag/v2.6.1">Get Elsepin for iPhone <svg class="icon" aria-hidden="true"><use href="symbols.svg#arrow"/></svg></a>
+      <button class="text-link hero-preview" type="button" data-open-preview>Preview the app <svg class="icon" aria-hidden="true"><use href="symbols.svg#play"/></svg></button>
+    </div>
+    <p class="hero-price">Free to use. No Elsepin account.</p>
+  </div>
+  <figure class="hero-figure">
+    <div class="atlas-stage" id="route-atlas">
+      <img class="hero-planner" src="screenshots/planner.webp" width="720" height="1420" alt="Elsepin’s route planner with a map and a list of stops.">
+      <img class="hero-capture" src="screenshots/route.webp" width="720" height="1420" fetchpriority="high" alt="A prepared route in Elsepin, with its map path and Start route control.">
+      <a tabindex="0" class="route-lens" data-glass href="screenshots/route.webp" aria-label="Enlarge the route map">
+        <svg class="icon" aria-hidden="true"><use href="symbols.svg#external"/></svg>
+      </a>
+    </div>
+  </figure>
 </section>
-<section id="experience" class="scroll-story" aria-label="Explore how Elsepin works">
-  <div class="story-visual" aria-hidden="true"><div class="story-map-wrap"><img class="story-map" src="city-map.svg" width="1400" height="1050" alt=""><div class="story-dot"></div></div><div class="story-hud glass"><svg class="icon" aria-hidden="true"><use href="symbols.svg#pin"/></svg><div><strong id="story-state">A place to begin</strong><span id="story-detail">Search. Select. Make it yours.</span></div><span class="story-count">01 / 03</span></div><span class="story-map-note">Illustration of a journey</span></div>
-  <div class="shell story-steps"><article class="story-step" data-story="0"><div><h2>Start with<br><em>a little here.</em></h2><p>Find a place. Drop a pin. Give it a name that means something to you.</p><span class="story-feature"><svg class="icon" aria-hidden="true"><use href="symbols.svg#pin"/></svg>Search, pins & named areas</span></div></article><article class="story-step" data-story="1"><div><h2>Take the<br><em>long way.</em></h2><p>Plan each stop and set the speed for each leg. Pause when you want. Keep Stop close at hand.</p><span class="story-feature"><svg class="icon" aria-hidden="true"><use href="symbols.svg#route"/></svg>Your route. Your pace.</span></div></article><article class="story-step" data-story="2"><div><h2>Keep your<br><em>kind of places.</em></h2><p>Save the route. Favorite the pin. Keep your library together, with backups you can review before importing.</p><button class="text-link" type="button" data-open-preview>Find your look <svg class="icon" aria-hidden="true"><use href="symbols.svg#arrow"/></svg></button></div></article></div>
+
+<section class="capture-section shell section-space" id="experience" aria-labelledby="capture-title">
+  <div class="section-intro">
+    <h2 id="capture-title">Inside Elsepin</h2>
+    <p>Keep your favorite places together and choose the stops on your next route.</p>
+  </div>
+  <div class="capture-grid">
+    <figure class="capture-tile library-tile">
+      <a tabindex="0" class="capture-link" href="screenshots/library.webp" aria-label="View the saved places library">
+        <img src="screenshots/library.webp" loading="lazy" decoding="async" width="720" height="1420" alt="The Favorites collection in Elsepin’s Library shows the saved Riverside Park pin.">
+        <span class="enlarge"><svg class="icon" aria-hidden="true"><use href="symbols.svg#external"/></svg></span>
+      </a>
+      <figcaption><h3>Keep your places together</h3><p>Find favorite pins and saved routes in your library, ready for the next trip.</p></figcaption>
+    </figure>
+    <figure class="capture-tile planner-tile">
+      <a tabindex="0" class="capture-link" href="screenshots/planner.webp" aria-label="View the full route planner screenshot">
+        <img src="screenshots/planner.webp" loading="lazy" decoding="async" width="720" height="1420" alt="A route in Elsepin’s planner with a map and the stops listed below it.">
+        <span class="enlarge"><svg class="icon" aria-hidden="true"><use href="symbols.svg#external"/></svg></span>
+      </a>
+      <figcaption><h3>Plan each leg</h3><p>Arrange your stops and choose a pace for each leg before starting on the map.</p></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="pricing-section" id="pricing" aria-labelledby="pricing-title">
+  <div class="shell">
+    <div class="section-intro">
+      <h2 id="pricing-title">Compare iPhone location tools.</h2>
+      <p>Elsepin includes its full set of tools for free. Here’s how it compares with two plans for iPhone.</p>
+    </div>
+    <dl class="price-cards">
+      <div class="price-card">
+        <dt>iMyFone AnyTo</dt>
+        <dd class="plan-cost">$39.99 <span>/ 3 months</span></dd>
+        <dd>SVIP for one iPhone, with desktop tools.</dd>
+        <dd><ul><li>Saved places</li><li>Multi-stop routes</li><li>GPX import</li></ul></dd>
+        <dd><a tabindex="0" href="https://anyto.imyfone.com/buy/">View AnyTo plans <svg class="icon" aria-hidden="true"><use href="symbols.svg#external"/></svg></a></dd>
+      </div>
+      <div class="price-card featured">
+        <dt>Elsepin</dt>
+        <dd class="plan-cost">Free</dd>
+        <dd>Full app for iPhone.</dd>
+        <dd><ul><li>Saved places and routes</li><li>Route planner and GPX import</li><li>Joystick controls</li><li>Home Screen shortcuts</li><li>Live Activities and library backups</li></ul></dd>
+      </div>
+      <div class="price-card">
+        <dt>Tenorshare iAnyGo</dt>
+        <dd class="plan-cost">$39.99 <span>/ 3 months</span></dd>
+        <dd>iOS app license for one device.</dd>
+        <dd><ul><li>Location changes</li><li>Route planner</li><li>Joystick controls</li></ul></dd>
+        <dd><a tabindex="0" href="https://www.tenorshare.com/purchase/buy-ianygo-ios-app.html">View iAnyGo plans <svg class="icon" aria-hidden="true"><use href="symbols.svg#external"/></svg></a></dd>
+      </div>
+    </dl>
+    <p class="plan-source">Selected US plans in USD, checked <time datetime="2026-12-10">December 10, 2026</time>. Taxes may apply. Elsepin requires sideloading. Third-party signing costs vary.</p>
+  </div>
 </section>
   <section class="studio-section section-space" id="studio" aria-labelledby="studio-title">
-    <div class="shell studio-heading"><h2 id="studio-title">Same app.<br><em>Every shade of you.</em></h2><p>Eight themes. Thirteen icons.<br>Try a look, then make it your own in Elsepin.</p></div>
+    <div class="shell studio-heading"><h2 id="studio-title">Try the<br><em>appearance studio.</em></h2><p>See how eight native palettes and thirteen app icons look in an interactive illustration.</p></div>
     <div id="studio-slot" class="shell"><div id="studio-body" class="studio">
       <div class="studio-controls">
         <h3>Choose a theme</h3>
@@ -83,7 +158,7 @@
           </section>
           <div class="phone-tabs" role="group" aria-label="Preview screen"><button type="button" data-screen="map" aria-pressed="true" disabled><svg class="icon" aria-hidden="true"><use href="symbols.svg#map"/></svg>Map</button><button type="button" data-screen="library" aria-pressed="false" disabled><svg class="icon" aria-hidden="true"><use href="symbols.svg#library"/></svg>Library</button><button type="button" data-screen="settings" aria-pressed="false" disabled><svg class="icon" aria-hidden="true"><use href="symbols.svg#settings"/></svg>Settings</button></div>
         </div>
-        <p class="preview-caption">Interactive illustration of the 2.6.1 development design. Actual maps and system controls differ. This page never changes your location.</p>
+        <p class="preview-caption">Interactive appearance preview. Your iPhone’s location stays unchanged.</p>
       </div>
     </div>
     </div>
@@ -92,11 +167,11 @@
   </section>
 
   <section id="setup" class="setup-section section-space" aria-labelledby="setup-title"><div class="shell setup">
-    <div><h2 id="setup-title">Ready for<br><em>somewhere else?</em></h2><p>Elsepin connects to your iPhone through a local developer tunnel. Give setup a moment before you go anywhere.</p><a tabindex="0" class="button pale" href="guide.html">Follow the setup guide <svg class="icon" aria-hidden="true"><use href="symbols.svg#arrow"/></svg></a><div class="release-note"><a tabindex="0" href="https://github.com/N3moStudio/Elsepin-Releases/releases/tag/v2.6.1">Public release 2.6.1 <svg class="icon" aria-hidden="true"><use href="symbols.svg#external"/></svg></a><p>See the release notes for the latest routes, map and library improvements.</p></div></div>
+    <div><h2 id="setup-title">Set up<br><em>your iPhone.</em></h2><p>Install a signed copy of Elsepin, pair your iPhone and connect the local developer tunnel. The guide walks through each step.</p><a tabindex="0" class="button pale" href="guide.html">Follow the setup guide <svg class="icon" aria-hidden="true"><use href="symbols.svg#arrow"/></svg></a><div class="release-note"><a tabindex="0" href="https://github.com/N3moStudio/Elsepin-Releases/releases/tag/v2.6.1">Public release 2.6.1 <svg class="icon" aria-hidden="true"><use href="symbols.svg#external"/></svg></a><p>See the release notes for the latest routes, map and library improvements.</p></div></div>
     <ol class="setup-steps"><li><span>1</span><div><h3>Install Elsepin.</h3><p>Use the official release and your preferred signing setup. Back up an existing installation before replacing it.</p></div></li><li><span>2</span><div><h3>Pair and connect.</h3><p>Connect LocalDevVPN, follow the in-app pairing checklist, then check the connection.</p></div></li><li><span>3</span><div><h3>Choose a place.</h3><p>Review a pin or route and start when you’re ready. Keep the tunnel connected while using the session controls.</p></div></li></ol>
   </div></section>
 
-  <section class="faq shell section-space" id="faq" aria-labelledby="faq-title"><div><h2 id="faq-title">A few things<br><em>worth knowing.</em></h2><p>The useful things to know before you begin.</p></div><div>
+  <section class="faq shell section-space" id="faq" aria-labelledby="faq-title"><div><h2 id="faq-title">Questions<br><em>about Elsepin</em></h2></div><div>
     <details><summary>Does this website change my location?</summary><p>No. The map and session buttons are an illustration. The site does not request your location, connect to your iPhone, or start a real session.</p></details>
     <details><summary>What do I need to use the app?</summary><p>An iPhone with a compatible signed installation, LocalDevVPN, and a valid pairing. Signing permissions and iOS behavior matter; a downloaded IPA alone is not a complete setup. Follow the <a tabindex="0" href="guide.html">setup guide</a> and the release’s requirements.</p></details>
     <details><summary>Does “update sent” mean every app has updated?</summary><p>No. Session status describes Elsepin’s own connection and updates. Another app may still show an older location. Optional provider checks show a reported location and its age; they do not guarantee a fresh update. Find My Devices and Find My People are different, and People support is not a promised working feature.</p></details>
@@ -106,7 +181,7 @@
     <details><summary>What does the website store?</summary><p>Preview choices stay in page memory and reset on reload. The site code has no analytics, account forms, or location requests. Hosting providers may retain normal request logs. <a tabindex="0" href="privacy.html">Read the website privacy note.</a></p></details>
   </div></section>
 </main>
-<footer class="site-footer shell"><div><a tabindex="0" class="wordmark" href="index.html"><img src="assets/prism.png" width="38" height="38" alt="">elsepin</a><p>A little elsewhere.<br>A little more you.</p></div><nav aria-label="Footer"><a tabindex="0" href="guide.html">Setup guide</a><a tabindex="0" href="privacy.html">Website privacy</a><a tabindex="0" href="licenses.txt">Licenses & credits</a></nav><small>© 2026 Elsepin. Independent software; not affiliated with Apple or Life360.</small></footer>
+<footer class="site-footer shell"><div><a tabindex="0" class="wordmark" href="index.html"><img src="assets/prism.png" width="38" height="38" alt="">elsepin</a><p>Location simulation for iPhone.</p></div><nav aria-label="Footer"><a tabindex="0" href="guide.html">Setup guide</a><a tabindex="0" href="privacy.html">Website privacy</a><a tabindex="0" href="licenses.txt">Licenses & credits</a></nav><small>© 2026 Elsepin. Independent software; not affiliated with Apple or Life360.</small></footer>
 <dialog id="preview-dialog" aria-labelledby="preview-title"><div class="dialog-top"><div><h2 id="preview-title">Make Elsepin yours</h2><p>Interactive illustration. Your real location never changes.</p></div><button id="close-preview" type="button" aria-label="Close preview"><svg class="icon" aria-hidden="true"><use href="symbols.svg#close"/></svg></button></div><div id="dialog-body"></div><button class="dialog-close-bottom" type="button">Close preview</button></dialog>
 </body>
 </html>
