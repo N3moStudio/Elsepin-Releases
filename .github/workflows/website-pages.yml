@@ -1,0 +1,77 @@
+name: Publish the Elsepin website on GitHub Pages
+on:
+  push:
+    branches: [main]
+    paths: ['website/**', '.github/workflows/website-pages.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: elsepin-website-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    outputs:
+      enabled: ${{ steps.availability.outputs.enabled }}
+    steps:
+      - name: Check whether GitHub Pages is enabled
+        id: availability
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          enabled=$(gh api "repos/$GITHUB_REPOSITORY" --jq .has_pages)
+          echo "enabled=$enabled" >> "$GITHUB_OUTPUT"
+          if [ "$enabled" != true ]; then
+            echo "To enable this mirror, choose Settings → Pages → GitHub Actions and run this workflow." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - if: steps.availability.outputs.enabled == 'true'
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - if: steps.availability.outputs.enabled == 'true'
+        id: pages
+        uses: actions/configure-pages@v5
+      - name: Prepare the public website for its GitHub project URL
+        if: steps.availability.outputs.enabled == 'true'
+        env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: |
+          python3 - <<'PYTHON'
+          from pathlib import Path
+          import os
+          site = Path('website')
+          for name in ('index.html', 'guide.html', 'privacy.html'):
+              page = site / name
+              location = 'https://elsepin.onrender.com/' + ('' if name == 'index.html' else name)
+              text = page.read_text()
+              page.write_text(text.replace('</head>', f'<link rel="canonical" href="{location}"></head>', 1))
+          page = site / '404.html'
+          prefix = os.environ['BASE_PATH'].rstrip('/')
+          page.write_text(page.read_text().replace('href="/', f'href="{prefix}/').replace('src="/', f'src="{prefix}/'))
+          PYTHON
+      - if: steps.availability.outputs.enabled == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: website
+  deploy:
+    if: needs.build.outputs.enabled == 'true'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Publish the website
+        id: publish
+        uses: actions/deploy-pages@v4
