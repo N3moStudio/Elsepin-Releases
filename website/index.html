@@ -43,11 +43,15 @@
   </div>
   <figure class="hero-figure">
     <div class="atlas-stage" id="route-atlas">
-      <img class="hero-planner" src="screenshots/planner.webp" width="720" height="1420" alt="Elsepin’s route planner with a map and a list of stops.">
-      <img class="hero-capture" src="screenshots/route.webp" width="720" height="1420" fetchpriority="high" alt="A prepared route in Elsepin, with its map path and Start route control.">
-      <a tabindex="0" class="route-lens" data-glass href="screenshots/route.webp" aria-label="Enlarge the route map">
-        <svg class="icon" aria-hidden="true"><use href="symbols.svg#external"/></svg>
-      </a>
+      <details class="photo-viewer hero-photo" name="product-photos">
+        <summary class="photo-toggle hero-photo-toggle">
+          <img class="hero-planner" src="screenshots/planner.webp" width="720" height="1420" alt="">
+          <img class="hero-capture" src="screenshots/route.webp" width="720" height="1420" fetchpriority="high" alt="">
+          <span class="route-lens" data-glass><svg class="icon" aria-hidden="true"><use href="symbols.svg#search"/></svg><span class="sr-only">View route map photo</span></span>
+          <span class="photo-bar"><span>Route map</span><span class="photo-close"><svg class="icon" aria-hidden="true"><use href="symbols.svg#close"/></svg> Close preview</span></span>
+        </summary>
+        <div class="photo-scroll" tabindex="0" role="region" aria-label="Enlarged screenshot"><img src="screenshots/route.webp" width="720" height="1420" loading="lazy" decoding="async" alt="A prepared route on the Elsepin map with the Start route control."></div>
+      </details>
     </div>
   </figure>
 </section>
@@ -59,17 +63,25 @@
   </div>
   <div class="capture-grid">
     <figure class="capture-tile library-tile">
-      <a tabindex="0" class="capture-link" href="screenshots/library.webp" aria-label="View the saved places library">
-        <img src="screenshots/library.webp" loading="lazy" decoding="async" width="720" height="1420" alt="The Favorites collection in Elsepin’s Library shows the saved Riverside Park pin.">
-        <span class="enlarge"><svg class="icon" aria-hidden="true"><use href="symbols.svg#external"/></svg></span>
-      </a>
+      <details class="photo-viewer capture-photo" name="product-photos">
+        <summary class="photo-toggle capture-link">
+          <img src="screenshots/library.webp" loading="lazy" decoding="async" width="720" height="1420" alt="">
+          <span class="photo-open"><svg class="icon" aria-hidden="true"><use href="symbols.svg#search"/></svg> View photo<span class="sr-only"> of Library</span></span>
+          <span class="photo-bar"><span>Library</span><span class="photo-close"><svg class="icon" aria-hidden="true"><use href="symbols.svg#close"/></svg> Close preview</span></span>
+        </summary>
+        <div class="photo-scroll" tabindex="0" role="region" aria-label="Enlarged screenshot"><img src="screenshots/library.webp" width="720" height="1420" loading="lazy" decoding="async" alt="The Favorites collection in Elsepin’s Library, with saved places and a route."></div>
+      </details>
       <figcaption><h3>Keep your places together</h3><p>Find favorite pins and saved routes in your library, ready for the next trip.</p></figcaption>
     </figure>
     <figure class="capture-tile planner-tile">
-      <a tabindex="0" class="capture-link" href="screenshots/planner.webp" aria-label="View the full route planner screenshot">
-        <img src="screenshots/planner.webp" loading="lazy" decoding="async" width="720" height="1420" alt="A route in Elsepin’s planner with a map and the stops listed below it.">
-        <span class="enlarge"><svg class="icon" aria-hidden="true"><use href="symbols.svg#external"/></svg></span>
-      </a>
+      <details class="photo-viewer capture-photo" name="product-photos">
+        <summary class="photo-toggle capture-link">
+          <img src="screenshots/planner.webp" loading="lazy" decoding="async" width="720" height="1420" alt="">
+          <span class="photo-open"><svg class="icon" aria-hidden="true"><use href="symbols.svg#search"/></svg> View photo<span class="sr-only"> of Route planner</span></span>
+          <span class="photo-bar"><span>Route planner</span><span class="photo-close"><svg class="icon" aria-hidden="true"><use href="symbols.svg#close"/></svg> Close preview</span></span>
+        </summary>
+        <div class="photo-scroll" tabindex="0" role="region" aria-label="Enlarged screenshot"><img src="screenshots/planner.webp" width="720" height="1420" loading="lazy" decoding="async" alt="The route planner in Elsepin, with a map preview and the list of stops."></div>
+      </details>
       <figcaption><h3>Plan each leg</h3><p>Arrange your stops and choose a pace for each leg before starting on the map.</p></figcaption>
     </figure>
   </div>
@@ -79,31 +91,89 @@
   <div class="shell">
     <div class="section-intro">
       <h2 id="pricing-title">Compare iPhone location tools.</h2>
-      <p>Elsepin includes its full set of tools for free. Here’s how it compares with two plans for iPhone.</p>
+      <p>All three apps let you change location from your iPhone after setup. Compare the cost, route tools and what comes with free access.</p>
     </div>
-    <dl class="price-cards">
-      <div class="price-card">
-        <dt>iMyFone AnyTo</dt>
-        <dd class="plan-cost">$39.99 <span>/ 3 months</span></dd>
-        <dd>SVIP for one iPhone, with desktop tools.</dd>
-        <dd><ul><li>Saved places</li><li>Multi-stop routes</li><li>GPX import</li></ul></dd>
-        <dd><a tabindex="0" href="https://anyto.imyfone.com/buy/">View AnyTo plans <svg class="icon" aria-hidden="true"><use href="symbols.svg#external"/></svg></a></dd>
-      </div>
-      <div class="price-card featured">
-        <dt>Elsepin</dt>
-        <dd class="plan-cost">Free</dd>
-        <dd>Full app for iPhone.</dd>
-        <dd><ul><li>Saved places and routes</li><li>Route planner and GPX import</li><li>Joystick controls</li><li>Home Screen shortcuts</li><li>Live Activities and library backups</li></ul></dd>
-      </div>
-      <div class="price-card">
-        <dt>Tenorshare iAnyGo</dt>
-        <dd class="plan-cost">$39.99 <span>/ 3 months</span></dd>
-        <dd>iOS app license for one device.</dd>
-        <dd><ul><li>Location changes</li><li>Route planner</li><li>Joystick controls</li></ul></dd>
-        <dd><a tabindex="0" href="https://www.tenorshare.com/purchase/buy-ianygo-ios-app.html">View iAnyGo plans <svg class="icon" aria-hidden="true"><use href="symbols.svg#external"/></svg></a></dd>
-      </div>
-    </dl>
-    <p class="plan-source">Selected US plans in USD, checked <time datetime="2026-12-10">December 10, 2026</time>. Taxes may apply. Elsepin requires sideloading. Third-party signing costs vary.</p>
+    <div class="comparison-frame">
+      <table class="comparison-table" role="table" aria-labelledby="pricing-title">
+        <thead role="rowgroup">
+          <tr role="row">
+            <th role="columnheader" scope="col">Feature</th>
+            <th role="columnheader" scope="col">Vanish Mobile</th>
+            <th role="columnheader" scope="col">Elsepin</th>
+            <th role="columnheader" scope="col">GeoPort for iOS</th>
+          </tr>
+        </thead>
+        <tbody role="rowgroup">
+          <tr role="row">
+            <th role="rowheader" scope="row">Price</th>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">Vanish Mobile</span><span><strong class="price">$74.99/year</strong><span class="plan-period">Mobile annual plan</span></span></td>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">Elsepin</span><span><strong class="price">$0</strong><span class="plan-period">Full app</span></span></td>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">GeoPort for iOS</span><span><strong class="price">$14.99 / 12 months</strong><span class="plan-period">Optional PRO pass for up to two personal devices. Free tier available.</span></span></td>
+          </tr>
+          <tr role="row">
+            <th role="rowheader" scope="row">Free access</th>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">Vanish Mobile</span><span>Limited test drive</span></td>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">Elsepin</span><span>All features, no daily change limit</span></td>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">GeoPort for iOS</span><span>Five teleports per day and timed sessions</span></td>
+          </tr>
+          <tr role="row">
+            <th role="rowheader" scope="row">Initial setup</th>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">Vanish Mobile</span><span>Mobile guide uses a Mac or PC</span></td>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">Elsepin</span><span>Sideload, then pair on iOS 27+ or import a computer-generated pairing file</span></td>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">GeoPort for iOS</span><span>Pair directly on iOS 27+ or use the desktop setup</span></td>
+          </tr>
+          <tr role="row">
+            <th role="rowheader" scope="row">Daily controls</th>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">Vanish Mobile</span><span>On iPhone after setup</span></td>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">Elsepin</span><span>On iPhone after setup</span></td>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">GeoPort for iOS</span><span>On iPhone after setup</span></td>
+          </tr>
+          <tr role="row">
+            <th role="rowheader" scope="row">Saved places</th>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">Vanish Mobile</span><span>Bookmarks and location history</span></td>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">Elsepin</span><span>Named pins, favorites and folders</span></td>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">GeoPort for iOS</span><span>Saved places and routes</span></td>
+          </tr>
+          <tr role="row">
+            <th role="rowheader" scope="row">Route planning</th>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">Vanish Mobile</span><span>Routes that follow real roads</span></td>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">Elsepin</span><span>Multi-stop routes and hand-drawn paths</span></td>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">GeoPort for iOS</span><span>Multi-stop street routes</span></td>
+          </tr>
+          <tr role="row">
+            <th role="rowheader" scope="row">Import GPX routes</th>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">Vanish Mobile</span><span>Unavailable</span></td>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">Elsepin</span><span>Included</span></td>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">GeoPort for iOS</span><span>Included</span></td>
+          </tr>
+          <tr role="row">
+            <th role="rowheader" scope="row">Manual movement</th>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">Vanish Mobile</span><span>Joystick unavailable</span></td>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">Elsepin</span><span>On-screen joystick</span></td>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">GeoPort for iOS</span><span>Directional pad</span></td>
+          </tr>
+          <tr role="row">
+            <th role="rowheader" scope="row">Home Screen place shortcuts</th>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">Vanish Mobile</span><span>Unlisted</span></td>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">Elsepin</span><span>Saved-place widgets with a compatible installation</span></td>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">GeoPort for iOS</span><span>Unlisted</span></td>
+          </tr>
+          <tr role="row">
+            <th role="rowheader" scope="row">Lock Screen trip progress</th>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">Vanish Mobile</span><span>Unlisted</span></td>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">Elsepin</span><span>Live Activity with a compatible installation</span></td>
+            <td role="cell"><span class="mobile-vendor" aria-hidden="true">GeoPort for iOS</span><span>Unlisted</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="comparison-note">US prices in USD checked <time datetime="2026-12-10">December 10, 2026</time>. “Unlisted” means the publisher’s linked pages leave the feature unspecified. Elsepin requires sideloading. Third-party signing costs vary.</p>
+    <ul class="comparison-sources" aria-label="Publisher sources">
+      <li><a href="https://getvanish.app/mobile">Vanish plans <svg class="icon" aria-hidden="true"><use href="symbols.svg#external"/></svg></a></li>
+      <li><a href="https://getvanish.app/iphone-location-spoofer-without-computer">Vanish setup <svg class="icon" aria-hidden="true"><use href="symbols.svg#external"/></svg></a></li>
+      <li><a href="https://getvanish.app/vanish-vs-imyfone">Vanish features <svg class="icon" aria-hidden="true"><use href="symbols.svg#external"/></svg></a></li>
+      <li><a href="https://geoport.me/ios.html">GeoPort for iOS <svg class="icon" aria-hidden="true"><use href="symbols.svg#external"/></svg></a></li>
+    </ul>
   </div>
 </section>
   <section class="studio-section section-space" id="studio" aria-labelledby="studio-title">
@@ -113,7 +183,7 @@
         <h3>Choose a theme</h3>
         <div id="themes" class="theme-choices" role="group" aria-label="Preview theme"></div>
         <div class="theme-description"><div><h4 id="theme-name">Bloom</h4><div id="swatches" class="swatches" aria-hidden="true"></div></div><p id="theme-detail">Petal pink and berry. The app’s default, with a softer side.</p></div>
-        <div class="preview-options"><label for="surface">Surfaces</label><select id="surface" disabled><option value="solid">Solid</option><option value="glass">Glass</option></select></div>
+        <div class="preview-options"><label for="surface">Surfaces</label><select id="surface" disabled><option value="solid">Solid</option><option value="glass">Liquid Glass</option></select></div>
         <div class="preview-options"><label for="mode">Device appearance</label><select id="mode" aria-describedby="mode-help" disabled><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></div>
         <p id="mode-help" class="control-help">Bloom uses light appearance. Choose Glacier to preview your device’s light and dark settings.</p>
         <div class="icon-section"><h3>Choose an icon</h3><p>Independent of your theme. Original artwork, from the app’s collection.</p><div id="icons" class="icon-choices" role="group" aria-label="Preview app icon"></div><p id="selected-icon-label">Prism Jumpgate</p></div>
@@ -125,38 +195,61 @@
         <div id="phone" class="phone" data-screen="map">
           <div class="phone-status" aria-hidden="true"><b>9:41</b><i></i><svg viewBox="0 0 42 16"><path d="M1 12V9m4 3V6m4 6V3" stroke="currentColor" stroke-width="3"/><rect x="21" y="3" width="16" height="10" rx="2" fill="none" stroke="currentColor"/><path d="M24 6h10v4H24zM39 6v4" stroke="currentColor"/></svg></div>
           <section class="phone-screen map-screen" id="screen-map" aria-label="Map illustration">
-            <div class="phone-search"><svg class="icon" aria-hidden="true"><use href="symbols.svg#search"/></svg><span>Where do you want to go?</span></div>
+            <div class="phone-search studio-material"><svg class="icon" aria-hidden="true"><use href="symbols.svg#search"/></svg><span>Where do you want to go?</span></div>
 <div class="demo-map">
-<svg class="map-art" viewBox="0 0 340 310" aria-hidden="true">
- <rect width="340" height="310" fill="var(--canvas)"/>
- <g fill="var(--road)" opacity=".48"><rect x="10" y="12" width="31" height="27" rx="3"/><rect x="52" y="12" width="31" height="27" rx="3"/><rect x="94" y="12" width="31" height="27" rx="3"/><rect x="136" y="12" width="31" height="27" rx="3"/><rect x="178" y="12" width="31" height="27" rx="3"/><rect x="220" y="12" width="31" height="27" rx="3"/><rect x="262" y="12" width="31" height="27" rx="3"/><rect x="304" y="12" width="31" height="27" rx="3"/><rect x="10" y="50" width="31" height="27" rx="3"/><rect x="52" y="50" width="31" height="27" rx="3"/><rect x="94" y="50" width="31" height="27" rx="3"/><rect x="220" y="50" width="31" height="27" rx="3"/><rect x="262" y="50" width="31" height="27" rx="3"/><rect x="304" y="50" width="31" height="27" rx="3"/><rect x="10" y="88" width="31" height="27" rx="3"/><rect x="52" y="88" width="31" height="27" rx="3"/><rect x="94" y="88" width="31" height="27" rx="3"/><rect x="220" y="88" width="31" height="27" rx="3"/><rect x="262" y="88" width="31" height="27" rx="3"/><rect x="304" y="88" width="31" height="27" rx="3"/><rect x="10" y="126" width="31" height="27" rx="3"/><rect x="52" y="126" width="31" height="27" rx="3"/><rect x="94" y="126" width="31" height="27" rx="3"/><rect x="220" y="126" width="31" height="27" rx="3"/><rect x="262" y="126" width="31" height="27" rx="3"/><rect x="304" y="126" width="31" height="27" rx="3"/><rect x="10" y="164" width="31" height="27" rx="3"/><rect x="52" y="164" width="31" height="27" rx="3"/><rect x="94" y="164" width="31" height="27" rx="3"/><rect x="220" y="164" width="31" height="27" rx="3"/><rect x="262" y="164" width="31" height="27" rx="3"/><rect x="304" y="164" width="31" height="27" rx="3"/><rect x="10" y="202" width="31" height="27" rx="3"/><rect x="52" y="202" width="31" height="27" rx="3"/><rect x="94" y="202" width="31" height="27" rx="3"/><rect x="136" y="202" width="31" height="27" rx="3"/><rect x="178" y="202" width="31" height="27" rx="3"/><rect x="220" y="202" width="31" height="27" rx="3"/><rect x="262" y="202" width="31" height="27" rx="3"/><rect x="304" y="202" width="31" height="27" rx="3"/><rect x="10" y="240" width="31" height="27" rx="3"/><rect x="52" y="240" width="31" height="27" rx="3"/><rect x="94" y="240" width="31" height="27" rx="3"/><rect x="136" y="240" width="31" height="27" rx="3"/><rect x="178" y="240" width="31" height="27" rx="3"/><rect x="220" y="240" width="31" height="27" rx="3"/><rect x="262" y="240" width="31" height="27" rx="3"/><rect x="304" y="240" width="31" height="27" rx="3"/></g>
- <path d="M0 271Q87 230 149 272T340 253V310H0Z" fill="var(--water)"/>
- <rect x="99" y="25" width="105" height="156" rx="16" fill="var(--park)"/>
- <path d="M113 42q64 15 70 43t-28 69q-40-8-40-35t45-57" fill="none" stroke="var(--surface)" stroke-width="3"/>
- <ellipse cx="164" cy="101" rx="17" ry="29" fill="var(--water)"/>
- <g fill="none" stroke="var(--surface)" stroke-width="5"><path d="M0 45H99M204 45H340M0 83H99M204 83H340M0 121H99M204 121H340M0 159H99M204 159H340M0 197H340M0 235H340M48 0V267M90 0V256M216 0V285M258 0V282M300 0V270"/><path d="m-10 158 350 100" stroke-width="9"/></g>
- <g fill="var(--muted)" font-family="Manrope,sans-serif" font-size="9" font-weight="600"><text x="115" y="161">THE GARDENS</text><text x="238" y="218">WATERFRONT</text><text x="19" y="35">WEST END</text></g>
- <path id="preview-route" d="M64 186h152v-67h25" fill="none" stroke="var(--accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
- <circle class="demo-dot" cx="64" cy="186" r="6" fill="var(--accent)" stroke="var(--surface)" stroke-width="3"/>
+<svg class="map-art" viewBox="0 0 340 710" preserveAspectRatio="none" aria-hidden="true">
+ <defs><pattern id="studio-blocks" width="42" height="38" patternUnits="userSpaceOnUse"><rect width="42" height="38" fill="var(--surface)"/><rect x="3" y="3" width="36" height="32" rx="3" fill="var(--road)"/><path d="M8 8h16v8H8zm16 12h10v9H24z" fill="var(--canvas)" opacity=".85"/></pattern></defs>
+ <rect width="340" height="710" fill="url(#studio-blocks)"/>
+ <g fill="var(--park)">
+   <path d="M-8 99V24l63-31h43L76 54Z"/>
+   <path d="M247 431q71-24 119-42v151q-10 63-75 67l-74-36z"/>
+   <rect x="97" y="182" width="106" height="156" rx="14"/>
+ </g>
+ <g fill="none" stroke="var(--surface)" stroke-width="4"><path d="m-16 120 364-162M-20 379l380 105M6 649l333-220" stroke-width="12"/><path d="M113 198q64 15 70 43t-28 69q-40-8-40-35t45-57"/></g>
+ <ellipse cx="165" cy="258" rx="17" ry="29" fill="var(--water)"/>
+ <path d="M-16 524Q68 470 133 512t144 22q44-16 81-42v94q-77 83-151 55t-113-33q-75 1-110 57Z" fill="var(--water)"/>
+ <g fill="none" stroke="var(--road)" stroke-width="12"><path d="m43 513 42 114m126-101 32 122"/></g>
+ <g fill="none" stroke="var(--surface)" stroke-width="7"><path d="m43 513 42 114m126-101 32 122"/></g>
+ <g fill="var(--muted)" font-family="system-ui,sans-serif" font-size="8" font-weight="600" letter-spacing="1"><text x="105" y="319">THE GARDENS</text><text x="221" y="412">WATERFRONT</text><text x="18" y="170">WEST END</text></g>
+ <g transform="translate(0 158)">
+   <path id="preview-route" d="M64 186h152v-67h25" fill="none" stroke="var(--accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+   <circle class="demo-dot" cx="64" cy="186" r="6" fill="var(--accent)" stroke="var(--surface)" stroke-width="3"/>
+ </g>
 </svg>
 <button class="demo-place waterfront" type="button" data-place="waterfront" aria-label="Select Waterfront" aria-pressed="true" disabled><svg class="icon" aria-hidden="true"><use href="symbols.svg#pin"/></svg></button>
 <button class="demo-place gardens" type="button" data-place="gardens" aria-label="Select Garden Gate" aria-pressed="false" disabled><svg class="icon" aria-hidden="true"><use href="symbols.svg#pin"/></svg></button>
 <button class="demo-place riverside" type="button" data-place="riverside" aria-label="Select Riverside" aria-pressed="false" disabled><svg class="icon" aria-hidden="true"><use href="symbols.svg#pin"/></svg></button>
 </div>
-            <div class="phone-tray"><div class="tray-title"><h4 id="tray-title">Waterfront</h4><svg class="icon" aria-hidden="true"><use href="symbols.svg#pin"/></svg></div><p id="demo-status">Pin selected · illustration only</p><button id="demo-teleport" type="button" disabled><svg class="icon" aria-hidden="true"><use href="symbols.svg#play"/></svg><span>Preview teleport</span></button></div>
+            <div class="phone-tray studio-material"><div class="tray-title"><h4 id="tray-title">Waterfront</h4><svg class="icon" aria-hidden="true"><use href="symbols.svg#pin"/></svg></div><p id="demo-status">Pin selected · illustration only</p><button id="demo-teleport" type="button" disabled><svg class="icon" aria-hidden="true"><use href="symbols.svg#play"/></svg><span>Preview teleport</span></button></div>
           </section>
           <section class="phone-screen library-screen" id="screen-library" aria-label="Library illustration" hidden>
-            <h4>Library</h4><p class="phone-subtitle">A few places to come back to.</p>
-            <div class="phone-list-item"><svg class="icon" aria-hidden="true"><use href="symbols.svg#pin"/></svg><div><b>Waterfront</b><small>Favorite pin</small></div><svg class="icon" aria-hidden="true"><use href="symbols.svg#star"/></svg></div>
-            <div class="phone-list-item"><svg class="icon" aria-hidden="true"><use href="symbols.svg#route"/></svg><div><b>Garden loop</b><small>Saved route</small></div></div>
-            <div class="phone-list-item"><svg class="icon" aria-hidden="true"><use href="symbols.svg#area"/></svg><div><b>Riverside</b><small>Named area</small></div></div>
+            <h4>Library</h4>
+            <div class="studio-collections studio-material" role="group" aria-label="Preview library collections">
+              <button type="button" data-collection="favorites" aria-pressed="true" disabled><svg class="icon" aria-hidden="true"><use href="symbols.svg#star"/></svg>Favorites <small>2</small></button>
+              <button type="button" data-collection="pins" aria-pressed="false" disabled><svg class="icon" aria-hidden="true"><use href="symbols.svg#pin"/></svg>Pins <small>2</small></button>
+              <button type="button" data-collection="routes" aria-pressed="false" disabled><svg class="icon" aria-hidden="true"><use href="symbols.svg#route"/></svg>Routes <small>1</small></button>
+              <button type="button" data-collection="areas" aria-pressed="false" disabled><svg class="icon" aria-hidden="true"><use href="symbols.svg#area"/></svg>Areas <small>1</small></button>
+            </div>
+            <div class="studio-library-items">
+              <div class="phone-list-item" data-item="pins" data-favorite><svg class="icon" aria-hidden="true"><use href="symbols.svg#pin"/></svg><div><b>Waterfront</b><small>Favorite pin</small></div><svg class="icon" aria-hidden="true"><use href="symbols.svg#star"/></svg></div>
+              <div class="phone-list-item" data-item="pins" hidden><svg class="icon" aria-hidden="true"><use href="symbols.svg#pin"/></svg><div><b>Garden Gate</b><small>Saved pin</small></div></div>
+              <div class="phone-list-item" data-item="routes" data-favorite><svg class="icon" aria-hidden="true"><use href="symbols.svg#route"/></svg><div><b>Garden loop</b><small>Favorite route</small></div><svg class="icon" aria-hidden="true"><use href="symbols.svg#star"/></svg></div>
+              <div class="phone-list-item" data-item="areas" hidden><svg class="icon" aria-hidden="true"><use href="symbols.svg#area"/></svg><div><b>Riverside</b><small>Named area</small></div></div>
+            </div>
             <p class="phone-footnote">Example places for this preview.</p>
           </section>
           <section class="phone-screen settings-screen" id="screen-settings" aria-label="Settings illustration" hidden>
-            <h4>Settings</h4><div class="phone-identity"><img id="phone-icon" src="assets/prism.png" alt="" width="48" height="48"><div><b>Appearance</b><small id="settings-theme">Bloom · Solid</small></div></div>
-            <div class="phone-setting">App icon <svg class="icon" aria-hidden="true"><use href="symbols.svg#arrow"/></svg></div><div class="phone-setting">Live Activities <svg class="icon" aria-hidden="true"><use href="symbols.svg#arrow"/></svg></div><div class="phone-setting">Notifications <svg class="icon" aria-hidden="true"><use href="symbols.svg#arrow"/></svg></div><div class="phone-setting">Software updates <svg class="icon" aria-hidden="true"><use href="symbols.svg#arrow"/></svg></div><p class="phone-footnote">Try themes and icons with the controls beside this illustration.</p>
+            <h4>Settings</h4>
+            <div class="phone-identity studio-material"><img id="phone-icon" src="assets/prism.png" alt="" width="48" height="48"><div><b>Appearance</b><small id="settings-theme">Bloom · Solid</small></div></div>
+            <h5>Map &amp; movement</h5><div class="studio-settings-group">
+              <div class="phone-setting">Map interface <svg class="icon" aria-hidden="true"><use href="symbols.svg#arrow"/></svg></div>
+              <div class="phone-setting">Usual speeds <svg class="icon" aria-hidden="true"><use href="symbols.svg#arrow"/></svg></div>
+              <div class="phone-setting">Map shortcuts <svg class="icon" aria-hidden="true"><use href="symbols.svg#arrow"/></svg></div>
+              <div class="phone-setting">Trip recovery <svg class="icon" aria-hidden="true"><use href="symbols.svg#arrow"/></svg></div></div>
+            <h5>Widgets &amp; alerts</h5><div class="studio-settings-group"><div class="phone-setting">Home Screen widgets <svg class="icon" aria-hidden="true"><use href="symbols.svg#arrow"/></svg></div></div>
           </section>
-          <div class="phone-tabs" role="group" aria-label="Preview screen"><button type="button" data-screen="map" aria-pressed="true" disabled><svg class="icon" aria-hidden="true"><use href="symbols.svg#map"/></svg>Map</button><button type="button" data-screen="library" aria-pressed="false" disabled><svg class="icon" aria-hidden="true"><use href="symbols.svg#library"/></svg>Library</button><button type="button" data-screen="settings" aria-pressed="false" disabled><svg class="icon" aria-hidden="true"><use href="symbols.svg#settings"/></svg>Settings</button></div>
+          <svg class="studio-filter-defs" aria-hidden="true" width="0" height="0"><defs id="studio-optics"></defs></svg>
+          <div class="phone-tabs studio-material" role="group" aria-label="Preview screen"><button type="button" data-screen="map" aria-pressed="true" disabled><svg class="studio-tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.5 8.7 2v17.5L2 23zm8.2-3.3 5.3 3v17.3l-5.3-2.9zm6.8 3 5-2.6v17.2l-5 2.7z"/></svg>Map</button><button type="button" data-screen="library" aria-pressed="false" disabled><svg class="studio-tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.2 2h9.6a2 2 0 0 1 2 1.6H5.2A2 2 0 0 1 7.2 2ZM5.5 5.1h13A2.6 2.6 0 0 1 21 7H3a2.6 2.6 0 0 1 2.5-1.9ZM3 10.5A2.2 2.2 0 0 1 5.2 8.3h13.6a2.2 2.2 0 0 1 2.2 2.2v9A2.5 2.5 0 0 1 18.5 22h-13A2.5 2.5 0 0 1 3 19.5Z"/></svg>Library</button><button type="button" data-screen="settings" aria-pressed="false" disabled><svg class="studio-tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M10 1h4l.7 2.8 1.3.6 2.6-1.4 2.6 2.6-1.4 2.6.6 1.3 2.6.7v3.6l-2.6.7-.6 1.4 1.4 2.5-2.6 2.6-2.6-1.4-1.3.6L14 23h-4l-.7-2.8-1.3-.6-2.6 1.4-2.6-2.6 1.4-2.5-.6-1.4-2.6-.7v-3.6l2.6-.7.6-1.3-1.4-2.6L5.4 3 8 4.4l1.3-.6ZM12 7.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8Z"/></svg>Settings</button></div>
         </div>
         <p class="preview-caption">Interactive appearance preview. Your iPhone’s location stays unchanged.</p>
       </div>
