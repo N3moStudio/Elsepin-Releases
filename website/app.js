@@ -108,30 +108,32 @@
     reducedMotion.addEventListener('change', () => { if (reducedMotion.matches) dialogAnimation?.cancel(); });
   }
 
-  if (!$('phone')) return;
+  const phone = $('phone');
+  if (!phone) return;
   const catalog = window.ELSEPIN_CATALOG;
   if (!catalog?.themes?.length || !catalog?.icons?.length) {
-    $('mode-help').textContent = 'The appearance preview could not load. Reload to try again; the guide and links still work.';
-    $('mode-help').setAttribute('role','status');
+    const status = $('studio-status');
+    status.hidden = false;
+    status.textContent = 'The preview could not load. Refresh to try again.';
     return;
   }
   const deviceDark = matchMedia('(prefers-color-scheme: dark)');
+  const savedIcon = window.ElsepinSiteIcon?.get();
   let selectedTheme = catalog.defaults.theme;
-  let selectedIcon = catalog.defaults.icon;
-  let demoActive = false;
+  let selectedIcon = catalog.icons.some(icon => icon.id === savedIcon) ? savedIcon : catalog.defaults.icon;
   const places = {
-    waterfront: {name:'Waterfront',x:241,y:119,path:'M64 186h152v-67h25'},
-    gardens: {name:'Garden Gate',x:117,y:62,path:'M64 186h26V62h27'},
-    riverside: {name:'Riverside',x:278,y:260,path:'M64 186h26v49h188v25'}
+    waterfront: {name:'Waterfront',distance:'0.9 mi',path:'M64 186h152v-67h25'},
+    gardens: {name:'Garden Gate',distance:'0.5 mi',path:'M64 186h26V62h27'},
+    riverside: {name:'Riverside',distance:'1.2 mi',path:'M64 186h26v49h188v25'}
   };
   function selectPlace(id) {
     const place = places[id];
     $('tray-title').textContent = place.name;
-    $('preview-route').setAttribute('d',place.path);
-    $('phone').style.setProperty('--demo-x',(place.x - 64) + 'px');
-    $('phone').style.setProperty('--demo-y',(place.y - 186) + 'px');
-    document.querySelectorAll('[data-place]').forEach(button => button.setAttribute('aria-pressed',String(button.dataset.place === id)));
-    demoActive = false; paintDemo();
+    $('route-distance').textContent = place.distance;
+    $('preview-route').setAttribute('d', place.path);
+    document.querySelectorAll('[data-place]').forEach(button => {
+      button.setAttribute('aria-pressed', String(button.dataset.place === id));
+    });
   }
   const announce = message => { $('preview-announcement').textContent = message; };
 
@@ -141,7 +143,7 @@
   const svgNS = 'http://www.w3.org/2000/svg';
 
   function refreshStudioOptics() {
-    if (!$('phone').classList.contains('glass') || reducedTransparency.matches) return;
+    if (reducedTransparency.matches) return;
     for (const panel of document.querySelectorAll('#phone .studio-material')) {
       const width = panel.offsetWidth, height = panel.offsetHeight;
       if (!width || !height) continue;
@@ -202,42 +204,45 @@
 
   function paint(event) {
     const theme = catalog.themes.find(item => item.id === selectedTheme);
-    const deviceMode = $('mode').value === 'system' ? (deviceDark.matches ? 'dark' : 'light') : $('mode').value;
-    const mode = theme.mode === 'system' ? deviceMode : theme.mode;
+    const mode = theme.mode === 'system' ? (deviceDark.matches ? 'dark' : 'light') : theme.mode;
     const palette = theme[mode];
-    Object.entries(palette).forEach(([key,value]) => $('phone').style.setProperty('--'+key,value));
-    $('phone').style.setProperty('--road', `color-mix(in srgb, ${palette.muted} 25%, ${palette.surface})`);
-    $('phone').style.setProperty('--park', mode === 'dark' ? '#294640' : '#b8d6ba');
-    $('phone').style.setProperty('--water', mode === 'dark' ? '#27495e' : '#8ccae2');
-    $('phone').style.colorScheme = mode;
-    $('phone').dataset.appearance = mode;
-    $('phone').classList.toggle('glass', $('surface').value === 'glass');
-    refreshStudioOptics();
+    Object.entries(palette).forEach(([key, value]) => phone.style.setProperty('--' + key, value));
+    phone.style.setProperty('--road', `color-mix(in srgb, ${palette.muted} 20%, ${palette.surface})`);
+    phone.style.setProperty('--park', mode === 'dark' ? '#294640' : '#bed7be');
+    phone.style.setProperty('--water', mode === 'dark' ? '#27495e' : '#9bcbdb');
+    phone.style.colorScheme = mode;
+    phone.dataset.appearance = mode;
+    $('preview-stage').style.setProperty('--theme-glow', palette.accent);
     $('theme-name').textContent = theme.title;
-    $('theme-detail').textContent = theme.detail;
-    $('settings-theme').textContent = theme.title + ' · ' + ($('surface').value === 'glass' ? 'Glass' : 'Solid');
-    $('mode').disabled = theme.mode !== 'system';
-    $('mode-help').textContent = theme.mode === 'system'
-      ? 'Glacier follows your device. This control previews a device setting; it does not change your browser’s appearance.'
-      : `${theme.title} uses ${mode} appearance. Choose Glacier to preview your device’s light and dark settings.`;
-    $('swatches').replaceChildren(...['accent','surface','text'].map(key => {
-      const swatch = document.createElement('span'); swatch.style.background = palette[key]; return swatch;
-    }));
-    document.querySelectorAll('[data-theme]').forEach(button => button.setAttribute('aria-pressed',String(button.dataset.theme === selectedTheme)));
-    if (event) announce(`${theme.title} theme, ${mode} appearance, ${$('surface').value} surfaces.`);
-    settle($('phone'), event);
+    $('settings-theme').textContent = theme.title;
+    refreshStudioOptics();
+    document.querySelectorAll('[data-theme]').forEach(button => {
+      button.setAttribute('aria-pressed', String(button.dataset.theme === selectedTheme));
+    });
+    if (event) announce(theme.title + ' theme selected.');
+    settle(phone, event);
   }
   function chooseIcon(id, event) {
     selectedIcon = id;
     const icon = catalog.icons.find(item => item.id === id);
-    for (const target of ['preview-icon','phone-icon']) $(target).src = `assets/${id}.png`;
-    $('preview-icon').alt = icon.title + ', selected app icon';
+    const iconPath = id === catalog.defaults.icon ? 'assets/prism.png' : `assets/${id}.png`;
+    for (const target of ['preview-icon', 'phone-icon']) $(target).src = iconPath;
     $('icon-name').textContent = icon.title;
     $('selected-icon-label').textContent = icon.title;
-    document.querySelectorAll('[data-icon]').forEach(button => button.setAttribute('aria-pressed',String(button.dataset.icon === id)));
-    if (event) announce(icon.title + ' icon selected.');
+    document.querySelectorAll('[data-icon]').forEach(button => {
+      button.setAttribute('aria-pressed', String(button.dataset.icon === id));
+    });
+    if (event) {
+      window.ElsepinSiteIcon?.set(id);
+      announce(icon.title + ' icon selected.');
+    }
     settle($('preview-icon'), event);
   }
+  window.addEventListener('elsepin:site-icon', event => {
+    if (event.detail !== selectedIcon && catalog.icons.some(icon => icon.id === event.detail)) {
+      chooseIcon(event.detail);
+    }
+  });
   function showCollection(collection) {
     for (const button of document.querySelectorAll('#phone [data-collection]')) {
       button.setAttribute('aria-pressed', String(button.dataset.collection === collection));
@@ -258,14 +263,6 @@
     if (event) announce(screen[0].toUpperCase() + screen.slice(1) + ' illustration.');
     settle($('screen-' + screen), event);
   }
-  function paintDemo() {
-    $('phone').dataset.demoActive = String(demoActive);
-    $('demo-status').textContent = demoActive ? 'Preview holding · no real location changed' : 'Pin selected · illustration only';
-    $('demo-teleport').querySelector('span').textContent = demoActive ? 'Stop preview' : 'Preview teleport';
-    $('demo-teleport').querySelector('use').setAttribute('href','symbols.svg#' + (demoActive ? 'stop' : 'play'));
-    $('demo-teleport').setAttribute('aria-pressed', String(demoActive));
-  }
-
   catalog.themes.forEach(theme => {
     const button = document.createElement('button');
     button.type = 'button'; button.dataset.theme = theme.id;
@@ -284,25 +281,24 @@
     const img = document.createElement('img'); img.src = `assets/${icon.id}.png`; img.alt = ''; img.width = 64; img.height = 64; img.loading = 'lazy';
     button.append(img); button.addEventListener('click', event => chooseIcon(icon.id,event)); $('icons').append(button);
   });
-  $('surface').disabled = false;
-  $('surface').addEventListener('change', event => paint(event));
-  $('mode').addEventListener('change', event => paint(event));
   deviceDark.addEventListener('change', () => paint());
   document.querySelectorAll('.phone-tabs button').forEach(button => {
     button.disabled = false; button.addEventListener('click', event => chooseScreen(button.dataset.screen,event));
   });
-  $('demo-teleport').disabled = false;
   document.querySelectorAll('[data-place]').forEach(button => {
     button.disabled = false;
     button.addEventListener('click', () => { selectPlace(button.dataset.place); announce($('tray-title').textContent + ' selected in the illustration.'); });
   });
-  $('demo-teleport').addEventListener('click', () => { demoActive = !demoActive; paintDemo(); announce(demoActive ? 'Illustration only. Your location has not changed.' : 'Preview stopped.'); });
   $('reset-preview').disabled = false;
   $('reset-preview').addEventListener('click', event => {
     feedback.forEach(animation => animation.cancel()); feedback.clear();
-    selectedTheme = catalog.defaults.theme; $('mode').value = 'system'; $('surface').value = catalog.defaults.material;
-    showCollection('favorites'); selectPlace('waterfront'); chooseIcon(catalog.defaults.icon); chooseScreen('map'); paint(event);
-    announce('Preview reset to Bloom, solid surfaces, Prism Jumpgate, and the Map screen. No real location changed.');
+    selectedTheme = catalog.defaults.theme;
+    showCollection('favorites');
+    selectPlace('waterfront');
+    chooseIcon(catalog.defaults.icon, event);
+    chooseScreen('map');
+    paint(event);
+    announce('Preview reset to app defaults.');
   });
   chooseIcon(selectedIcon); selectPlace('waterfront'); paint();
   document.body.dataset.previewReady = 'true';
