@@ -1,0 +1,5818 @@
+{
+ "builds": [
+  {
+   "title": "Library, map and route controls",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Revised Library navigation, spacing in the map panel and the placement of marker settings.",
+    "Updated route playback, onboarding confirmation, backup controls and update checks."
+   ],
+   "number": 119,
+   "photos": [
+    {
+     "id": "c2521fd8be3edbdde112",
+     "name": "Map"
+    },
+    {
+     "id": "fc220e92ba7b6e67d977",
+     "name": "Privacy"
+    },
+    {
+     "id": "a6555d6e315b1f472ce6",
+     "name": "Goal"
+    },
+    {
+     "id": "63b6a68cb7d1c7627afa",
+     "name": "Priority"
+    },
+    {
+     "id": "94b80802f85dd562e4d4",
+     "name": "Comparison"
+    },
+    {
+     "id": "b0f92a21d22c32d5ac43",
+     "name": "Library"
+    },
+    {
+     "id": "bfe787648161b1f85b40",
+     "name": "Settings"
+    },
+    {
+     "id": "b8440da3e410a3c12166",
+     "name": "Active route"
+    },
+    {
+     "id": "d3c7d0d09861bb4064fc",
+     "name": "Active route"
+    },
+    {
+     "id": "8ff4921906dd953008db",
+     "name": "Planner"
+    },
+    {
+     "id": "674a2c1094b269458c79",
+     "name": "Prepared route"
+    },
+    {
+     "id": "7992991b5e4bb9e7c974",
+     "name": "Comparison details"
+    },
+    {
+     "id": "b7ee410d08fc6440ad2b",
+     "name": "Comparison large text"
+    },
+    {
+     "id": "c3992d172f7583550b44",
+     "name": "Terms"
+    },
+    {
+     "id": "16f227e64cb0b789b3b7",
+     "name": "Appearance defaults"
+    },
+    {
+     "id": "4c21099eb2cb84204cf9",
+     "name": "Route actions"
+    },
+    {
+     "id": "b59ac1c80734a6788235",
+     "name": "Route actions"
+    },
+    {
+     "id": "a1b6e9f112f7e09fd8f0",
+     "name": "Library flat pins"
+    },
+    {
+     "id": "5cd03dea7fa5cbb5cffa",
+     "name": "Recently deleted selection"
+    },
+    {
+     "id": "dc11bf8d739023cef6f2",
+     "name": "Recently deleted selection"
+    },
+    {
+     "id": "b2eacdf92778ac007bce",
+     "name": "Installation locked"
+    },
+    {
+     "id": "3cde89a39be1ef123f73",
+     "name": "Moving narrow light"
+    },
+    {
+     "id": "50cd43810965fa2463f2",
+     "name": "Paused narrow light"
+    },
+    {
+     "id": "beb56fe5ba074c0ae3db",
+     "name": "Cleared test session"
+    },
+    {
+     "id": "1b32ea2350a252fa559b",
+     "name": "Largest text long route"
+    },
+    {
+     "id": "d21558ba0229ebd3da3d",
+     "name": "Largest text details scrolled"
+    },
+    {
+     "id": "93e80c0ad9472e2fa1d0",
+     "name": "Idle solid tray spacing"
+    },
+    {
+     "id": "d872e010888a18d488ee",
+     "name": "Idle solid tray spacing"
+    },
+    {
+     "id": "492465dfe9bd55178a11",
+     "name": "Idle glass tray spacing"
+    },
+    {
+     "id": "7704612af73946ed66aa",
+     "name": "Idle glass tray spacing"
+    },
+    {
+     "id": "3b471bab7d689a05cc5b",
+     "name": "Pins near active route"
+    },
+    {
+     "id": "58a10772ab94454920fa",
+     "name": "Pins hidden after live crossing"
+    },
+    {
+     "id": "44afd3b22597f0ae78ff",
+     "name": "Pins rotated at same ground scale"
+    },
+    {
+     "id": "4f288ef30c7c2343f205",
+     "name": "Native settings export picker"
+    },
+    {
+     "id": "b23946e9d516ef3c4dd6",
+     "name": "Local export destination"
+    },
+    {
+     "id": "2939674cbf611cc43b32",
+     "name": "Original settings file"
+    },
+    {
+     "id": "51a4868e853a403406cc",
+     "name": "Original settings file"
+    },
+    {
+     "id": "d3301e0c89d6cba7adb6",
+     "name": "Original settings file"
+    },
+    {
+     "id": "e7fb637e3a9fec8d3d33",
+     "name": "Original settings file"
+    },
+    {
+     "id": "844c769ca53aaec47d64",
+     "name": "Import starts unchecked"
+    },
+    {
+     "id": "0edfe1a48e4bd7f374a0",
+     "name": "Malformed json rejected"
+    },
+    {
+     "id": "685ae1b02c0a9e311fbc",
+     "name": "Valid json retry in files"
+    },
+    {
+     "id": "dc817f237d61f0f9ddb2",
+     "name": "Import leaves drive unchecked"
+    },
+    {
+     "id": "eef4e99a1cf37018d686",
+     "name": "Selective settings after relaunch"
+    },
+    {
+     "id": "2de8b29f9ed211747a7c",
+     "name": "Reimport after relaunch no changes"
+    },
+    {
+     "id": "6d422b950d773689f020",
+     "name": "Paste import retained"
+    },
+    {
+     "id": "56b838feafb42693d47b",
+     "name": "Active route mode and speed dark"
+    },
+    {
+     "id": "e1cd930b52beec511803",
+     "name": "Build 119 library areas"
+    },
+    {
+     "id": "311581ece648c8edc06a",
+     "name": "Build 119 library routes"
+    },
+    {
+     "id": "e11a34ae1858042cc461",
+     "name": "Demo library light"
+    },
+    {
+     "id": "7a2c0242d8c2b74d7829",
+     "name": "Demo map idle light"
+    },
+    {
+     "id": "1f3f54007579ebe99a7a",
+     "name": "Demo route active dark"
+    },
+    {
+     "id": "68edb3e378b4f3651496",
+     "name": "Demo route active dark"
+    },
+    {
+     "id": "03fc7e877407ac289c16",
+     "name": "Demo route active light"
+    },
+    {
+     "id": "e0d4c04212faae73fd67",
+     "name": "Demo settings light"
+    },
+    {
+     "id": "6ec83183aadd627fc9b2",
+     "name": "Files backup settings"
+    },
+    {
+     "id": "8d34e383d1085241db57",
+     "name": "Files export everything"
+    },
+    {
+     "id": "22fdad474fea6476d2e3",
+     "name": "Files exported file"
+    },
+    {
+     "id": "d7c8b33da029cd4fe8af",
+     "name": "Files native choose file"
+    },
+    {
+     "id": "e09ea78f29970b04fc56",
+     "name": "First launch deferred pairing settings"
+    },
+    {
+     "id": "3fe1a621ea82756cfc76",
+     "name": "First launch iphone setup"
+    },
+    {
+     "id": "705044262ced7faaad41",
+     "name": "First launch iphone setup"
+    },
+    {
+     "id": "d5faa34bd927f49cb952",
+     "name": "First launch iphone setup"
+    },
+    {
+     "id": "7919e8e4391a3e3989e4",
+     "name": "First launch pairing file picker"
+    },
+    {
+     "id": "db1107761e93ece24907",
+     "name": "First launch pairing options"
+    },
+    {
+     "id": "f4289e135fad6cf84514",
+     "name": "First launch save searched pin"
+    },
+    {
+     "id": "cc74b9d2a0e948232269",
+     "name": "First launch saved pin after relaunch"
+    },
+    {
+     "id": "a18feee5a8c08cf84fdc",
+     "name": "Full directions large text"
+    },
+    {
+     "id": "96c1579264ba09484ca0",
+     "name": "Map icons moving"
+    },
+    {
+     "id": "4412a2c3aa2a111361f3",
+     "name": "Recent fixed pin keyboard"
+    },
+    {
+     "id": "e84ceb74d35ab62e6b90",
+     "name": "Recent fixed pin keyboard"
+    },
+    {
+     "id": "579f6e8ed33057eff27a",
+     "name": "Route camera fit round trip"
+    },
+    {
+     "id": "a6750516c1688943b098",
+     "name": "Route search start middle destination"
+    },
+    {
+     "id": "089b4db19000c4509f3a",
+     "name": "Scale 100 ft"
+    },
+    {
+     "id": "4182e0b53a84d014ce9d",
+     "name": "Scale 100 ft"
+    },
+    {
+     "id": "4da084bc0fbcfd996325",
+     "name": "Scale 100 ft detail"
+    },
+    {
+     "id": "1df306812f4a29011bab",
+     "name": "Scale 2 mi"
+    },
+    {
+     "id": "b6c4db76597bb78cc896",
+     "name": "Scale 2 mi"
+    },
+    {
+     "id": "097a81817e60cbadba7b",
+     "name": "Scale 2 mi detail"
+    },
+    {
+     "id": "945438ca2bbb155d2575",
+     "name": "Scale 2 mi detail"
+    },
+    {
+     "id": "b834806249c103319a57",
+     "name": "Star fixed pin keyboard"
+    },
+    {
+     "id": "ee71ba89734ae325b689",
+     "name": "Star fixed pin keyboard"
+    },
+    {
+     "id": "23e4f1bf8470d8ff38b3",
+     "name": "Tight turns 25 close fixed map"
+    },
+    {
+     "id": "e7a8c01442c6931bf7bf",
+     "name": "Tight turns 45 close fixed map"
+    },
+    {
+     "id": "5b03edf127d19e6cd7e3",
+     "name": "Tight turns 45 close follow map"
+    },
+    {
+     "id": "89aba1de6df11bbf5cee",
+     "name": "Tight turns 45 wide fixed map"
+    },
+    {
+     "id": "7e56d07941c4feb00082",
+     "name": "Tight turns 45 wide follow map"
+    },
+    {
+     "id": "cf03376e4d540d5c51ec",
+     "name": "Tight turns 85 close fixed map"
+    },
+    {
+     "id": "e28b79d84ab88ca05181",
+     "name": "Tight turns 90 close fixed map"
+    },
+    {
+     "id": "fff05319b0bcbec88598",
+     "name": "Tight turns 90 close fixed map"
+    },
+    {
+     "id": "5d0a890fbeebfd0dd58e",
+     "name": "Tight turns 90 close follow map"
+    },
+    {
+     "id": "ba3b2d0410488bdbe8bc",
+     "name": "Tight turns 90 close follow map"
+    },
+    {
+     "id": "07316aa94853cf8da35f",
+     "name": "Tight turns 90 wide fixed map"
+    },
+    {
+     "id": "c4b0660ff989438668df",
+     "name": "Tight turns 90 wide fixed map"
+    },
+    {
+     "id": "9e80e7501ba5e9e69626",
+     "name": "Tight turns 90 wide follow map"
+    },
+    {
+     "id": "6a866a6343c74835fb69",
+     "name": "Backup final"
+    },
+    {
+     "id": "e5c3da13abc026a4dd19",
+     "name": "Backup final"
+    },
+    {
+     "id": "b35cab58089eca107762",
+     "name": "Comparison Cards Remain Readable At Accessibility Text Size"
+    },
+    {
+     "id": "0b854831a6738a88dc56",
+     "name": "Demo Active Turn In Dark Appearance"
+    },
+    {
+     "id": "5d24356254ee6068e6a7",
+     "name": "Demo Active Turn In Dark Appearance"
+    },
+    {
+     "id": "6fda5e9cec53a1255372",
+     "name": "Demo Idle Map Library And Settings"
+    },
+    {
+     "id": "7734fe0f5f8ec6157dc4",
+     "name": "First Launch Can Defer Setup And Save ASearched Pin"
+    },
+    {
+     "id": "95ac3c7f04ef7f19359c",
+     "name": "Fourth Welcome Answer Locks Across Relaunch Until Fresh Installation"
+    },
+    {
+     "id": "7f228c0d8161cf2b772b",
+     "name": "Idle Tray Sits Above Glass Navigation"
+    },
+    {
+     "id": "b9b6a2e64916df7b2b30",
+     "name": "Largest Text Long Route And Wrapped Controls"
+    },
+    {
+     "id": "6139aebae71ffb610dfd",
+     "name": "Library Folders And Category Selection"
+    },
+    {
+     "id": "18217aabe6eff00dddde",
+     "name": "Map Options Large Text Preserves Style And Presentation"
+    },
+    {
+     "id": "89b0f26984036965b297",
+     "name": "Map Options Large Text Preserves Style And Presentation"
+    },
+    {
+     "id": "e124c108eb40ebf512fc",
+     "name": "Map Options Large Text Preserves Style And Presentation"
+    },
+    {
+     "id": "42ff95dbb364912d783c",
+     "name": "Panel Shortcuts Reorder And Remove Without Persistent Delete Buttons"
+    },
+    {
+     "id": "122b9416e98a95adceaf",
+     "name": "Recent Pin Saves Fixed Location With Keyboard Visible"
+    },
+    {
+     "id": "fbb64228b50775009d0b",
+     "name": "Recent Pin Saves Fixed Location With Keyboard Visible"
+    },
+    {
+     "id": "82dd93495c4ed158da63",
+     "name": "Recently Deleted Selection Spans Library Categories"
+    },
+    {
+     "id": "9b74212cb30a2934dd4a",
+     "name": "Recently Deleted Selection Spans Library Categories"
+    },
+    {
+     "id": "df64f93eaec5bada5cbb",
+     "name": "Route Camera Starts At The Route And Restores Detail After Fit"
+    },
+    {
+     "id": "2ecab6ee4b4dc7bef88c",
+     "name": "Route Search Covers Start Middle And Destination"
+    },
+    {
+     "id": "b3f9d730b60debbad70f",
+     "name": "Saved Pins Cross Cutoff During Pinch And Stay Visible When Rotated"
+    },
+    {
+     "id": "dd3b346387e5d1f799c5",
+     "name": "Scale At Reported Zoom Levels"
+    },
+    {
+     "id": "fd11c20c37c09da3ac0f",
+     "name": "Scale At Reported Zoom Levels"
+    },
+    {
+     "id": "b56efa5b523d9fdaffe1",
+     "name": "Star Saves Fixed Pin And Toggles Without Renaming"
+    },
+    {
+     "id": "db11535cb00661db6d24",
+     "name": "Star Saves Fixed Pin And Toggles Without Renaming"
+    },
+    {
+     "id": "55cfab27a5cde49f3130",
+     "name": "Simulator screenshot 122"
+    },
+    {
+     "id": "87cc7e76631ba509177e",
+     "name": "Simulator screenshot 123"
+    },
+    {
+     "id": "47cd80fc214de15bddf9",
+     "name": "Simulator screenshot 124"
+    },
+    {
+     "id": "f3e941317d6afb999001",
+     "name": "Simulator screenshot 125"
+    },
+    {
+     "id": "857aa8ed3f8884e9836b",
+     "name": "Simulator screenshot 126"
+    },
+    {
+     "id": "fba7b385547611a4bfc1",
+     "name": "Simulator screenshot 127"
+    },
+    {
+     "id": "04d7faaa6e4d97a229dd",
+     "name": "Simulator screenshot 128"
+    },
+    {
+     "id": "2b1de116f9599be32d12",
+     "name": "Simulator screenshot 129"
+    },
+    {
+     "id": "8b323bc246fbe6b8779c",
+     "name": "Simulator screenshot 130"
+    },
+    {
+     "id": "a05089d3c83be50e9a0a",
+     "name": "Simulator screenshot 131"
+    },
+    {
+     "id": "7b4be011711d79838fd6",
+     "name": "Simulator screenshot 132"
+    },
+    {
+     "id": "f015d64caa4f0fb3e854",
+     "name": "Simulator screenshot 133"
+    },
+    {
+     "id": "e97adaca5d9402dc2255",
+     "name": "Simulator screenshot 134"
+    },
+    {
+     "id": "c0f89a4fd45027b5ad58",
+     "name": "Simulator screenshot 135"
+    },
+    {
+     "id": "ffae3a5ed3f1fc4906a9",
+     "name": "Simulator screenshot 136"
+    },
+    {
+     "id": "6e51663d5472382ba8a2",
+     "name": "Simulator screenshot 137"
+    },
+    {
+     "id": "a529d22c555fcabc199c",
+     "name": "Simulator screenshot 138"
+    },
+    {
+     "id": "932493d1a68c95284601",
+     "name": "Simulator screenshot 139"
+    },
+    {
+     "id": "49a0bc38b3be5ce47ab7",
+     "name": "Simulator screenshot 140"
+    },
+    {
+     "id": "4eeadfaa185f5e6e5b78",
+     "name": "Simulator screenshot 141"
+    },
+    {
+     "id": "45890fde23fa0e9c72e9",
+     "name": "Simulator screenshot 142"
+    },
+    {
+     "id": "189be1b7cf4c71adc8f9",
+     "name": "Simulator screenshot 143"
+    },
+    {
+     "id": "20ca41ec5b8b8eb0a5b7",
+     "name": "Simulator screenshot 144"
+    },
+    {
+     "id": "8d174b09de78cdc9c7b3",
+     "name": "Simulator screenshot 145"
+    },
+    {
+     "id": "2a6568f57c1ea63e7076",
+     "name": "Simulator screenshot 146"
+    },
+    {
+     "id": "cdac9ddb5158ded1a34b",
+     "name": "Simulator screenshot 147"
+    },
+    {
+     "id": "17cd3724fa3fafe84c97",
+     "name": "Simulator screenshot 148"
+    },
+    {
+     "id": "337d18e79d901c40f0f6",
+     "name": "Simulator screenshot 149"
+    },
+    {
+     "id": "7d056abeada84b7f31e0",
+     "name": "Simulator screenshot 150"
+    },
+    {
+     "id": "edbddba1824cb36b8896",
+     "name": "Simulator screenshot 151"
+    },
+    {
+     "id": "9d6a347d2a1212b3891b",
+     "name": "Simulator screenshot 152"
+    },
+    {
+     "id": "31b9525ce40af8e3da01",
+     "name": "Simulator screenshot 153"
+    },
+    {
+     "id": "048e3d5a3b719477d8c8",
+     "name": "Simulator screenshot 154"
+    },
+    {
+     "id": "c62e889e6b18afecafb6",
+     "name": "Simulator screenshot 155"
+    },
+    {
+     "id": "f025e2d7463881fe90e2",
+     "name": "Simulator screenshot 156"
+    },
+    {
+     "id": "b2151a0272915e06b2e5",
+     "name": "Simulator screenshot 157"
+    },
+    {
+     "id": "426ed72dc3adbc77e03b",
+     "name": "Simulator screenshot 158"
+    },
+    {
+     "id": "a9f6a74c81749bc4d9d4",
+     "name": "Simulator screenshot 159"
+    },
+    {
+     "id": "26634d55e5bc8d7a8abd",
+     "name": "Simulator screenshot 160"
+    },
+    {
+     "id": "135ef7cca576a2966e05",
+     "name": "Simulator screenshot 161"
+    },
+    {
+     "id": "480b1f51968e92b01f80",
+     "name": "Simulator screenshot 162"
+    },
+    {
+     "id": "a5b1db9cf2c11a685086",
+     "name": "Simulator screenshot 163"
+    },
+    {
+     "id": "8bcd9f00b6c6782aa231",
+     "name": "Simulator screenshot 164"
+    },
+    {
+     "id": "2fa21428580e431a896c",
+     "name": "Simulator screenshot 165"
+    },
+    {
+     "id": "825ecb8d9984a7895a9e",
+     "name": "Simulator screenshot 166"
+    },
+    {
+     "id": "a6a62dbea87ec3f3ab6b",
+     "name": "Simulator screenshot 167"
+    },
+    {
+     "id": "1b5ea59af2126e58c1f3",
+     "name": "Simulator screenshot 168"
+    },
+    {
+     "id": "be27ef96ea22f105bc9e",
+     "name": "Simulator screenshot 169"
+    },
+    {
+     "id": "be195185310bcbd9303f",
+     "name": "Simulator screenshot 170"
+    },
+    {
+     "id": "0fac41830b3b04e1efcb",
+     "name": "Simulator screenshot 171"
+    },
+    {
+     "id": "c2d1bb3ca98a7aabdab0",
+     "name": "Simulator screenshot 172"
+    },
+    {
+     "id": "b162d7e255e03a1a689b",
+     "name": "Simulator screenshot 173"
+    },
+    {
+     "id": "81ffe8d6975236f7852c",
+     "name": "Simulator screenshot 174"
+    },
+    {
+     "id": "bac65567601f4fe39fbb",
+     "name": "Simulator screenshot 175"
+    },
+    {
+     "id": "c45ec7b8a109d9052387",
+     "name": "Simulator screenshot 176"
+    },
+    {
+     "id": "b9f8524b1be1152a22c2",
+     "name": "Simulator screenshot 177"
+    },
+    {
+     "id": "579d33f59e9c888580d9",
+     "name": "Simulator screenshot 178"
+    },
+    {
+     "id": "2c26dce30594f5e7ebb1",
+     "name": "Simulator screenshot 179"
+    },
+    {
+     "id": "2daa1cb710d754e095bf",
+     "name": "Simulator screenshot 180"
+    },
+    {
+     "id": "ad40aadb0bd20dc601e6",
+     "name": "Simulator screenshot 181"
+    },
+    {
+     "id": "4cc5e9fa7c86a937c4de",
+     "name": "Simulator screenshot 182"
+    },
+    {
+     "id": "3c21a51b2add26f811fa",
+     "name": "Simulator screenshot 183"
+    },
+    {
+     "id": "d36664a1292a9a5bae94",
+     "name": "Simulator screenshot 184"
+    },
+    {
+     "id": "4948072ffb61b7882cf1",
+     "name": "Simulator screenshot 185"
+    },
+    {
+     "id": "cb1e6c0357dad39baa26",
+     "name": "Simulator screenshot 186"
+    },
+    {
+     "id": "a3799c262ffaa55b05b0",
+     "name": "Simulator screenshot 187"
+    },
+    {
+     "id": "3e71d62a77c2e70774d5",
+     "name": "Simulator screenshot 188"
+    },
+    {
+     "id": "2d2815b8ea4e5f598e30",
+     "name": "Simulator screenshot 189"
+    },
+    {
+     "id": "12f625790d3143a2a935",
+     "name": "Simulator screenshot 190"
+    },
+    {
+     "id": "472b0a1561f54c81f589",
+     "name": "Simulator screenshot 191"
+    },
+    {
+     "id": "1e22ea72a710c0395b1e",
+     "name": "Simulator screenshot 192"
+    },
+    {
+     "id": "e61cf4bb4815f15b641a",
+     "name": "Simulator screenshot 193"
+    },
+    {
+     "id": "98c8985eb8845767642a",
+     "name": "Simulator screenshot 194"
+    },
+    {
+     "id": "628a882b2e89cdd42e3d",
+     "name": "Simulator screenshot 195"
+    },
+    {
+     "id": "019262f6707e6b2d0e90",
+     "name": "Simulator screenshot 196"
+    },
+    {
+     "id": "24aec9fbdbfbc596290e",
+     "name": "Simulator screenshot 197"
+    },
+    {
+     "id": "52ad5c628c0026c6908c",
+     "name": "Simulator screenshot 198"
+    },
+    {
+     "id": "e99a824afec08d0be507",
+     "name": "Simulator screenshot 199"
+    },
+    {
+     "id": "5ee1345a4e24716828fd",
+     "name": "Simulator screenshot 200"
+    },
+    {
+     "id": "2f1cc62937980ec2b387",
+     "name": "Simulator screenshot 201"
+    },
+    {
+     "id": "7a5c911a914caa725ce4",
+     "name": "Simulator screenshot 202"
+    },
+    {
+     "id": "c965729896b826ea9ab9",
+     "name": "Simulator screenshot 203"
+    },
+    {
+     "id": "8200c237b2632e480557",
+     "name": "Simulator screenshot 204"
+    },
+    {
+     "id": "4c22b82279984f06bfb0",
+     "name": "Simulator screenshot 205"
+    },
+    {
+     "id": "cf7b39b333eb1a8f7dd2",
+     "name": "Simulator screenshot 206"
+    },
+    {
+     "id": "d3d151b4244c75383ff1",
+     "name": "Simulator screenshot 207"
+    },
+    {
+     "id": "7c18e45d345eee2c356a",
+     "name": "Simulator screenshot 208"
+    },
+    {
+     "id": "b1d49bb1ee33e3a302d6",
+     "name": "Simulator screenshot 209"
+    },
+    {
+     "id": "e47be7ca2ae1d01c4d77",
+     "name": "Simulator screenshot 210"
+    },
+    {
+     "id": "7cbac50fbb6a86e6b92c",
+     "name": "Simulator screenshot 211"
+    },
+    {
+     "id": "681bf16ab27b787e3add",
+     "name": "Simulator screenshot 212"
+    },
+    {
+     "id": "8357d179b7f5d3e192da",
+     "name": "Simulator screenshot 213"
+    },
+    {
+     "id": "86906a350d5530622837",
+     "name": "Simulator screenshot 214"
+    },
+    {
+     "id": "5dd82c8debc36794e61f",
+     "name": "Simulator screenshot 215"
+    },
+    {
+     "id": "e273a956954b16eda796",
+     "name": "Simulator screenshot 216"
+    },
+    {
+     "id": "719cbd9a4845cfbe0933",
+     "name": "Simulator screenshot 217"
+    },
+    {
+     "id": "c7a9f347d308d4a68a15",
+     "name": "Simulator screenshot 218"
+    },
+    {
+     "id": "a8ec8827a41fccabea47",
+     "name": "Simulator screenshot 219"
+    },
+    {
+     "id": "9211521c1d9779c62758",
+     "name": "Simulator screenshot 220"
+    }
+   ]
+  },
+  {
+   "title": "Welcome flow and package update",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Updated the bundled onboarding audio resource and aligned the app and extension build numbers for packaging."
+   ],
+   "number": 118,
+   "photos": [
+    {
+     "id": "32e1ded87adf342f7df9",
+     "name": "Map"
+    },
+    {
+     "id": "a6ce2032d2fbbdc5bde1",
+     "name": "Welcome"
+    },
+    {
+     "id": "59fea604cc2680d17afa",
+     "name": "Privacy"
+    },
+    {
+     "id": "963d6f047eaa8537527d",
+     "name": "Goal"
+    },
+    {
+     "id": "04a7b4eace1eaad51bfd",
+     "name": "Priority"
+    },
+    {
+     "id": "ca36f29d39dd1459359e",
+     "name": "Comparison"
+    },
+    {
+     "id": "7d1f0bd15f91854b295f",
+     "name": "Library"
+    },
+    {
+     "id": "65a75c512a89540dc694",
+     "name": "Settings"
+    },
+    {
+     "id": "d8d8f9e9998bdf3fbcae",
+     "name": "Appearance"
+    },
+    {
+     "id": "b2337ca5ad8e71d19907",
+     "name": "Library saved"
+    },
+    {
+     "id": "6672b7fd621f0eecd00a",
+     "name": "Active route"
+    },
+    {
+     "id": "e265a039a2a069776189",
+     "name": "Active route"
+    },
+    {
+     "id": "c1b01aa546d2202d688e",
+     "name": "Planner"
+    },
+    {
+     "id": "c90c52cb5f3c19f7004b",
+     "name": "Prepared route"
+    },
+    {
+     "id": "413447ff4071b6d4e0ac",
+     "name": "Comparison details"
+    },
+    {
+     "id": "6f313443880bb9a872a4",
+     "name": "Comparison large text"
+    },
+    {
+     "id": "eafed053bae19a46b50a",
+     "name": "Comparison large text"
+    },
+    {
+     "id": "bf735e8f1e4c921e8905",
+     "name": "Terms"
+    },
+    {
+     "id": "573da345a0bca945b74a",
+     "name": "Route actions"
+    },
+    {
+     "id": "cff49a65f81d084ab340",
+     "name": "Route actions"
+    },
+    {
+     "id": "c488a05df5620b17575c",
+     "name": "Library folder"
+    },
+    {
+     "id": "b2eacdf92778ac007bce",
+     "name": "Installation locked"
+    },
+    {
+     "id": "06891331249fe6392ce5",
+     "name": "Moving narrow light"
+    },
+    {
+     "id": "ae49aee3e5a16703d2f9",
+     "name": "Paused narrow light"
+    },
+    {
+     "id": "bcba8c41689d1852e978",
+     "name": "Cleared test session"
+    },
+    {
+     "id": "8de5b8f9b9bcb77ca9d6",
+     "name": "Largest text long route"
+    },
+    {
+     "id": "4b8d3135dfb88ea29292",
+     "name": "Largest text details scrolled"
+    },
+    {
+     "id": "35d86bfc71e5754c2762",
+     "name": "Largest text paused"
+    },
+    {
+     "id": "a8405a25a95cd9b38fac",
+     "name": "Pins near active route"
+    },
+    {
+     "id": "ec7f1da5035de2f9eae2",
+     "name": "Pins hidden after live crossing"
+    },
+    {
+     "id": "a735317ab831c1b5b8bf",
+     "name": "Pins rotated at same ground scale"
+    },
+    {
+     "id": "111312839b2100d6db62",
+     "name": "Active route mode and speed dark"
+    },
+    {
+     "id": "37f5592c87da27644e21",
+     "name": "Active route mode and speed dark"
+    },
+    {
+     "id": "255215385807376d1cf8",
+     "name": "Demo map idle light"
+    },
+    {
+     "id": "77df68710c9fec5bd5d1",
+     "name": "Demo route active dark"
+    },
+    {
+     "id": "ce37d1d6a98b48aaabc9",
+     "name": "Demo route active dark"
+    },
+    {
+     "id": "891ac4858a1b4510ff46",
+     "name": "Demo route active light"
+    },
+    {
+     "id": "cbf3ca38317c809ee752",
+     "name": "Demo settings light"
+    },
+    {
+     "id": "6ae4fbda8fa69e809d40",
+     "name": "Dropped pin address only top"
+    },
+    {
+     "id": "18b76e65237962e2ed69",
+     "name": "Dropped pin address only wren gate"
+    },
+    {
+     "id": "54cf6a54b87e30a99ff4",
+     "name": "Dropped pin short address"
+    },
+    {
+     "id": "b4a1d353265464ce79a2",
+     "name": "Dropped pin short address"
+    },
+    {
+     "id": "67c6c5a65f6b2fa312e9",
+     "name": "Dropped pin wrapped address"
+    },
+    {
+     "id": "eaa5e90ec13ec6ba5d13",
+     "name": "Dropped pin wrapped address"
+    },
+    {
+     "id": "afae25c09a1f69859418",
+     "name": "First launch deferred pairing settings"
+    },
+    {
+     "id": "0fd4ebd2e6eb293fcec8",
+     "name": "First launch iphone setup"
+    },
+    {
+     "id": "123fa263c701d76c507d",
+     "name": "First launch iphone setup"
+    },
+    {
+     "id": "15e45da03f8be4a49440",
+     "name": "First launch iphone setup"
+    },
+    {
+     "id": "600d2fd2eea832680781",
+     "name": "First launch iphone setup"
+    },
+    {
+     "id": "67ec5822da998fc25b07",
+     "name": "First launch pairing file picker"
+    },
+    {
+     "id": "5532f4c6471d03cecfd6",
+     "name": "First launch pairing options"
+    },
+    {
+     "id": "3491623a41f4708f170c",
+     "name": "First launch save searched pin"
+    },
+    {
+     "id": "e0a387e8ba3e786e71ca",
+     "name": "First launch saved pin after relaunch"
+    },
+    {
+     "id": "4baa5e9102a8cb5a8b21",
+     "name": "First launch saved pin in library"
+    },
+    {
+     "id": "abd35c76b626a0c8f300",
+     "name": "Full directions large text"
+    },
+    {
+     "id": "573640ac9b7826a6b22e",
+     "name": "Map icons moving"
+    },
+    {
+     "id": "7eb0192d89356f5cc3b4",
+     "name": "Route camera fit round trip"
+    },
+    {
+     "id": "616af038386d6c91b52f",
+     "name": "Route search start middle destination"
+    },
+    {
+     "id": "98229620f6aed0b4fdba",
+     "name": "Route search start middle destination"
+    },
+    {
+     "id": "adbefa09d6d68e51fa43",
+     "name": "Route search start middle destination"
+    },
+    {
+     "id": "b61c3dc6163fe3acf234",
+     "name": "Route search start middle destination"
+    },
+    {
+     "id": "1eef8c643bfe8fda1292",
+     "name": "Empty first initial"
+    },
+    {
+     "id": "dac35d4e580334315316",
+     "name": "Pins first initial"
+    },
+    {
+     "id": "8e5e2288dffc04817b32",
+     "name": "Pins repeat initial"
+    },
+    {
+     "id": "fee4430bb108753df391",
+     "name": "Route first initial"
+    },
+    {
+     "id": "edc137d6638dc383c053",
+     "name": "Home map legacy appearance"
+    },
+    {
+     "id": "2c53ebe19f0aa26dd27c",
+     "name": "Research 118 backup settings"
+    },
+    {
+     "id": "b665da4e7e22a03c555c",
+     "name": "Research 118 backup settings"
+    },
+    {
+     "id": "78fb660aa4320af77390",
+     "name": "Research 118 export everything"
+    },
+    {
+     "id": "904cdcf79af83fde0589",
+     "name": "Research 118 export everything"
+    },
+    {
+     "id": "e722a744ba2a3949cd13",
+     "name": "Research 118 exported file"
+    },
+    {
+     "id": "9a5331c9fbbf026005bf",
+     "name": "Research 118 native choose file"
+    },
+    {
+     "id": "9f4953f1aedae1393491",
+     "name": "Research 118 native choose file"
+    },
+    {
+     "id": "11b91c77d04f7dfcf2bf",
+     "name": "Saved pin visibility settings"
+    },
+    {
+     "id": "37d07bfa2a07d1b5bb8e",
+     "name": "Scale 100 ft"
+    },
+    {
+     "id": "08497f32b2c3a1dd923b",
+     "name": "Scale 100 ft detail"
+    },
+    {
+     "id": "763b1e4deefdad264753",
+     "name": "Scale 2 mi"
+    },
+    {
+     "id": "3427d7a0283fd2e05230",
+     "name": "Scale 2 mi detail"
+    },
+    {
+     "id": "497952bd6aad39b24bd4",
+     "name": "Tight turns 25 close fixed map"
+    },
+    {
+     "id": "09c03de28dd9d601ea25",
+     "name": "Tight turns 85 close fixed map"
+    },
+    {
+     "id": "72cf5fd6093a73adfbbe",
+     "name": "Comparison Cards Remain Readable At Accessibility Text Size"
+    },
+    {
+     "id": "bbae4d2b40b1fa90d8d7",
+     "name": "Comparison Cards Remain Readable At Accessibility Text Size"
+    },
+    {
+     "id": "0a4a355a3938959bae9e",
+     "name": "Demo Active Turn In Dark Appearance"
+    },
+    {
+     "id": "bdfff081246611c1ce32",
+     "name": "Demo Active Turn In Dark Appearance"
+    },
+    {
+     "id": "fc0d4f9f631373b9c0c5",
+     "name": "Demo Idle Map Library And Settings"
+    },
+    {
+     "id": "0ab6fc9907b9e82b860b",
+     "name": "Dropped Pin Address Spacing At Largest Text Size"
+    },
+    {
+     "id": "7951fddf520c812b51d5",
+     "name": "First Launch Can Defer Setup And Save ASearched Pin"
+    },
+    {
+     "id": "716af115c19e2f29b2a1",
+     "name": "Fourth Welcome Answer Locks Across Relaunch Until Fresh Installatio"
+    },
+    {
+     "id": "db6afc2c4fba677df07c",
+     "name": "Library Folders And Category Selection"
+    },
+    {
+     "id": "af31d8b4fc7b0d3b8c85",
+     "name": "Panel Shortcuts Reorder And Remove Without Persistent Delete Button"
+    },
+    {
+     "id": "a6362bb94738140ce337",
+     "name": "Route Camera Starts At The Route And Restores Detail After Fit"
+    },
+    {
+     "id": "d2f7a7571483aa92289a",
+     "name": "Route Camera Starts At The Route And Restores Detail After Fit"
+    },
+    {
+     "id": "039ea230d58d381c444a",
+     "name": "Route Search Covers Start Middle And Destination"
+    },
+    {
+     "id": "2ee097518b8f3bb65bdf",
+     "name": "Route Search Covers Start Middle And Destination"
+    },
+    {
+     "id": "51e0332ffdbaeca48a84",
+     "name": "Route Search Covers Start Middle And Destination"
+    },
+    {
+     "id": "6fbadb2db2dff5faa375",
+     "name": "Route Search Covers Start Middle And Destination"
+    },
+    {
+     "id": "9433755c3a77d29b13da",
+     "name": "Saved Pins Cross Cutoff During Pinch And Stay Visible When Rotated"
+    },
+    {
+     "id": "588b877a2f83650048a3",
+     "name": "Empty first final"
+    },
+    {
+     "id": "eb7d00ba951744b645b9",
+     "name": "Pins first final"
+    },
+    {
+     "id": "65a25b27c397fe672809",
+     "name": "Pins repeat final"
+    },
+    {
+     "id": "65f4779b3e0263ec886d",
+     "name": "Route first final"
+    },
+    {
+     "id": "2a88caf75d0e3e5c0cde",
+     "name": "Backup final"
+    },
+    {
+     "id": "2b0028cd8f59530df9a1",
+     "name": "Backup final"
+    },
+    {
+     "id": "4e06b2e40225f13cfb28",
+     "name": "Backup final"
+    },
+    {
+     "id": "679e7d43944adc54172c",
+     "name": "Backup final"
+    },
+    {
+     "id": "31587882aeedbf80066a",
+     "name": "Simulator screenshot 106"
+    },
+    {
+     "id": "4b972c331b598e1421a2",
+     "name": "Simulator screenshot 107"
+    },
+    {
+     "id": "fdaaa6ea558f9efa8e14",
+     "name": "Simulator screenshot 108"
+    },
+    {
+     "id": "26cd3c2e5d979eafef68",
+     "name": "Simulator screenshot 109"
+    },
+    {
+     "id": "6b77322152c71e8fc1cf",
+     "name": "Simulator screenshot 110"
+    },
+    {
+     "id": "608d2f2aa7bd017bb53a",
+     "name": "Simulator screenshot 111"
+    },
+    {
+     "id": "202ff38f3ce6b4d95598",
+     "name": "Simulator screenshot 112"
+    },
+    {
+     "id": "501da9ad157ca6052690",
+     "name": "Simulator screenshot 113"
+    },
+    {
+     "id": "804c86288a012b372ac7",
+     "name": "Simulator screenshot 114"
+    },
+    {
+     "id": "89a969a9bb2a215e8985",
+     "name": "Simulator screenshot 115"
+    },
+    {
+     "id": "2b677066363be9556e89",
+     "name": "Simulator screenshot 116"
+    },
+    {
+     "id": "3298fb881e25fbf2f2bc",
+     "name": "Simulator screenshot 117"
+    },
+    {
+     "id": "e31631cf812b5d109e7e",
+     "name": "Simulator screenshot 118"
+    },
+    {
+     "id": "4c7f9a1e38ecfb42e447",
+     "name": "Simulator screenshot 119"
+    },
+    {
+     "id": "611d57e2250a294a2f16",
+     "name": "Simulator screenshot 120"
+    },
+    {
+     "id": "40085ebf7e8997ee8407",
+     "name": "Simulator screenshot 121"
+    },
+    {
+     "id": "cede195f178e6631e485",
+     "name": "Simulator screenshot 122"
+    },
+    {
+     "id": "752e6d441b07b21c177d",
+     "name": "Simulator screenshot 123"
+    },
+    {
+     "id": "67596ddc6dd7c5d4660e",
+     "name": "Simulator screenshot 124"
+    },
+    {
+     "id": "7adcf1da80ca769f6902",
+     "name": "Simulator screenshot 125"
+    },
+    {
+     "id": "6dba2af74b7bd52b3121",
+     "name": "Simulator screenshot 126"
+    },
+    {
+     "id": "546927966497cba09148",
+     "name": "Simulator screenshot 127"
+    },
+    {
+     "id": "8555e828355a58cf30b9",
+     "name": "Simulator screenshot 128"
+    },
+    {
+     "id": "6d5a5e6d59a30591602f",
+     "name": "Simulator screenshot 129"
+    },
+    {
+     "id": "3b7e26fa8b5b4ed52679",
+     "name": "Simulator screenshot 130"
+    },
+    {
+     "id": "0a6988566dd39af9a810",
+     "name": "Simulator screenshot 131"
+    },
+    {
+     "id": "a58f8e6863ffc6c09b79",
+     "name": "Simulator screenshot 132"
+    },
+    {
+     "id": "be9b943f2c562ce634a9",
+     "name": "Simulator screenshot 133"
+    },
+    {
+     "id": "1cda53a51eeff91d985d",
+     "name": "Simulator screenshot 134"
+    },
+    {
+     "id": "4ee6e61aaf9ad10205a1",
+     "name": "Simulator screenshot 135"
+    },
+    {
+     "id": "a058edeb27760c0f07d1",
+     "name": "Simulator screenshot 136"
+    },
+    {
+     "id": "f47acf06a9deb70a1112",
+     "name": "Simulator screenshot 137"
+    },
+    {
+     "id": "74a955708ed99ec0c663",
+     "name": "Simulator screenshot 138"
+    },
+    {
+     "id": "0ca928f793f45f9ffa25",
+     "name": "Simulator screenshot 139"
+    },
+    {
+     "id": "7e3b0a4d57e7e13672ee",
+     "name": "Simulator screenshot 140"
+    },
+    {
+     "id": "b121128518503222f7c5",
+     "name": "Simulator screenshot 141"
+    },
+    {
+     "id": "d2f222ea3f360b153d89",
+     "name": "Simulator screenshot 142"
+    },
+    {
+     "id": "f974dc1de7c3ae45c6ab",
+     "name": "Simulator screenshot 143"
+    },
+    {
+     "id": "eab69a9fddf38e44bf6b",
+     "name": "Simulator screenshot 144"
+    },
+    {
+     "id": "238d600460881a4cad58",
+     "name": "Simulator screenshot 145"
+    },
+    {
+     "id": "d74a06e95df682876b87",
+     "name": "Simulator screenshot 146"
+    },
+    {
+     "id": "993e162e9264b6ccf1a2",
+     "name": "Simulator screenshot 147"
+    },
+    {
+     "id": "e65144b15960a1032679",
+     "name": "Simulator screenshot 148"
+    },
+    {
+     "id": "eef1118e69e437d73cbf",
+     "name": "Simulator screenshot 149"
+    },
+    {
+     "id": "f75274d88d291ca40857",
+     "name": "Simulator screenshot 150"
+    },
+    {
+     "id": "2d9c6702973d1c9c8bd1",
+     "name": "Simulator screenshot 151"
+    },
+    {
+     "id": "914bb1c12aa8f118222e",
+     "name": "Simulator screenshot 152"
+    },
+    {
+     "id": "93f4f67f5c87c763f4af",
+     "name": "Simulator screenshot 153"
+    },
+    {
+     "id": "55eea042f2298cbd6e21",
+     "name": "Simulator screenshot 154"
+    },
+    {
+     "id": "248f92bc226638819b23",
+     "name": "Simulator screenshot 155"
+    },
+    {
+     "id": "a1f75ec29c163c2b97cb",
+     "name": "Simulator screenshot 156"
+    },
+    {
+     "id": "7c0d4645d3378ce3a0f2",
+     "name": "Simulator screenshot 157"
+    },
+    {
+     "id": "9233686a46651e64bb7b",
+     "name": "Simulator screenshot 158"
+    },
+    {
+     "id": "f3605bd904914a4f28ec",
+     "name": "Simulator screenshot 159"
+    },
+    {
+     "id": "9e69581e55ee64a495f3",
+     "name": "Simulator screenshot 160"
+    },
+    {
+     "id": "8f83a984e1afb992e6a9",
+     "name": "Simulator screenshot 161"
+    },
+    {
+     "id": "9bd197cf5024efd3dddf",
+     "name": "Simulator screenshot 162"
+    },
+    {
+     "id": "a272a2abe7f74f8fc7b9",
+     "name": "Simulator screenshot 163"
+    },
+    {
+     "id": "75828633a4dcfeccc73e",
+     "name": "Simulator screenshot 164"
+    },
+    {
+     "id": "5f324d4a3cb950e05b91",
+     "name": "Simulator screenshot 165"
+    },
+    {
+     "id": "255aa35aa7b3970535c4",
+     "name": "Simulator screenshot 166"
+    },
+    {
+     "id": "44688fe0f0a9dfea3f32",
+     "name": "Simulator screenshot 167"
+    },
+    {
+     "id": "773108093202aaf9c697",
+     "name": "Simulator screenshot 168"
+    },
+    {
+     "id": "761d41c33b5804f0d20c",
+     "name": "Simulator screenshot 169"
+    },
+    {
+     "id": "b4848167162f8b73c9d2",
+     "name": "Simulator screenshot 170"
+    },
+    {
+     "id": "cacbee0e857688dc3da2",
+     "name": "Simulator screenshot 171"
+    },
+    {
+     "id": "ab2649bcb03f94da32bf",
+     "name": "Simulator screenshot 172"
+    },
+    {
+     "id": "f3aa2e44d8e9f5423dfe",
+     "name": "Simulator screenshot 173"
+    },
+    {
+     "id": "0387d46fbb36a6328acb",
+     "name": "Simulator screenshot 174"
+    },
+    {
+     "id": "46b891b457735763721d",
+     "name": "Simulator screenshot 175"
+    },
+    {
+     "id": "7f9acb406c3359b2bfd1",
+     "name": "Simulator screenshot 176"
+    },
+    {
+     "id": "c125485f15ee96fddd3f",
+     "name": "Simulator screenshot 177"
+    },
+    {
+     "id": "4641603da65e823e9695",
+     "name": "Simulator screenshot 178"
+    },
+    {
+     "id": "97ab92891beda6db501a",
+     "name": "Simulator screenshot 179"
+    },
+    {
+     "id": "b89093e230cd6f777124",
+     "name": "Simulator screenshot 180"
+    },
+    {
+     "id": "0c9464453fe5bddd1f27",
+     "name": "Simulator screenshot 181"
+    },
+    {
+     "id": "1c149f54fa1085a73aac",
+     "name": "Simulator screenshot 182"
+    },
+    {
+     "id": "46a0018dff7b30180435",
+     "name": "Simulator screenshot 183"
+    },
+    {
+     "id": "d5a3c9f49a8fb49dd97b",
+     "name": "Simulator screenshot 184"
+    },
+    {
+     "id": "9eb8b843e4ab96bb8b63",
+     "name": "Simulator screenshot 185"
+    },
+    {
+     "id": "522952a43ac6bb4bece8",
+     "name": "Simulator screenshot 186"
+    },
+    {
+     "id": "7d82bcdf541f6f795437",
+     "name": "Simulator screenshot 187"
+    },
+    {
+     "id": "86c8de7247ec8eb5bd82",
+     "name": "Simulator screenshot 188"
+    },
+    {
+     "id": "af1a68a31dbb0df8fa34",
+     "name": "Simulator screenshot 189"
+    },
+    {
+     "id": "00f74cfe01678bc37beb",
+     "name": "Simulator screenshot 190"
+    },
+    {
+     "id": "337fec158f1780e775e1",
+     "name": "Simulator screenshot 191"
+    },
+    {
+     "id": "0a175c10867ddbd449fd",
+     "name": "Simulator screenshot 192"
+    },
+    {
+     "id": "7ff919c998dc343c4271",
+     "name": "Simulator screenshot 193"
+    },
+    {
+     "id": "5777d889d60b143ca162",
+     "name": "Simulator screenshot 194"
+    },
+    {
+     "id": "b8e23b1eb630775097c6",
+     "name": "Simulator screenshot 195"
+    },
+    {
+     "id": "7c81df0ef22db3f75674",
+     "name": "Simulator screenshot 196"
+    },
+    {
+     "id": "e6d58d8a1e9ab02f8b58",
+     "name": "Simulator screenshot 197"
+    },
+    {
+     "id": "2ac980ab39195bfd4b06",
+     "name": "Simulator screenshot 198"
+    },
+    {
+     "id": "11300dc250066bea5610",
+     "name": "Simulator screenshot 199"
+    },
+    {
+     "id": "1d7c2ffbf639b6a884de",
+     "name": "Simulator screenshot 200"
+    },
+    {
+     "id": "01fbabaae023dd33b638",
+     "name": "Simulator screenshot 201"
+    },
+    {
+     "id": "28ce1279964a0b3abc86",
+     "name": "Simulator screenshot 202"
+    },
+    {
+     "id": "bf20f79bddf8418c563d",
+     "name": "Simulator screenshot 203"
+    },
+    {
+     "id": "6c3b8ceda2f6b3e87128",
+     "name": "Simulator screenshot 204"
+    },
+    {
+     "id": "52153f642c4a3ae949d5",
+     "name": "Simulator screenshot 205"
+    },
+    {
+     "id": "594c32415d1c8414f454",
+     "name": "Simulator screenshot 206"
+    },
+    {
+     "id": "c1a1d8f01d8512edaa16",
+     "name": "Simulator screenshot 207"
+    },
+    {
+     "id": "08ee2a9e5930cebcf121",
+     "name": "Simulator screenshot 208"
+    },
+    {
+     "id": "39f64b48c03d670e16be",
+     "name": "Simulator screenshot 209"
+    },
+    {
+     "id": "7b70b5ceb6c72887ba68",
+     "name": "Simulator screenshot 210"
+    },
+    {
+     "id": "8196d93d15b6efbb9400",
+     "name": "Simulator screenshot 211"
+    },
+    {
+     "id": "a0acdd1b102767515870",
+     "name": "Simulator screenshot 212"
+    },
+    {
+     "id": "ede3c5b33f615ca19d26",
+     "name": "Simulator screenshot 213"
+    },
+    {
+     "id": "0f9c0867f5b228cedc1c",
+     "name": "Simulator screenshot 214"
+    },
+    {
+     "id": "71f03c1cc51ecdba1a91",
+     "name": "Simulator screenshot 215"
+    },
+    {
+     "id": "63b00287a6e31e71d0c1",
+     "name": "Simulator screenshot 216"
+    },
+    {
+     "id": "fd40a8bf14b59a6d3864",
+     "name": "Simulator screenshot 217"
+    },
+    {
+     "id": "8ba978bbd863ecdd6db1",
+     "name": "Simulator screenshot 218"
+    },
+    {
+     "id": "22e6adbf12dd7ca3d456",
+     "name": "Simulator screenshot 219"
+    },
+    {
+     "id": "dd99a6c4f8f8abe5b57e",
+     "name": "Simulator screenshot 220"
+    },
+    {
+     "id": "d9f42818d0e4b807a2c2",
+     "name": "Simulator screenshot 221"
+    },
+    {
+     "id": "9805b1d0fc5275818639",
+     "name": "Simulator screenshot 222"
+    },
+    {
+     "id": "cc25a9a5dd026e2931e6",
+     "name": "Simulator screenshot 223"
+    },
+    {
+     "id": "cd2a3aa3b1fc05ee989f",
+     "name": "Simulator screenshot 224"
+    },
+    {
+     "id": "ad83cca1d305a2ba8437",
+     "name": "Simulator screenshot 225"
+    },
+    {
+     "id": "1dff2b593c062cdb6ffc",
+     "name": "Simulator screenshot 226"
+    },
+    {
+     "id": "405cad718f817edf5c32",
+     "name": "Simulator screenshot 227"
+    },
+    {
+     "id": "235dc85b959594a0683c",
+     "name": "Simulator screenshot 228"
+    },
+    {
+     "id": "af38bf76b3355c3c5492",
+     "name": "Simulator screenshot 229"
+    }
+   ]
+  },
+  {
+   "title": "Map and Settings refinements",
+   "version": "2.6.1",
+   "release": "Development build",
+   "notes": [
+    "Restored the build 115 visual baseline, with grouped Settings rows and indented folder contents.",
+    "Added swipe removal for map shortcuts and optional iPhone pairing before the map."
+   ],
+   "number": 117,
+   "photos": [
+    {
+     "id": "7d5eaba9abf400d2d302",
+     "name": "Map"
+    },
+    {
+     "id": "fa43d25f5a6f09756624",
+     "name": "Map"
+    },
+    {
+     "id": "812c9f616b7fa7471243",
+     "name": "Welcome"
+    },
+    {
+     "id": "3f5bc1fbe55772f4cb05",
+     "name": "Privacy"
+    },
+    {
+     "id": "08f8447acb1317bb79bd",
+     "name": "Goal"
+    },
+    {
+     "id": "c84cf53a4ef71bc6475f",
+     "name": "Goal"
+    },
+    {
+     "id": "60d08e7baecc61011728",
+     "name": "Library saved"
+    },
+    {
+     "id": "bd2857d8e200a1bcb93f",
+     "name": "Active route"
+    },
+    {
+     "id": "5613b496bfec43f8de42",
+     "name": "Planner"
+    },
+    {
+     "id": "55067c6f6e0d730ea691",
+     "name": "Prepared route"
+    },
+    {
+     "id": "45dbc2c0d152986306ef",
+     "name": "Comparison large text"
+    },
+    {
+     "id": "dfbcd6fe0a2ccd8a2f07",
+     "name": "Terms"
+    },
+    {
+     "id": "e3e45a23a0dfbd3d1b99",
+     "name": "Terms"
+    },
+    {
+     "id": "386b0be5298660129f06",
+     "name": "Route actions"
+    },
+    {
+     "id": "53a471e0c5861a9c7bbd",
+     "name": "Library folder"
+    },
+    {
+     "id": "b2eacdf92778ac007bce",
+     "name": "Installation locked"
+    },
+    {
+     "id": "a9d76de1dd568ef41e23",
+     "name": "Welcome"
+    },
+    {
+     "id": "d4b83d2aafdb008e1f6f",
+     "name": "Welcome"
+    },
+    {
+     "id": "6a65da0f7e921a9b9b3b",
+     "name": "Privacy"
+    },
+    {
+     "id": "e1eb2c829205ce59b06b",
+     "name": "Privacy"
+    },
+    {
+     "id": "41c9be1e741eec28b80e",
+     "name": "Goal"
+    },
+    {
+     "id": "53786a03d45dd525c623",
+     "name": "Goal"
+    },
+    {
+     "id": "515408617ff1ed36d9a1",
+     "name": "Priority"
+    },
+    {
+     "id": "ee4b0e7165a3bd68e501",
+     "name": "Priority"
+    },
+    {
+     "id": "142de979c8892014c912",
+     "name": "Comparison"
+    },
+    {
+     "id": "8e2f04d12658c286a658",
+     "name": "Comparison"
+    },
+    {
+     "id": "32d4aeb8d5db1cf3012c",
+     "name": "Library"
+    },
+    {
+     "id": "b8a09b0c41d5d02e2e29",
+     "name": "Library"
+    },
+    {
+     "id": "5e009a522a4fdb12bfd9",
+     "name": "Settings"
+    },
+    {
+     "id": "7836f2695fc6f2b212fa",
+     "name": "Settings"
+    },
+    {
+     "id": "5cf9a1a37e72b8196fc8",
+     "name": "Appearance"
+    },
+    {
+     "id": "814ee321ce334b0adce2",
+     "name": "Library saved"
+    },
+    {
+     "id": "0ea9e2669a0faaabba72",
+     "name": "Active route"
+    },
+    {
+     "id": "90b2ac158c3f834ee96f",
+     "name": "Active route"
+    },
+    {
+     "id": "1ea8f208301ff3f48f14",
+     "name": "Planner"
+    },
+    {
+     "id": "596c8e0e1224b21fb142",
+     "name": "Planner"
+    },
+    {
+     "id": "08eeb27408fb9dee67d8",
+     "name": "Prepared route"
+    },
+    {
+     "id": "e926fed2173ee287264f",
+     "name": "Prepared route"
+    },
+    {
+     "id": "3047d2f3e07b2965ed98",
+     "name": "Comparison details"
+    },
+    {
+     "id": "4ee6c9cb5cbf3f8d7948",
+     "name": "Comparison details"
+    },
+    {
+     "id": "06084d2c021eee5b63b6",
+     "name": "Comparison large text"
+    },
+    {
+     "id": "68380708d51f58bc7b2b",
+     "name": "Comparison large text"
+    },
+    {
+     "id": "8171b5cdb297ae9bea69",
+     "name": "Terms"
+    },
+    {
+     "id": "af2a9ab225c640ceaab3",
+     "name": "Terms"
+    },
+    {
+     "id": "2abf7d3b542a096bd5ca",
+     "name": "Appearance defaults"
+    },
+    {
+     "id": "44c01d5804c6209157e9",
+     "name": "Route actions"
+    },
+    {
+     "id": "cc4d3ae19be92ca9d677",
+     "name": "Route actions"
+    },
+    {
+     "id": "2b88318463bda2f3c846",
+     "name": "Library folder"
+    },
+    {
+     "id": "771c7eaee0ad06fadaa5",
+     "name": "Library folder"
+    },
+    {
+     "id": "1ecd72f39761be7de405",
+     "name": "Installation locked"
+    },
+    {
+     "id": "c47adb74655580ab0b84",
+     "name": "Moving narrow light"
+    },
+    {
+     "id": "e99db3cdc2fadab8ae46",
+     "name": "Moving narrow light"
+    },
+    {
+     "id": "92dac902cd9f1f6fb012",
+     "name": "Paused narrow light"
+    },
+    {
+     "id": "b7fd03737345512ecde1",
+     "name": "Paused narrow light"
+    },
+    {
+     "id": "0647ebe7f8dffe8637b5",
+     "name": "Cleared test session"
+    },
+    {
+     "id": "1503e91b01f1fa0dbec2",
+     "name": "Cleared test session"
+    },
+    {
+     "id": "18293aff0ec607aede33",
+     "name": "Search failed"
+    },
+    {
+     "id": "d014e048749b5f6dd62a",
+     "name": "Search failed"
+    },
+    {
+     "id": "648275d3b02b4e085ba3",
+     "name": "Search retried"
+    },
+    {
+     "id": "b9db2405b2ee7d26789a",
+     "name": "Search retried"
+    },
+    {
+     "id": "6117bdced86581901c92",
+     "name": "Search dismissed and resumed"
+    },
+    {
+     "id": "84b49034e6ebe440ac05",
+     "name": "Search dismissed and resumed"
+    },
+    {
+     "id": "e4a690e08369c7012e46",
+     "name": "Pins near active route"
+    },
+    {
+     "id": "fd6b691be71f1f0762c8",
+     "name": "Pins hidden after live crossing"
+    },
+    {
+     "id": "8f999cab7b57ca1c1600",
+     "name": "Pins rotated at same ground scale"
+    },
+    {
+     "id": "41d75a426b49cca26cdf",
+     "name": "Active route mode and speed dark"
+    },
+    {
+     "id": "00196925b6aa05d7f528",
+     "name": "Demo map idle light"
+    },
+    {
+     "id": "fd8be9c9e28673aae355",
+     "name": "Demo route active dark"
+    },
+    {
+     "id": "5d658d485a95469b5769",
+     "name": "Demo route active light"
+    },
+    {
+     "id": "8a11dfdab2b99edeb345",
+     "name": "Demo route active light"
+    },
+    {
+     "id": "13a406782aee5977dd31",
+     "name": "Demo settings light"
+    },
+    {
+     "id": "7a65df1e1a06c229c957",
+     "name": "First launch deferred pairing settings"
+    },
+    {
+     "id": "134bdb66b17953a92de9",
+     "name": "First launch pairing file picker"
+    },
+    {
+     "id": "0f5d63461a74d0782c00",
+     "name": "First launch pairing options"
+    },
+    {
+     "id": "517df5d823e9523a1a5f",
+     "name": "First launch save searched pin"
+    },
+    {
+     "id": "7c848ef8947d9cbe0827",
+     "name": "First launch saved pin after relaunch"
+    },
+    {
+     "id": "a8a0a222d5c9ce5a87f2",
+     "name": "Lock countdown"
+    },
+    {
+     "id": "f6787be8725a5697ccae",
+     "name": "Lock countdown"
+    },
+    {
+     "id": "3fd36eaa1cbcf9f8cd0e",
+     "name": "Lock playing"
+    },
+    {
+     "id": "1e6f555c128bafb8e41b",
+     "name": "Map icons moving"
+    },
+    {
+     "id": "60565c9c9d074b24e04b",
+     "name": "Map icons moving"
+    },
+    {
+     "id": "78e97ec73d404c2ac75c",
+     "name": "Saved route connection lost"
+    },
+    {
+     "id": "d7ab7e7b673808cd7973",
+     "name": "Saved route connection lost"
+    },
+    {
+     "id": "330add98d83034eb27c5",
+     "name": "Saved route preview before start"
+    },
+    {
+     "id": "b9720dadd9bd013b4e75",
+     "name": "Saved route preview before start"
+    },
+    {
+     "id": "99cbac9e97d47120a229",
+     "name": "Saved route reconnected and paused"
+    },
+    {
+     "id": "c41521fef90c1fbd9594",
+     "name": "Saved route reconnected and paused"
+    },
+    {
+     "id": "00fea836bea3eed4c3d0",
+     "name": "Saved route stopped after reconnect"
+    },
+    {
+     "id": "01058821c31d097cdeec",
+     "name": "Saved route stopped after reconnect"
+    },
+    {
+     "id": "405a84aa123aac9e5909",
+     "name": "Scale 100 ft"
+    },
+    {
+     "id": "08497f32b2c3a1dd923b",
+     "name": "Scale 100 ft detail"
+    },
+    {
+     "id": "6297f07bb062c13d3c42",
+     "name": "Scale 2 mi"
+    },
+    {
+     "id": "4dcd8d9ce7091014b791",
+     "name": "Scale 2 mi detail"
+    },
+    {
+     "id": "6044dfb653127c363555",
+     "name": "Moving narrow light"
+    },
+    {
+     "id": "81625e76b0576deee37b",
+     "name": "Paused narrow light"
+    },
+    {
+     "id": "037d569cfe0e08bb74ac",
+     "name": "Search failed"
+    },
+    {
+     "id": "65b2253595d396a1be49",
+     "name": "Search failed"
+    },
+    {
+     "id": "8113ddbbefc878d0cb58",
+     "name": "Search retried"
+    },
+    {
+     "id": "90533da6db69ec55f821",
+     "name": "Search retried"
+    },
+    {
+     "id": "0f46797a1b467c7c32e9",
+     "name": "Search dismissed and resumed"
+    },
+    {
+     "id": "ea3e6401c924ef3c0ac8",
+     "name": "Search dismissed and resumed"
+    },
+    {
+     "id": "2dda91a07959f85fa44e",
+     "name": "Idle solid tray spacing"
+    },
+    {
+     "id": "90a74554a761026b552c",
+     "name": "Pins near active route"
+    },
+    {
+     "id": "ad22e2775fcd3b2935f5",
+     "name": "Pins hidden after live crossing"
+    },
+    {
+     "id": "e23ccb2776221a39b800",
+     "name": "Pins rotated at same ground scale"
+    },
+    {
+     "id": "75fbf15e2949af888d0f",
+     "name": "Settings walk usual speed"
+    },
+    {
+     "id": "ba66da38b49187d6ee6c",
+     "name": "Settings walk usual speed"
+    },
+    {
+     "id": "0d07e9c1316c93cf0609",
+     "name": "New drawn route"
+    },
+    {
+     "id": "980d70ad750c8f415558",
+     "name": "New drawn route"
+    },
+    {
+     "id": "33eef0d320ff180ab125",
+     "name": "New planned route"
+    },
+    {
+     "id": "94a34578607be046227e",
+     "name": "New planned route"
+    },
+    {
+     "id": "22c469d3c70f1878c535",
+     "name": "Ft"
+    },
+    {
+     "id": "17958e955206c15fac79",
+     "name": "Existing speed preserved"
+    },
+    {
+     "id": "bba131ed475968a3b6b3",
+     "name": "Existing speed preserved"
+    },
+    {
+     "id": "c5b01399c2af119cd151",
+     "name": "Mi"
+    },
+    {
+     "id": "9d4a4556c737b815d94e",
+     "name": "Active route mode and speed dark"
+    },
+    {
+     "id": "f4640a36b1e2a3d8b6ee",
+     "name": "Active route mode and speed dark"
+    },
+    {
+     "id": "d2394ee3a2820d06204f",
+     "name": "Demo library light"
+    },
+    {
+     "id": "4317a7eccae3bff13912",
+     "name": "Demo map idle light"
+    },
+    {
+     "id": "6c1fd3e72b3e2b18d1f6",
+     "name": "Demo route active dark"
+    },
+    {
+     "id": "be81ec3cf83b11c96e70",
+     "name": "Demo route active dark"
+    },
+    {
+     "id": "92b57f0d1dee61903667",
+     "name": "Demo route active light"
+    },
+    {
+     "id": "4664725dd2848ebd8927",
+     "name": "Demo settings light"
+    },
+    {
+     "id": "fcb8e1dcd3fa5c60ebe3",
+     "name": "First launch deferred pairing settings"
+    },
+    {
+     "id": "53992d4c912c20f9a1a6",
+     "name": "First launch iphone setup"
+    },
+    {
+     "id": "7f816572e24937e4a06b",
+     "name": "First launch iphone setup"
+    },
+    {
+     "id": "f615e343ed015f286145",
+     "name": "First launch iphone setup"
+    },
+    {
+     "id": "daa68cdf973eb20505ed",
+     "name": "First launch pairing file picker"
+    },
+    {
+     "id": "9992086e9ba37b357f0f",
+     "name": "First launch pairing options"
+    },
+    {
+     "id": "e20728b27499668f57e2",
+     "name": "First launch save searched pin"
+    },
+    {
+     "id": "03e2e4609a0bc700f174",
+     "name": "First launch saved pin after relaunch"
+    },
+    {
+     "id": "2ffaf0083a0af6bf6797",
+     "name": "Home map frosted"
+    },
+    {
+     "id": "b330448b8898603eaeaf",
+     "name": "Home map legacy appearance"
+    },
+    {
+     "id": "49dc9ec548d3d12be1a8",
+     "name": "Map icons moving"
+    },
+    {
+     "id": "80c824d83c91011bf12d",
+     "name": "Quarter mile"
+    },
+    {
+     "id": "7870bb39b9b99fcb7ac9",
+     "name": "Saved pin visibility settings"
+    },
+    {
+     "id": "d402e7d3bb1777907fad",
+     "name": "Saved pin visibility settings"
+    },
+    {
+     "id": "09e23838ef82ae362867",
+     "name": "Saved route connection lost"
+    },
+    {
+     "id": "a23611e79a716a28094b",
+     "name": "Saved route connection lost"
+    },
+    {
+     "id": "931d7ba4650074fcdc78",
+     "name": "Saved route preview before start"
+    },
+    {
+     "id": "fccec95ac2bc48a31c48",
+     "name": "Saved route preview before start"
+    },
+    {
+     "id": "229b4b5fffe992fd8b7d",
+     "name": "Saved route reconnected and paused"
+    },
+    {
+     "id": "c2f7cfeaa455f6cc59df",
+     "name": "Saved route reconnected and paused"
+    },
+    {
+     "id": "b6623b0565d5ad5b829a",
+     "name": "Scale 100 ft"
+    },
+    {
+     "id": "b814860543b93ee0c95c",
+     "name": "Scale 100 ft"
+    },
+    {
+     "id": "4f8c207fa7b3b4dd5ee1",
+     "name": "Scale 2 mi"
+    },
+    {
+     "id": "bc44831f0d4466b10a49",
+     "name": "Scale 2 mi detail"
+    },
+    {
+     "id": "d133afac383ad000152f",
+     "name": "Scale 2 mi detail"
+    },
+    {
+     "id": "e50dfad6a77a0a4a558f",
+     "name": "Scale 2 mi"
+    },
+    {
+     "id": "3d9030abb4a91176c49c",
+     "name": "Comparison Cards Remain Readable At Accessibility Text Size"
+    },
+    {
+     "id": "dee143aa1970bf0155c1",
+     "name": "Demo Active Turn In Dark Appearance"
+    },
+    {
+     "id": "30701ffd3509e67356c3",
+     "name": "Demo Idle Map Library And Settings"
+    },
+    {
+     "id": "90f5e704a4ae9d776fd8",
+     "name": "First Launch Can Defer Setup And Save ASearched Pin"
+    },
+    {
+     "id": "0c51d7dd9f582e678e44",
+     "name": "First Quiz Delays Continue For Three Seconds"
+    },
+    {
+     "id": "c4299e39ab517a078754",
+     "name": "First Quiz Delays Continue For Three Seconds"
+    },
+    {
+     "id": "e288d9d636dd2817e572",
+     "name": "First Quiz Delays Continue For Three Seconds"
+    },
+    {
+     "id": "f8acef1b059592fb3814",
+     "name": "First Quiz Delays Continue For Three Seconds"
+    },
+    {
+     "id": "7b54c5b4058ca2c85459",
+     "name": "Fourth Welcome Answer Locks Across Relaunch Until Fresh Installatio"
+    },
+    {
+     "id": "7f0fa0e542e576088023",
+     "name": "Legal Rows Open Safari And Return To Welcome"
+    },
+    {
+     "id": "a24e777c1e56d9351403",
+     "name": "Legal Rows Open Safari And Return To Welcome"
+    },
+    {
+     "id": "ab95f0af8d81d5c8117a",
+     "name": "Legal Rows Open Safari And Return To Welcome"
+    },
+    {
+     "id": "dee378127fa4cf417b84",
+     "name": "Legal Rows Open Safari And Return To Welcome"
+    },
+    {
+     "id": "e02e8f7670b5c267495e",
+     "name": "Legal Rows Open Safari And Return To Welcome"
+    },
+    {
+     "id": "7a7dd3e1b33b6e87514c",
+     "name": "Library Folders And Category Selection"
+    },
+    {
+     "id": "1ea7322949158904962a",
+     "name": "Movement Speed Reset Restores Mode Default"
+    },
+    {
+     "id": "b2e87c3dc328338178d9",
+     "name": "Movement Speed Reset Restores Mode Default"
+    },
+    {
+     "id": "bb626c9035a6001c8b52",
+     "name": "Movement Speed Reset Restores Mode Default"
+    },
+    {
+     "id": "18544344f20ccfeca644",
+     "name": "No Account Welcome Opens Map Library And Appearance"
+    },
+    {
+     "id": "dd1b02c4f7d87fad53e2",
+     "name": "No Account Welcome Opens Map Library And Appearance"
+    },
+    {
+     "id": "67e41b31ce5b09e286eb",
+     "name": "Panel Shortcuts Reorder And Remove Without Persistent Delete Button"
+    },
+    {
+     "id": "161403f16452776387b5",
+     "name": "Saved Pins Cross Cutoff During Pinch And Stay Visible When Rotated"
+    },
+    {
+     "id": "2804fd922c5b1fd40c99",
+     "name": "Comparison Cards Remain Readable At Accessibility Text Size"
+    },
+    {
+     "id": "3bd8b20bd2ab16aece5c",
+     "name": "Comparison Cards Remain Readable At Accessibility Text Size"
+    },
+    {
+     "id": "44e703ccdd506dd3a21d",
+     "name": "Demo Active Turn In Dark Appearance"
+    },
+    {
+     "id": "69de32a519bfc8cbb281",
+     "name": "Demo Active Turn In Dark Appearance"
+    },
+    {
+     "id": "55c9d0f0bc8a21aa6b1d",
+     "name": "Demo Idle Map Library And Settings"
+    },
+    {
+     "id": "e17a69791fe8277f5ad0",
+     "name": "First Launch Can Defer Setup And Save ASearched Pin"
+    },
+    {
+     "id": "950baaf96fb0ad5fbd1a",
+     "name": "Fourth Welcome Answer Locks Across Relaunch Until Fresh Installation"
+    },
+    {
+     "id": "0e86cb0e661c11e31bc8",
+     "name": "Idle Tray Sits Above Glass Navigation"
+    },
+    {
+     "id": "b4246c54bc6b3afcf514",
+     "name": "Idle Tray Sits Above Glass Navigation"
+    },
+    {
+     "id": "22605dff63460cc720cb",
+     "name": "Idle Tray Sits Above Solid Navigation"
+    },
+    {
+     "id": "f268d45b6f0133e5aa12",
+     "name": "Library Folders And Category Selection"
+    },
+    {
+     "id": "03cba11cb8b0f15d6151",
+     "name": "Minimize Switch Comes Before Preset And Appearance Card Opens At Outer Edge"
+    },
+    {
+     "id": "8b3114e93ee3a6754878",
+     "name": "Minimize Switch Comes Before Preset And Appearance Card Opens At Outer Edge"
+    },
+    {
+     "id": "3947c48bc534505efab8",
+     "name": "Movement Speed Reset Restores Mode Default"
+    },
+    {
+     "id": "3ec38681103f69477bfb",
+     "name": "Movement Speed Reset Restores Mode Default"
+    },
+    {
+     "id": "01c1db774919661035ca",
+     "name": "Moving Pause Resume And Stop"
+    },
+    {
+     "id": "6edd42f21b8c6d43f111",
+     "name": "Moving Pause Resume And Stop"
+    },
+    {
+     "id": "0ab66a2f4f203f2b1f38",
+     "name": "Panel Shortcuts Reorder And Remove Without Persistent Delete Buttons"
+    },
+    {
+     "id": "72d8318f460af479cbce",
+     "name": "Saved Pins Cross Cutoff During Pinch And Stay Visible When Rotated"
+    },
+    {
+     "id": "93a3c55a1f0be769a662",
+     "name": "Saved Route Starts From Preview And Reconnects Paused"
+    },
+    {
+     "id": "d984e8e337f04fc3d85b",
+     "name": "Saved Route Starts From Preview And Reconnects Paused"
+    },
+    {
+     "id": "83c2ef939418f8c8b102",
+     "name": "Search Dismissal And Foreground Interruption"
+    },
+    {
+     "id": "95cd5b02223c3fc6f35b",
+     "name": "Solid And Glass Change Rendered Map Control Preview"
+    },
+    {
+     "id": "4e298bda4edd28bf8aaa",
+     "name": "Usual Speeds Apply To New Routes And Persist"
+    },
+    {
+     "id": "e786096cb2b9fcb97fbd",
+     "name": "Simulator screenshot 196"
+    },
+    {
+     "id": "2f1d9c2991bb9175af45",
+     "name": "Simulator screenshot 197"
+    },
+    {
+     "id": "6d2a47e09f2de6125a7f",
+     "name": "Simulator screenshot 198"
+    },
+    {
+     "id": "dd33417c00df6ac9a870",
+     "name": "Simulator screenshot 199"
+    },
+    {
+     "id": "f1bfa5ce0fa5b3ec6417",
+     "name": "Simulator screenshot 200"
+    },
+    {
+     "id": "68e03c3b40b0a5b240ec",
+     "name": "Simulator screenshot 201"
+    },
+    {
+     "id": "27b1fa381059220758b3",
+     "name": "Simulator screenshot 202"
+    },
+    {
+     "id": "eb51a96405282ec7727e",
+     "name": "Simulator screenshot 203"
+    },
+    {
+     "id": "91eda82976592775a087",
+     "name": "Simulator screenshot 204"
+    },
+    {
+     "id": "24ea6f7c1e113802413f",
+     "name": "Simulator screenshot 205"
+    },
+    {
+     "id": "17e2a6617b28d6952f39",
+     "name": "Simulator screenshot 206"
+    },
+    {
+     "id": "f100217e7ca3a44a4432",
+     "name": "Simulator screenshot 207"
+    },
+    {
+     "id": "3b198c753f338b86d3b6",
+     "name": "Simulator screenshot 208"
+    },
+    {
+     "id": "008407b4888a52236be2",
+     "name": "Simulator screenshot 209"
+    },
+    {
+     "id": "6d130c215c637f3cafcb",
+     "name": "Simulator screenshot 210"
+    },
+    {
+     "id": "12982f3d0322f87bfd08",
+     "name": "Simulator screenshot 211"
+    },
+    {
+     "id": "263a410f11b7c0b9ca9a",
+     "name": "Simulator screenshot 212"
+    },
+    {
+     "id": "efa58332295f2b21ba5d",
+     "name": "Simulator screenshot 213"
+    },
+    {
+     "id": "0b3f07e82f6b9cfb00e7",
+     "name": "Simulator screenshot 214"
+    },
+    {
+     "id": "ece4186d1e609a257959",
+     "name": "Simulator screenshot 215"
+    },
+    {
+     "id": "adab724de885beb1c62b",
+     "name": "Simulator screenshot 216"
+    },
+    {
+     "id": "1c1fcef9bf7826e1aee6",
+     "name": "Simulator screenshot 217"
+    },
+    {
+     "id": "3025731eb1b960f7edd4",
+     "name": "Simulator screenshot 218"
+    },
+    {
+     "id": "31c3b77f6937787c945e",
+     "name": "Simulator screenshot 219"
+    },
+    {
+     "id": "407c3e827cf81d12ceaa",
+     "name": "Simulator screenshot 220"
+    },
+    {
+     "id": "37dfc1ad01c19e84f0b0",
+     "name": "Simulator screenshot 221"
+    },
+    {
+     "id": "3615eb80f44826c61ac8",
+     "name": "Simulator screenshot 222"
+    },
+    {
+     "id": "5e642b089cf8a6df0a71",
+     "name": "Simulator screenshot 223"
+    },
+    {
+     "id": "acce534e6c275e4248cd",
+     "name": "Simulator screenshot 224"
+    },
+    {
+     "id": "df6662e708bf7a6e7c53",
+     "name": "Simulator screenshot 225"
+    },
+    {
+     "id": "b0db2d5345790cf8b37e",
+     "name": "Simulator screenshot 226"
+    },
+    {
+     "id": "523e59a2861d8cb68c94",
+     "name": "Simulator screenshot 227"
+    },
+    {
+     "id": "596d2ca2d1902aac2c55",
+     "name": "Simulator screenshot 228"
+    },
+    {
+     "id": "61692daddef0a4da8137",
+     "name": "Simulator screenshot 229"
+    },
+    {
+     "id": "61ecee389854a383bae4",
+     "name": "Simulator screenshot 230"
+    },
+    {
+     "id": "6ee1962e47df808abf7d",
+     "name": "Simulator screenshot 231"
+    },
+    {
+     "id": "4e94a47ef6b2ba428864",
+     "name": "Simulator screenshot 232"
+    },
+    {
+     "id": "5611c27b04794efa934d",
+     "name": "Simulator screenshot 233"
+    },
+    {
+     "id": "59c4b004216f77504eae",
+     "name": "Simulator screenshot 234"
+    },
+    {
+     "id": "0fc18bbf997f3bf7bafe",
+     "name": "Simulator screenshot 235"
+    },
+    {
+     "id": "0a77ea338389e5d446b0",
+     "name": "Simulator screenshot 236"
+    },
+    {
+     "id": "e20b1fd8a0f906487906",
+     "name": "Simulator screenshot 237"
+    },
+    {
+     "id": "c46fe012701941858c05",
+     "name": "Simulator screenshot 238"
+    },
+    {
+     "id": "6d95859be00902742d92",
+     "name": "Simulator screenshot 239"
+    },
+    {
+     "id": "cdc55c80b5b5109bb34a",
+     "name": "Simulator screenshot 240"
+    },
+    {
+     "id": "f88f7b476565a1d5d834",
+     "name": "Simulator screenshot 241"
+    },
+    {
+     "id": "75c6b30f0485e3e71b82",
+     "name": "Simulator screenshot 242"
+    },
+    {
+     "id": "4c099e81704e34bb495e",
+     "name": "Simulator screenshot 243"
+    },
+    {
+     "id": "ff8f5312682c80e894d9",
+     "name": "Simulator screenshot 244"
+    },
+    {
+     "id": "1644b314061586defcf5",
+     "name": "Simulator screenshot 245"
+    },
+    {
+     "id": "300b9fbf8cd03d6052d8",
+     "name": "Simulator screenshot 246"
+    },
+    {
+     "id": "11e556d59aa1d4854c47",
+     "name": "Simulator screenshot 247"
+    },
+    {
+     "id": "f368be284f009c58dc36",
+     "name": "Simulator screenshot 248"
+    },
+    {
+     "id": "24e04590d95aa070db1d",
+     "name": "Simulator screenshot 249"
+    },
+    {
+     "id": "b76a10e492030e14b888",
+     "name": "Simulator screenshot 250"
+    },
+    {
+     "id": "419e724b445c5dde79c3",
+     "name": "Simulator screenshot 251"
+    },
+    {
+     "id": "1e22eebc09f9b6d95526",
+     "name": "Simulator screenshot 252"
+    },
+    {
+     "id": "c4341d99703abe95ca50",
+     "name": "Simulator screenshot 253"
+    },
+    {
+     "id": "182a9668238fb0b15d63",
+     "name": "Simulator screenshot 254"
+    },
+    {
+     "id": "e87b3d06845c9a6167b3",
+     "name": "Simulator screenshot 255"
+    },
+    {
+     "id": "7bcdad9488baa342e5ee",
+     "name": "Simulator screenshot 256"
+    },
+    {
+     "id": "e57dd2d135a91f13543c",
+     "name": "Simulator screenshot 257"
+    },
+    {
+     "id": "79c4a1de666cc217a4a0",
+     "name": "Simulator screenshot 258"
+    },
+    {
+     "id": "e7710c896de9dfd9eb2e",
+     "name": "Simulator screenshot 259"
+    },
+    {
+     "id": "fcc4429ba11e8acc3137",
+     "name": "Simulator screenshot 260"
+    },
+    {
+     "id": "02cb8acfc55893ab3a9e",
+     "name": "Simulator screenshot 261"
+    },
+    {
+     "id": "57409b39858dabc43ac7",
+     "name": "Simulator screenshot 262"
+    },
+    {
+     "id": "83abef1b5da0194cc9fb",
+     "name": "Simulator screenshot 263"
+    },
+    {
+     "id": "c000c989caf2ae40a4e2",
+     "name": "Simulator screenshot 264"
+    },
+    {
+     "id": "88932905b14364a2b7eb",
+     "name": "Simulator screenshot 265"
+    },
+    {
+     "id": "f084dcc30ef2187890d8",
+     "name": "Simulator screenshot 266"
+    },
+    {
+     "id": "05ad19c151cb58efa059",
+     "name": "Simulator screenshot 267"
+    },
+    {
+     "id": "4cc866cab363058fe3d8",
+     "name": "Simulator screenshot 268"
+    },
+    {
+     "id": "d5391308b48d2c50e727",
+     "name": "Simulator screenshot 269"
+    },
+    {
+     "id": "98d6c1017ec841245910",
+     "name": "Simulator screenshot 270"
+    },
+    {
+     "id": "65ce7787358fad17d0be",
+     "name": "Simulator screenshot 271"
+    },
+    {
+     "id": "39de2843be78e442fb2c",
+     "name": "Simulator screenshot 272"
+    },
+    {
+     "id": "330c1f8dbda4ef808740",
+     "name": "Simulator screenshot 273"
+    },
+    {
+     "id": "5602c43b1042809238d6",
+     "name": "Simulator screenshot 274"
+    },
+    {
+     "id": "a8c6d9e64e8031ab925c",
+     "name": "Simulator screenshot 275"
+    },
+    {
+     "id": "7ad4db6986e7e1d88d62",
+     "name": "Simulator screenshot 276"
+    },
+    {
+     "id": "5fc76639284d036ab36e",
+     "name": "Simulator screenshot 277"
+    },
+    {
+     "id": "c47e71a9af1911f5b7ed",
+     "name": "Simulator screenshot 278"
+    },
+    {
+     "id": "268b12987b7a8cb4bb81",
+     "name": "Simulator screenshot 279"
+    },
+    {
+     "id": "7937c8270d1c0f4e50c3",
+     "name": "Simulator screenshot 280"
+    },
+    {
+     "id": "8e87af0cbf4373b0a780",
+     "name": "Simulator screenshot 281"
+    },
+    {
+     "id": "21f1c1be893effb372aa",
+     "name": "Simulator screenshot 282"
+    },
+    {
+     "id": "6056bd1e47aa67eaccb9",
+     "name": "Simulator screenshot 283"
+    },
+    {
+     "id": "fa08fbf25cf334d8ce11",
+     "name": "Simulator screenshot 284"
+    },
+    {
+     "id": "2c6eb68b984240ca350a",
+     "name": "Simulator screenshot 285"
+    },
+    {
+     "id": "0e9feca4a8404c2dfd0f",
+     "name": "Simulator screenshot 286"
+    },
+    {
+     "id": "20d47b8066e49b040394",
+     "name": "Simulator screenshot 287"
+    },
+    {
+     "id": "3bb5577c93497c260e16",
+     "name": "Simulator screenshot 288"
+    },
+    {
+     "id": "100afff28d03588d6f23",
+     "name": "Simulator screenshot 289"
+    },
+    {
+     "id": "ec4a37a93069c16e6ec7",
+     "name": "Simulator screenshot 290"
+    },
+    {
+     "id": "ebcba9059c6676e263c9",
+     "name": "Simulator screenshot 291"
+    },
+    {
+     "id": "4c0a7cb3994728a6f579",
+     "name": "Simulator screenshot 292"
+    },
+    {
+     "id": "7c0ba635d6e51b974c82",
+     "name": "Simulator screenshot 293"
+    },
+    {
+     "id": "2e60f370437881ba95cd",
+     "name": "Simulator screenshot 294"
+    },
+    {
+     "id": "deeabc94257ed6acac32",
+     "name": "Simulator screenshot 295"
+    },
+    {
+     "id": "d901cb36a2a98f00be23",
+     "name": "Simulator screenshot 296"
+    },
+    {
+     "id": "0de0f0752b6dfe2b9800",
+     "name": "Simulator screenshot 297"
+    },
+    {
+     "id": "7e15fcb22478861f4008",
+     "name": "Simulator screenshot 298"
+    },
+    {
+     "id": "bf3fb92f2ddcb3663207",
+     "name": "Simulator screenshot 299"
+    },
+    {
+     "id": "6485e2d60a329f42a06b",
+     "name": "Simulator screenshot 300"
+    },
+    {
+     "id": "e3a6089564e10954594e",
+     "name": "Simulator screenshot 301"
+    },
+    {
+     "id": "be4ceae97078d321ef71",
+     "name": "Simulator screenshot 302"
+    },
+    {
+     "id": "25e453bb483c3544f181",
+     "name": "Simulator screenshot 303"
+    },
+    {
+     "id": "ce3848c0a45ede7212cf",
+     "name": "Simulator screenshot 304"
+    },
+    {
+     "id": "50b22621a315aa152c34",
+     "name": "Simulator screenshot 305"
+    },
+    {
+     "id": "3d6b880ed7f5c345efc2",
+     "name": "Simulator screenshot 306"
+    },
+    {
+     "id": "1fdcc9123a2edbe79290",
+     "name": "Simulator screenshot 307"
+    },
+    {
+     "id": "2a5bab4f69570be513af",
+     "name": "Simulator screenshot 308"
+    },
+    {
+     "id": "2acdd9ee4bcb76e08e67",
+     "name": "Simulator screenshot 309"
+    },
+    {
+     "id": "4a98139d6d01631f3dfe",
+     "name": "Simulator screenshot 310"
+    },
+    {
+     "id": "d748ea957d79d2a5ae1b",
+     "name": "Simulator screenshot 311"
+    },
+    {
+     "id": "31c7755121462cf707a6",
+     "name": "Simulator screenshot 312"
+    },
+    {
+     "id": "f3bd8ad0eee3f4d5720f",
+     "name": "Simulator screenshot 313"
+    }
+   ]
+  },
+  {
+   "title": "Coastal welcome and Favorites-first Library",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Added the coastal welcome and simplified the first run.",
+    "Put Favorites first in the four Library tabs, removed Library search and refined route controls."
+   ],
+   "number": 116,
+   "photos": [
+    {
+     "id": "511a2dd1897c640acb9e",
+     "name": "Map"
+    },
+    {
+     "id": "b93dbf96a419b089b730",
+     "name": "Map"
+    },
+    {
+     "id": "0667985e60e2d33bf699",
+     "name": "Welcome"
+    },
+    {
+     "id": "4b353e8fdb987a2664af",
+     "name": "Welcome"
+    },
+    {
+     "id": "c6fbf67698e212045b25",
+     "name": "Privacy"
+    },
+    {
+     "id": "d517ab041ae49fc97bb5",
+     "name": "Privacy"
+    },
+    {
+     "id": "3bb4ed32a875451a3c60",
+     "name": "Goal"
+    },
+    {
+     "id": "da5b135447ffb1713e10",
+     "name": "Goal"
+    },
+    {
+     "id": "d370a0518c5d06ccd05a",
+     "name": "Priority"
+    },
+    {
+     "id": "eee6c2bfcaec27a85c58",
+     "name": "Priority"
+    },
+    {
+     "id": "6aa1031abc4d5fd64f48",
+     "name": "Comparison"
+    },
+    {
+     "id": "a9fd4588a402b8310eae",
+     "name": "Comparison"
+    },
+    {
+     "id": "f45a0b094abecae5e1d7",
+     "name": "Library"
+    },
+    {
+     "id": "ff03e5719c45cc1a2df5",
+     "name": "Library"
+    },
+    {
+     "id": "277136f27a3deff6e021",
+     "name": "Settings"
+    },
+    {
+     "id": "d4375142c7e2bb8ff047",
+     "name": "Settings"
+    },
+    {
+     "id": "0d6f96ca6c5b4acdfa5d",
+     "name": "Appearance"
+    },
+    {
+     "id": "f14a17466f888b4e0659",
+     "name": "Appearance"
+    },
+    {
+     "id": "19a9aed93b0b1d8bdbf9",
+     "name": "Library saved"
+    },
+    {
+     "id": "db88feed70f8afba44c6",
+     "name": "Library saved"
+    },
+    {
+     "id": "6fd83e33f6becfd8aef4",
+     "name": "Active route"
+    },
+    {
+     "id": "86ae646e67bd8fa8c07d",
+     "name": "Active route"
+    },
+    {
+     "id": "9da39480a461c2c0af5a",
+     "name": "Active route"
+    },
+    {
+     "id": "f115327a6586fd98fe9c",
+     "name": "Active route"
+    },
+    {
+     "id": "19a60cc09b3746050877",
+     "name": "Planner"
+    },
+    {
+     "id": "ca675dce693776112d70",
+     "name": "Planner"
+    },
+    {
+     "id": "0729051c1f7a3ac8a7e2",
+     "name": "Prepared route"
+    },
+    {
+     "id": "396ffc874ce036fc582f",
+     "name": "Prepared route"
+    },
+    {
+     "id": "9913d47d1bfb51cf74cc",
+     "name": "Comparison details"
+    },
+    {
+     "id": "b6d7d31ed8884c24ea42",
+     "name": "Comparison details"
+    },
+    {
+     "id": "c08444c759556e0098e3",
+     "name": "Comparison large text"
+    },
+    {
+     "id": "eb7f9dfc0435eaa0c9f0",
+     "name": "Comparison large text"
+    },
+    {
+     "id": "09a60bca49e74f905a83",
+     "name": "Terms"
+    },
+    {
+     "id": "7f30a5590b9d94482808",
+     "name": "Terms"
+    },
+    {
+     "id": "0e604b2e9d6bf604e93e",
+     "name": "Route actions"
+    },
+    {
+     "id": "2bb2a147765b162f1028",
+     "name": "Route actions"
+    },
+    {
+     "id": "2dcb3a0c2a0a61487228",
+     "name": "Route actions"
+    },
+    {
+     "id": "8b6f25bbe38d9f7c598d",
+     "name": "Route actions"
+    },
+    {
+     "id": "0eed0aa2f5a306a0578b",
+     "name": "Library folder"
+    },
+    {
+     "id": "2b308072c8c12379b93e",
+     "name": "Library folder"
+    },
+    {
+     "id": "49c132bd7a9ae009c315",
+     "name": "Recently deleted selection"
+    },
+    {
+     "id": "52d190e347184a14de22",
+     "name": "Recently deleted selection"
+    },
+    {
+     "id": "88ed8a043f06dd7a75a7",
+     "name": "Recently deleted selection"
+    },
+    {
+     "id": "56fd465c0b334f87104a",
+     "name": "Failed test only"
+    },
+    {
+     "id": "bddf15a26d95f3fd9267",
+     "name": "Failed test only"
+    },
+    {
+     "id": "d00b065224a74496b437",
+     "name": "Library empty"
+    },
+    {
+     "id": "a0a3421dc432c6000463",
+     "name": "Demo map idle light"
+    },
+    {
+     "id": "af67542f35654bc923fb",
+     "name": "Demo map idle light"
+    },
+    {
+     "id": "204705b305a156d42485",
+     "name": "Demo route active dark"
+    },
+    {
+     "id": "29a1ac6fb10b09cf73a9",
+     "name": "Demo route active dark"
+    },
+    {
+     "id": "314f10b966bf3fc01b77",
+     "name": "Demo route active dark"
+    },
+    {
+     "id": "e304d3a4e355b69f8892",
+     "name": "Demo route active dark"
+    },
+    {
+     "id": "69e743bb9ec549dd657b",
+     "name": "Demo settings light"
+    },
+    {
+     "id": "931d3f62f6318c7e3ea6",
+     "name": "Demo settings light"
+    },
+    {
+     "id": "6fc3e2bf76b3eb27ed0b",
+     "name": "First launch deferred pairing settings"
+    },
+    {
+     "id": "9882cccb9cf5e7ee381a",
+     "name": "First launch deferred pairing settings"
+    },
+    {
+     "id": "01b35e149174954fd18f",
+     "name": "First launch pairing file picker"
+    },
+    {
+     "id": "05325cfc114fa8436c12",
+     "name": "First launch pairing file picker"
+    },
+    {
+     "id": "b3ea1cb4a704a1be4388",
+     "name": "First launch pairing options"
+    },
+    {
+     "id": "bdc9da5cf91fb9c52e04",
+     "name": "First launch pairing options"
+    },
+    {
+     "id": "1a71672715a89d76beaf",
+     "name": "First launch save searched pin"
+    },
+    {
+     "id": "36932637d5861adcb9eb",
+     "name": "First launch save searched pin"
+    },
+    {
+     "id": "5e0ee883295b318bc980",
+     "name": "First launch save searched pin"
+    },
+    {
+     "id": "c33aebb50c2a6aee3925",
+     "name": "First launch save searched pin"
+    },
+    {
+     "id": "08306fcda44e48194170",
+     "name": "First launch saved pin after relaunch"
+    },
+    {
+     "id": "2d28d1549d39febcb572",
+     "name": "First launch saved pin after relaunch"
+    },
+    {
+     "id": "6aed044fa6e84e0717c5",
+     "name": "First launch saved pin after relaunch"
+    },
+    {
+     "id": "7793280cd3a2a84ef987",
+     "name": "First launch saved pin after relaunch"
+    },
+    {
+     "id": "66237fc4cdf2f7a4be0f",
+     "name": "Simulated cellular fresh teleport rejected"
+    },
+    {
+     "id": "f2e93731ae05b479574a",
+     "name": "Simulated cellular fresh teleport rejected"
+    },
+    {
+     "id": "5458a8e5ba03a53af6eb",
+     "name": "Simulated connection loss details"
+    },
+    {
+     "id": "e3b45bd8509dc0cafa4b",
+     "name": "Simulated connection loss details"
+    },
+    {
+     "id": "61b48a33fd751993fea3",
+     "name": "Preview your route"
+    },
+    {
+     "id": "9197b8aff9cd1421dd18",
+     "name": "Plan every stop"
+    },
+    {
+     "id": "a8224bb4dcda40f00bfb",
+     "name": "Save your places"
+    },
+    {
+     "id": "741a227717871b9b21d4",
+     "name": "Active route"
+    },
+    {
+     "id": "24afde79bd623090f46a",
+     "name": "Github screenshot strip"
+    },
+    {
+     "id": "bf35112e76331518608d",
+     "name": "Library"
+    },
+    {
+     "id": "c9e524fc28710efdc561",
+     "name": "Planner"
+    },
+    {
+     "id": "efa94d8e32d51caaccb6",
+     "name": "Route"
+    },
+    {
+     "id": "873f0f5598c945773464",
+     "name": "Comparison Rows Remain Readable At Accessibility Text Size"
+    },
+    {
+     "id": "8d2c83e5750c4ecabfff",
+     "name": "Comparison Rows Remain Readable At Accessibility Text Size"
+    },
+    {
+     "id": "1a60a95d1ed441cf7552",
+     "name": "Demo Active Turn In Dark Appearance"
+    },
+    {
+     "id": "77d05772dc38c854afcb",
+     "name": "Demo Active Turn In Dark Appearance"
+    },
+    {
+     "id": "9aa57bce5e32eb340ff1",
+     "name": "Demo Active Turn In Dark Appearance"
+    },
+    {
+     "id": "fd91d0d190393aced98f",
+     "name": "Demo Active Turn In Dark Appearance"
+    },
+    {
+     "id": "301492b6a0664033c093",
+     "name": "Demo Idle Map Library And Settings"
+    },
+    {
+     "id": "84f028bcbc937bed42a3",
+     "name": "Failed State Offers Recovery"
+    },
+    {
+     "id": "a14e845e80ec82572ba8",
+     "name": "Failed State Offers Recovery"
+    },
+    {
+     "id": "0ea4c49575a4cbfc45c1",
+     "name": "First Launch Can Defer Setup And Save ASearched Pin"
+    },
+    {
+     "id": "d8c4df281044fdbeb745",
+     "name": "First Launch Can Defer Setup And Save ASearched Pin"
+    },
+    {
+     "id": "16cf5f02f854f04fe573",
+     "name": "Fresh Cellular Teleport Explains Wi Fi Before Starting"
+    },
+    {
+     "id": "4c56237bbc0a7a6c5329",
+     "name": "Fresh Cellular Teleport Explains Wi Fi Before Starting"
+    },
+    {
+     "id": "b0b4d991676e5d128a09",
+     "name": "Library Empty State"
+    },
+    {
+     "id": "52a1e95d9479176bf1c1",
+     "name": "Library Folders And Category Selection"
+    },
+    {
+     "id": "5c3ca302bf1ae973fe82",
+     "name": "Library Folders Search And Category Selection"
+    },
+    {
+     "id": "29d8b1179f830ac6e8e9",
+     "name": "Recently Deleted Selection Spans Library Categories"
+    },
+    {
+     "id": "daa9275eb528478a6c6f",
+     "name": "Recently Deleted Selection Spans Library Categories"
+    },
+    {
+     "id": "e505d84dbd3897d2194a",
+     "name": "Recently Deleted Selection Spans Library Categories"
+    },
+    {
+     "id": "9193e67eba109785f508",
+     "name": "Simulator screenshot 100"
+    },
+    {
+     "id": "e190706d2405df82ffb7",
+     "name": "Simulator screenshot 101"
+    },
+    {
+     "id": "5e54f9a38a7705e1350a",
+     "name": "Simulator screenshot 102"
+    },
+    {
+     "id": "4107d87c2d7bfb7372b7",
+     "name": "Simulator screenshot 103"
+    },
+    {
+     "id": "fe9b3ebd463b07b0078f",
+     "name": "Simulator screenshot 104"
+    },
+    {
+     "id": "31be4a0704e343b7412b",
+     "name": "Simulator screenshot 105"
+    },
+    {
+     "id": "e80bdcde152058402cd9",
+     "name": "Simulator screenshot 106"
+    },
+    {
+     "id": "cac26c9e987a64247390",
+     "name": "Simulator screenshot 107"
+    },
+    {
+     "id": "508f4c444e2adc0e95a1",
+     "name": "Simulator screenshot 108"
+    },
+    {
+     "id": "60955f4c9b2804a34207",
+     "name": "Simulator screenshot 109"
+    },
+    {
+     "id": "7ff88d3d80ad034b5eb5",
+     "name": "Simulator screenshot 110"
+    },
+    {
+     "id": "466222a74e44d7e98c10",
+     "name": "Simulator screenshot 111"
+    },
+    {
+     "id": "eaca39fdaed7e4607462",
+     "name": "Simulator screenshot 112"
+    },
+    {
+     "id": "53d6bb6616b11aa9e4f8",
+     "name": "Simulator screenshot 113"
+    },
+    {
+     "id": "64179e77c2106f16cf30",
+     "name": "Simulator screenshot 114"
+    },
+    {
+     "id": "ad30b8d2a3ca8205aed4",
+     "name": "Simulator screenshot 115"
+    },
+    {
+     "id": "23bf59ccde69599f27ef",
+     "name": "Simulator screenshot 116"
+    },
+    {
+     "id": "b1a34a3090e98c9b954a",
+     "name": "Simulator screenshot 117"
+    },
+    {
+     "id": "4d2772abb1d8008fb4e9",
+     "name": "Simulator screenshot 118"
+    },
+    {
+     "id": "fedb6e088990686e6850",
+     "name": "Simulator screenshot 119"
+    },
+    {
+     "id": "fc92a720da6da9aa2f31",
+     "name": "Simulator screenshot 120"
+    },
+    {
+     "id": "8f64917dc57a05da8a76",
+     "name": "Simulator screenshot 121"
+    },
+    {
+     "id": "60311975159ef3b87b6a",
+     "name": "Simulator screenshot 122"
+    },
+    {
+     "id": "daa94f1db054d444e8b3",
+     "name": "Simulator screenshot 123"
+    },
+    {
+     "id": "4830e66441c89498849e",
+     "name": "Simulator screenshot 124"
+    },
+    {
+     "id": "d9fec3df7c27f4ecbec1",
+     "name": "Simulator screenshot 125"
+    },
+    {
+     "id": "c46bdfa26cbfc838c09f",
+     "name": "Simulator screenshot 126"
+    },
+    {
+     "id": "373d8e1fddb9cc5d80f0",
+     "name": "Simulator screenshot 127"
+    },
+    {
+     "id": "87177bab5065010b8ad4",
+     "name": "Simulator screenshot 128"
+    },
+    {
+     "id": "408168e976f26605f4fb",
+     "name": "Simulator screenshot 129"
+    },
+    {
+     "id": "d2e107a09c5739dba6b3",
+     "name": "Simulator screenshot 130"
+    },
+    {
+     "id": "81f8955e0224335d311e",
+     "name": "Simulator screenshot 131"
+    },
+    {
+     "id": "cc12465b8b6b4ac2f6d4",
+     "name": "Simulator screenshot 132"
+    },
+    {
+     "id": "9ac7f78951c76d8f875a",
+     "name": "Simulator screenshot 133"
+    },
+    {
+     "id": "75d1e723f2edaab772fb",
+     "name": "Simulator screenshot 134"
+    },
+    {
+     "id": "2f236f4ef51ed7518474",
+     "name": "Simulator screenshot 135"
+    },
+    {
+     "id": "e7a22a37e0b18cb84e32",
+     "name": "Simulator screenshot 136"
+    },
+    {
+     "id": "2bae27e70e804cbda61c",
+     "name": "Simulator screenshot 137"
+    },
+    {
+     "id": "8f5b908ec69aa6fb9f21",
+     "name": "Simulator screenshot 138"
+    },
+    {
+     "id": "0d1a9c2bf6d42c70a164",
+     "name": "Simulator screenshot 139"
+    },
+    {
+     "id": "f756ad024457e05f3277",
+     "name": "Simulator screenshot 140"
+    },
+    {
+     "id": "f5c67be3a6cc9001134d",
+     "name": "Simulator screenshot 141"
+    },
+    {
+     "id": "867fdfc5e2b812f65cf3",
+     "name": "Simulator screenshot 142"
+    },
+    {
+     "id": "2960c2749fb1af4ca783",
+     "name": "Simulator screenshot 143"
+    },
+    {
+     "id": "e0300594eef0648a41f2",
+     "name": "Simulator screenshot 144"
+    },
+    {
+     "id": "593175e884840f1a588a",
+     "name": "Simulator screenshot 145"
+    }
+   ]
+  },
+  {
+   "title": "Shorter welcome and Library actions",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Added a dedicated nine-feature comparison.",
+    "Gave the empty Library full-width Find a place and Create a route actions."
+   ],
+   "number": 115,
+   "photos": [
+    {
+     "id": "1ab193eb966aca9d5597",
+     "name": "Map"
+    },
+    {
+     "id": "3b3d094f4430c9826fd4",
+     "name": "Map"
+    },
+    {
+     "id": "60946e62063b407d3e3e",
+     "name": "Comparison large text"
+    },
+    {
+     "id": "6c910ffa661e70b0f1f7",
+     "name": "Welcome"
+    },
+    {
+     "id": "d262d01943b2307068fc",
+     "name": "Welcome"
+    },
+    {
+     "id": "73d9829f2af2a2896a95",
+     "name": "Ready"
+    },
+    {
+     "id": "b6e5a6973828693a6c00",
+     "name": "Ready"
+    },
+    {
+     "id": "46608cbf1a24c6cae147",
+     "name": "Goal"
+    },
+    {
+     "id": "8f1ac8a6fed2df9fd3e5",
+     "name": "Goal"
+    },
+    {
+     "id": "5f43e629e34ac6ed8cae",
+     "name": "Priority"
+    },
+    {
+     "id": "8d81dd4917ca8896a6fa",
+     "name": "Priority"
+    },
+    {
+     "id": "07e21f1b599459522b75",
+     "name": "Comparison"
+    },
+    {
+     "id": "f87a5859810f062f9ff1",
+     "name": "Comparison"
+    },
+    {
+     "id": "59093dcb809e4cc57865",
+     "name": "Library"
+    },
+    {
+     "id": "61b43cc55bbd2a958ced",
+     "name": "Library"
+    },
+    {
+     "id": "8a54d505f1c3bebd19f9",
+     "name": "Settings"
+    },
+    {
+     "id": "8e86c40bbe72f3291c8f",
+     "name": "Settings"
+    },
+    {
+     "id": "70b49ad52eb90b79e87f",
+     "name": "Appearance"
+    },
+    {
+     "id": "18448719b1a1cd38a12a",
+     "name": "Library saved"
+    },
+    {
+     "id": "629f7d84121a5fd510c7",
+     "name": "Library saved"
+    },
+    {
+     "id": "17f37969e07552c545bb",
+     "name": "Active route"
+    },
+    {
+     "id": "a6fb7e7ff0a74eba5826",
+     "name": "Active route"
+    },
+    {
+     "id": "2c1998992718b4216677",
+     "name": "Planner"
+    },
+    {
+     "id": "8472f14d718600c30add",
+     "name": "Planner"
+    },
+    {
+     "id": "7c7fb94b1615e8b51651",
+     "name": "Prepared route"
+    },
+    {
+     "id": "c90de896466176713ad3",
+     "name": "Prepared route"
+    },
+    {
+     "id": "7d66c5b0cc5c751dde36",
+     "name": "Comparison details"
+    },
+    {
+     "id": "87859a31fc3d087a6723",
+     "name": "Comparison details"
+    },
+    {
+     "id": "f560e16c6b7d250b509f",
+     "name": "Comparison large text"
+    },
+    {
+     "id": "a9a30789b111107f67a2",
+     "name": "Preview your route"
+    },
+    {
+     "id": "4e521aa787d7f3528b1a",
+     "name": "Plan every stop"
+    },
+    {
+     "id": "b56b4d172057821bffc2",
+     "name": "Save your places"
+    },
+    {
+     "id": "95057e8fb5470153ab30",
+     "name": "Active route"
+    },
+    {
+     "id": "4e2afe14b8da7c06cdbf",
+     "name": "Github screenshot strip"
+    },
+    {
+     "id": "ce630aa2c99c2b703bb9",
+     "name": "Library"
+    },
+    {
+     "id": "3fc094418c3907b6eb6b",
+     "name": "Planner"
+    },
+    {
+     "id": "8d5889acb7aa6becdbff",
+     "name": "Route"
+    },
+    {
+     "id": "45f9996584ffa4ef9c10",
+     "name": "Demo map idle light"
+    },
+    {
+     "id": "b8526a8e6ba4bf8a1b93",
+     "name": "Demo map idle light"
+    },
+    {
+     "id": "69d2e81869226ecf5479",
+     "name": "Demo route active dark"
+    },
+    {
+     "id": "6d3228fce57ec362565a",
+     "name": "Demo route active dark"
+    },
+    {
+     "id": "5a0088525e74f933fb86",
+     "name": "Demo settings light"
+    },
+    {
+     "id": "62c144c785e64d3c1ff0",
+     "name": "Demo settings light"
+    },
+    {
+     "id": "a1226f19a06b3c07953e",
+     "name": "First launch pairing file picker"
+    },
+    {
+     "id": "a64048aeaaacd5528932",
+     "name": "First launch pairing file picker"
+    },
+    {
+     "id": "12687eb94d5cea871fa6",
+     "name": "First launch pairing options"
+    },
+    {
+     "id": "6e623e33c7ecf006b3e1",
+     "name": "First launch pairing options"
+    },
+    {
+     "id": "286ca5a5e4048d94ea42",
+     "name": "First launch save searched pin"
+    },
+    {
+     "id": "84e6d7a2251370ac0383",
+     "name": "First launch save searched pin"
+    },
+    {
+     "id": "92a519f41f170f4cfa48",
+     "name": "First launch save searched pin"
+    },
+    {
+     "id": "d1b293253a0fcee491ca",
+     "name": "First launch save searched pin"
+    },
+    {
+     "id": "35079dbbd2191a4e4f18",
+     "name": "First launch saved pin after relaunch"
+    },
+    {
+     "id": "4716bb93e2cf2470a20d",
+     "name": "First launch saved pin after relaunch"
+    },
+    {
+     "id": "be62742a1ef893b684c2",
+     "name": "First launch saved pin after relaunch"
+    },
+    {
+     "id": "57c7d7adbe74644cce26",
+     "name": "First launch saved pin in library"
+    },
+    {
+     "id": "c9651f59ccddf2309cf8",
+     "name": "First launch saved pin in library"
+    },
+    {
+     "id": "ccb051550fb560fc84dc",
+     "name": "First launch saved pin in library"
+    },
+    {
+     "id": "db6ff2bf543961cbf074",
+     "name": "First launch saved pin in library"
+    },
+    {
+     "id": "61d8bfd5b652b8e8c82b",
+     "name": "Comparison Rows Remain Readable At Accessibility Text Size"
+    },
+    {
+     "id": "65a5a1d2f9897c63503f",
+     "name": "Comparison Rows Remain Readable At Accessibility Text Size"
+    },
+    {
+     "id": "941b8ea9211d04407f03",
+     "name": "Demo Active Turn In Dark Appearance"
+    },
+    {
+     "id": "bcb980abf4c7fef92390",
+     "name": "Demo Active Turn In Dark Appearance"
+    },
+    {
+     "id": "df1b0c703592ff83d9e9",
+     "name": "Demo Idle Map Library And Settings"
+    },
+    {
+     "id": "907166a4139567b8bcc1",
+     "name": "First Launch Can Defer Setup And Save ASearched Pin"
+    },
+    {
+     "id": "ab328f2ff00611a74c20",
+     "name": "First Launch Can Defer Setup And Save ASearched Pin"
+    },
+    {
+     "id": "c227f8bccc0097093cb3",
+     "name": "First Launch Can Defer Setup And Save ASearched Pin"
+    },
+    {
+     "id": "4afaf5bf6b779d9af845",
+     "name": "No Account Welcome Opens Map Library And Appearance"
+    },
+    {
+     "id": "479ccb88330c77d0fb6a",
+     "name": "Simulator screenshot 68"
+    },
+    {
+     "id": "b2e089d9dc8d137534f2",
+     "name": "Simulator screenshot 69"
+    },
+    {
+     "id": "684ae0fb986783157ce2",
+     "name": "Simulator screenshot 70"
+    },
+    {
+     "id": "36200ea5884ddc4747b7",
+     "name": "Simulator screenshot 71"
+    },
+    {
+     "id": "06c02679797df21831bd",
+     "name": "Simulator screenshot 72"
+    },
+    {
+     "id": "ee3f011ef8c358be56fc",
+     "name": "Simulator screenshot 73"
+    },
+    {
+     "id": "1759a7322d46d6a2549a",
+     "name": "Simulator screenshot 74"
+    },
+    {
+     "id": "a02307ad405a449e9c37",
+     "name": "Simulator screenshot 75"
+    },
+    {
+     "id": "65f50f81806383b3e3da",
+     "name": "Simulator screenshot 76"
+    },
+    {
+     "id": "0f5ed2995d2d75b9ad10",
+     "name": "Simulator screenshot 77"
+    },
+    {
+     "id": "02e3b0bcfc454d5faf1f",
+     "name": "Simulator screenshot 78"
+    },
+    {
+     "id": "053b8bd3038f3717faf9",
+     "name": "Simulator screenshot 79"
+    },
+    {
+     "id": "ef8a9458308480709104",
+     "name": "Simulator screenshot 80"
+    },
+    {
+     "id": "655136b510cd9f7bffa3",
+     "name": "Simulator screenshot 81"
+    },
+    {
+     "id": "f5c7d07ea5ce4b269a74",
+     "name": "Simulator screenshot 82"
+    },
+    {
+     "id": "e78dae158c7b16ebc4f0",
+     "name": "Simulator screenshot 83"
+    },
+    {
+     "id": "0ea3c63b30d61923a357",
+     "name": "Simulator screenshot 84"
+    },
+    {
+     "id": "6eb426999b60e9bbf371",
+     "name": "Simulator screenshot 85"
+    },
+    {
+     "id": "42a8deb3cde512fa7cba",
+     "name": "Simulator screenshot 86"
+    },
+    {
+     "id": "abe34adfd503dbede662",
+     "name": "Simulator screenshot 87"
+    },
+    {
+     "id": "8b956402146296269084",
+     "name": "Simulator screenshot 88"
+    },
+    {
+     "id": "ce9161fdb80f8a1ddced",
+     "name": "Simulator screenshot 89"
+    },
+    {
+     "id": "f8104de2f374d74a3783",
+     "name": "Simulator screenshot 90"
+    },
+    {
+     "id": "97bffa87baeac6174730",
+     "name": "Simulator screenshot 91"
+    },
+    {
+     "id": "e86dc9adef9803b066ec",
+     "name": "Simulator screenshot 92"
+    },
+    {
+     "id": "e7aa6339c235a6d58eb6",
+     "name": "Simulator screenshot 93"
+    },
+    {
+     "id": "56c8b5e6ae130504231e",
+     "name": "Simulator screenshot 94"
+    }
+   ]
+  },
+  {
+   "title": "Guided welcome and app comparison",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Added a skippable welcome, two preference questions and a three-app comparison.",
+    "Added a way to replay the welcome guide from Settings."
+   ],
+   "number": 114,
+   "photos": [
+    {
+     "id": "af9d6317246273f4c0ba",
+     "name": "Map"
+    },
+    {
+     "id": "eb2e460e614bc5f49b02",
+     "name": "Map"
+    },
+    {
+     "id": "22fe133d1d4e8bb07b1b",
+     "name": "Map"
+    },
+    {
+     "id": "0c6430039fa2e89d02ff",
+     "name": "Welcome"
+    },
+    {
+     "id": "927ec086b1465d8e6e1d",
+     "name": "Welcome"
+    },
+    {
+     "id": "35f57fbb6f2d6e7030f2",
+     "name": "Ready"
+    },
+    {
+     "id": "70bc15bf2292c4e88df8",
+     "name": "Ready"
+    },
+    {
+     "id": "1fe9ec1270f91b5219fd",
+     "name": "Goal"
+    },
+    {
+     "id": "75b24caa14ed761fade3",
+     "name": "Goal"
+    },
+    {
+     "id": "b27b36014a956f92bce7",
+     "name": "Priority"
+    },
+    {
+     "id": "cf79f2ac2059b6803841",
+     "name": "Priority"
+    },
+    {
+     "id": "c31f26ce417391fc7b61",
+     "name": "Comparison"
+    },
+    {
+     "id": "caaa8ec6c08484d4218e",
+     "name": "Comparison"
+    },
+    {
+     "id": "13da6d9b1419a2f76909",
+     "name": "Library"
+    },
+    {
+     "id": "a07ece94da14ec285b0a",
+     "name": "Library"
+    },
+    {
+     "id": "61223e22575694a7113b",
+     "name": "Settings"
+    },
+    {
+     "id": "a6c3c52702fbee2f09ab",
+     "name": "Settings"
+    },
+    {
+     "id": "41572207f7afde767aba",
+     "name": "Appearance"
+    },
+    {
+     "id": "e074445efc71c8062735",
+     "name": "Appearance"
+    },
+    {
+     "id": "66bcc80b0c1c1da9904a",
+     "name": "Library saved"
+    },
+    {
+     "id": "9b888a51ea1b0b86d73b",
+     "name": "Library saved"
+    },
+    {
+     "id": "2eb646ef2656540ecd9b",
+     "name": "Active route"
+    },
+    {
+     "id": "aadbec628d8a2db3e28c",
+     "name": "Active route"
+    },
+    {
+     "id": "1315e04baa410bed7cb3",
+     "name": "Planner"
+    },
+    {
+     "id": "1a05c9909c9cc41308ea",
+     "name": "Planner"
+    },
+    {
+     "id": "254d28fad57af01bdec9",
+     "name": "Prepared route"
+    },
+    {
+     "id": "4afea0e55283535bc9fe",
+     "name": "Prepared route"
+    },
+    {
+     "id": "949b364346ef8444ad80",
+     "name": "Welcome"
+    },
+    {
+     "id": "0c0040731d6ca3544b4f",
+     "name": "Ready"
+    },
+    {
+     "id": "96a2c4220a40ae33ab7d",
+     "name": "Goal"
+    },
+    {
+     "id": "75846b947c519f5cfe9f",
+     "name": "Priority"
+    },
+    {
+     "id": "0136bc1755e1abbe2367",
+     "name": "Comparison"
+    },
+    {
+     "id": "7a868f996d2ecafd316d",
+     "name": "Library"
+    },
+    {
+     "id": "dea3deacd71022e43763",
+     "name": "Settings"
+    },
+    {
+     "id": "93609e23d8396f9e3d9a",
+     "name": "Appearance"
+    },
+    {
+     "id": "bb3bb4875f02ef185ee0",
+     "name": "Library saved"
+    },
+    {
+     "id": "69a997272c66ddc14474",
+     "name": "Planner"
+    },
+    {
+     "id": "f5684b57bc9fbff74ae6",
+     "name": "Comparison details"
+    },
+    {
+     "id": "11130a36dc379c449d89",
+     "name": "Comparison large text"
+    },
+    {
+     "id": "49013a8fe421e76cdd75",
+     "name": "Demo map idle light"
+    },
+    {
+     "id": "4e0ef4e7ee9c255706f3",
+     "name": "Demo map idle light"
+    },
+    {
+     "id": "ce561d9037f8bfd13fed",
+     "name": "Demo route active dark"
+    },
+    {
+     "id": "e928130b235878e4a2de",
+     "name": "Demo route active dark"
+    },
+    {
+     "id": "71f746fb773e8d7077f4",
+     "name": "Demo settings light"
+    },
+    {
+     "id": "cd7dd306f7dbb8ae85de",
+     "name": "Demo settings light"
+    },
+    {
+     "id": "a6f716896200d7a2569f",
+     "name": "First launch pairing file picker"
+    },
+    {
+     "id": "d7f403afbb9226503fda",
+     "name": "First launch pairing file picker"
+    },
+    {
+     "id": "401ff37d7965376cad72",
+     "name": "First launch pairing options"
+    },
+    {
+     "id": "6485b45bbdcf11023c0e",
+     "name": "First launch pairing options"
+    },
+    {
+     "id": "116deafe02e935560485",
+     "name": "First launch save searched pin"
+    },
+    {
+     "id": "41d992ec866896097a4c",
+     "name": "First launch save searched pin"
+    },
+    {
+     "id": "51915127d43301a92c9c",
+     "name": "First launch save searched pin"
+    },
+    {
+     "id": "ab9db45385aa4dec98f6",
+     "name": "First launch save searched pin"
+    },
+    {
+     "id": "095ddc0a4e13c630ccec",
+     "name": "First launch saved pin after relaunch"
+    },
+    {
+     "id": "33ea4c74f1e85257a24e",
+     "name": "First launch saved pin after relaunch"
+    },
+    {
+     "id": "5d9a18f1e8ae820bc8cf",
+     "name": "First launch saved pin after relaunch"
+    },
+    {
+     "id": "e53f2cd15209e78378a3",
+     "name": "First launch saved pin after relaunch"
+    },
+    {
+     "id": "279a5239632376688c01",
+     "name": "First launch saved pin in library"
+    },
+    {
+     "id": "cedfdbebc37e4afc1595",
+     "name": "First launch saved pin in library"
+    },
+    {
+     "id": "f282a3664a16b4872f66",
+     "name": "Preview your route"
+    },
+    {
+     "id": "bc6e5bf71798788b1a2c",
+     "name": "Plan every stop"
+    },
+    {
+     "id": "655b6a26132089f7f47b",
+     "name": "Save your places"
+    },
+    {
+     "id": "7bd6a780074d320ab154",
+     "name": "Github screenshot strip"
+    },
+    {
+     "id": "c40dedeed3d532fe9ac4",
+     "name": "Library"
+    },
+    {
+     "id": "3495f762837f86e24158",
+     "name": "Planner"
+    },
+    {
+     "id": "7dd8fac007e131d5c206",
+     "name": "Route"
+    },
+    {
+     "id": "9e76e9b5764d34d9f86d",
+     "name": "Demo map idle light"
+    },
+    {
+     "id": "08270eff41669c073ed5",
+     "name": "Demo settings light"
+    },
+    {
+     "id": "fda7f0ce03b17d267261",
+     "name": "First launch pairing file picker"
+    },
+    {
+     "id": "0c88acc638ea57bd193f",
+     "name": "First launch pairing options"
+    },
+    {
+     "id": "063c8e4e541d9c9c1e3d",
+     "name": "First launch save searched pin"
+    },
+    {
+     "id": "a1c362f93771568b1786",
+     "name": "First launch save searched pin"
+    },
+    {
+     "id": "c1e8a2062bbb6295ce0b",
+     "name": "First launch saved pin after relaunch"
+    },
+    {
+     "id": "c9931d1a12bf9a2c4bd3",
+     "name": "First launch saved pin in library"
+    },
+    {
+     "id": "17442a73b4b3fbd4c701",
+     "name": "Demo Active Turn In Dark Appearance"
+    },
+    {
+     "id": "58f2db0e69c8870b3d1b",
+     "name": "Demo Active Turn In Dark Appearance"
+    },
+    {
+     "id": "38c164f4dd17323e9248",
+     "name": "Demo Idle Map Library And Settings"
+    },
+    {
+     "id": "7d07003760b8119e4f1d",
+     "name": "Demo Idle Map Library And Settings"
+    },
+    {
+     "id": "daa4a0a7c48e4e2422ed",
+     "name": "First Launch Can Defer Setup And Save ASearched Pin"
+    },
+    {
+     "id": "e75aebe363063064ce83",
+     "name": "First Launch Can Defer Setup And Save ASearched Pin"
+    },
+    {
+     "id": "78730e12acf47c3c4611",
+     "name": "Comparison Rows Remain Readable At Accessibility Text Size"
+    },
+    {
+     "id": "20cac693dbe9fcc9c88c",
+     "name": "Demo Idle Map Library And Settings"
+    },
+    {
+     "id": "4cd3c8cc099d975a1774",
+     "name": "First Launch Can Defer Setup And Save ASearched Pin"
+    },
+    {
+     "id": "b392ced313bfd67260a9",
+     "name": "Simulator screenshot 84"
+    },
+    {
+     "id": "0a27d722e292c81c6543",
+     "name": "Simulator screenshot 85"
+    },
+    {
+     "id": "94375cc295f481d3b938",
+     "name": "Simulator screenshot 86"
+    },
+    {
+     "id": "b87d37bc88dd3bb5e62a",
+     "name": "Simulator screenshot 87"
+    },
+    {
+     "id": "4b8a6d823d56f0414d3c",
+     "name": "Simulator screenshot 88"
+    },
+    {
+     "id": "7d0929068919b75a7bc7",
+     "name": "Simulator screenshot 89"
+    },
+    {
+     "id": "e2d5fba09cf2db75d732",
+     "name": "Simulator screenshot 90"
+    },
+    {
+     "id": "baa019598c51932f0d77",
+     "name": "Simulator screenshot 91"
+    },
+    {
+     "id": "ae2cfe79a5a8189021a3",
+     "name": "Simulator screenshot 92"
+    },
+    {
+     "id": "ea92f23b6d2402ac2feb",
+     "name": "Simulator screenshot 93"
+    },
+    {
+     "id": "2ec0ca97089a7e920a75",
+     "name": "Simulator screenshot 94"
+    },
+    {
+     "id": "5835cf4c6e3895b4cb32",
+     "name": "Simulator screenshot 95"
+    },
+    {
+     "id": "1ac9b49b17f6091eef51",
+     "name": "Simulator screenshot 96"
+    },
+    {
+     "id": "90277e8dd6cb4f2cdf6c",
+     "name": "Simulator screenshot 97"
+    },
+    {
+     "id": "5ff57007b755c19dd711",
+     "name": "Simulator screenshot 98"
+    },
+    {
+     "id": "8a1214c6da571bc20be2",
+     "name": "Simulator screenshot 99"
+    }
+   ]
+  },
+  {
+   "title": "Welcome, Map and Library redesign",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Packaged the interface revision covering the welcome flow, map, Library and Appearance."
+   ],
+   "number": 113,
+   "photos": []
+  },
+  {
+   "title": "Stop, joystick and map feedback",
+   "version": "2.6.1",
+   "release": "Development build",
+   "notes": [
+    "Stopped local movement immediately while retaining an unacknowledged clear in Connection details.",
+    "Refined joystick tracking and feedback for search and direction controls."
+   ],
+   "number": 112,
+   "photos": [
+    {
+     "id": "978e67179ab12567062d",
+     "name": "Redesign 01 welcome"
+    },
+    {
+     "id": "c1715a9a25adf301bbc5",
+     "name": "Redesign 02 map"
+    },
+    {
+     "id": "cae134e6093467765029",
+     "name": "Redesign 03 library"
+    },
+    {
+     "id": "e4bfcc6fa37938737551",
+     "name": "Redesign 04 settings"
+    },
+    {
+     "id": "95024d8307a3967f2764",
+     "name": "Redesign 05 appearance"
+    }
+   ]
+  },
+  {
+   "title": "Route jumps and map presets",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Added acknowledged jumps, leg editing and map presets.",
+    "Added compact interface options and a speed shortcut."
+   ],
+   "number": 111,
+   "photos": []
+  },
+  {
+   "title": "Direct Wi-Fi connection test",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Added Development VPN controls to Settings and the map.",
+    "Added a direct Wi-Fi pairing test for sending location commands."
+   ],
+   "number": 110,
+   "photos": []
+  },
+  {
+   "title": "Development VPN phone test",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Packaged the host app, Live Activity extension and experimental development tunnel for a phone test.",
+    "Added a one-minute connection test and native VPN status controls."
+   ],
+   "number": 109,
+   "photos": []
+  },
+  {
+   "title": "Map markers and joystick timing",
+   "version": "2.6.1",
+   "release": "Development build",
+   "notes": [
+    "Used acknowledged movement timing for the joystick.",
+    "Updated marker animation, map zoom handling and the planner."
+   ],
+   "number": 108,
+   "photos": [
+    {
+     "id": "eb928b730e2c5e719e10",
+     "name": "Empty first initial"
+    },
+    {
+     "id": "c32c3c4bebf9dda3bc09",
+     "name": "Empty repeat initial"
+    },
+    {
+     "id": "bc7076497f42321ee455",
+     "name": "Pins first initial"
+    },
+    {
+     "id": "d8d697f2bdd55b077832",
+     "name": "Pins repeat initial"
+    },
+    {
+     "id": "7c8b9270d093ce9c56c8",
+     "name": "Route first initial"
+    },
+    {
+     "id": "98b4575064a319057086",
+     "name": "Route repeat initial"
+    },
+    {
+     "id": "91b22737da5789951b92",
+     "name": "Connection details single help"
+    },
+    {
+     "id": "cbfe40505313a7d563c4",
+     "name": "Connection help retained location"
+    },
+    {
+     "id": "185cec1c2dc3eda93495",
+     "name": "Held place label"
+    },
+    {
+     "id": "5c8e86a00e9e4ea01d7d",
+     "name": "Home map glass"
+    },
+    {
+     "id": "8bc246d2b90598b6248a",
+     "name": "Home map solid"
+    },
+    {
+     "id": "7cada65149f348008a57",
+     "name": "Joystick tray collapsed"
+    },
+    {
+     "id": "812415b90f3c1991d196",
+     "name": "Joystick tray expanded"
+    },
+    {
+     "id": "e20bfd509d011c79c589",
+     "name": "Moving route close"
+    },
+    {
+     "id": "ddd91c2da7371850ccef",
+     "name": "Moving route wide"
+    },
+    {
+     "id": "547d4694ed1da20f61c1",
+     "name": "Prepared route tray collapsed"
+    },
+    {
+     "id": "05983154e0b3699c89c9",
+     "name": "Prepared route tray expanded"
+    },
+    {
+     "id": "e6c5d996aeee662a73e8",
+     "name": "Preview glass"
+    },
+    {
+     "id": "5c2dc8ca5afdb177b5a7",
+     "name": "Preview solid"
+    },
+    {
+     "id": "9f02c7f927dc1dd0b2ba",
+     "name": "Recent fixed pin keyboard"
+    },
+    {
+     "id": "941b96b1b07485179c42",
+     "name": "Route leg recalculated drive"
+    },
+    {
+     "id": "c3dfaabadfc364013930",
+     "name": "Route leg restored walk"
+    },
+    {
+     "id": "e78418d70ca94f36b44a",
+     "name": "Route planner after path restore"
+    },
+    {
+     "id": "912e3516025ee4f67ae8",
+     "name": "Route tray collapsed"
+    },
+    {
+     "id": "141f9daa3a1dc51b2e9e",
+     "name": "Route tray expanded"
+    },
+    {
+     "id": "02c75239336c4d2bb595",
+     "name": "Saved pin visibility settings"
+    },
+    {
+     "id": "692b468eb9adf732e086",
+     "name": "Star fixed pin keyboard"
+    },
+    {
+     "id": "196fe93b21fff0d76c23",
+     "name": "Turn by turn step largest text"
+    },
+    {
+     "id": "40f825801a8ca2b3e77f",
+     "name": "Poster pin"
+    },
+    {
+     "id": "12dc02361d9fabcef84a",
+     "name": "Poster planner"
+    },
+    {
+     "id": "f8545ab3225b69de14f5",
+     "name": "Poster route"
+    },
+    {
+     "id": "390e041acd5cb13d51f1",
+     "name": "Pins repeat final"
+    },
+    {
+     "id": "218ed68019ad6dd1a866",
+     "name": "Route repeat final"
+    }
+   ]
+  },
+  {
+   "title": "Route search and Live Activities",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Refined route search, directions, Live Activities and themed controls.",
+    "Integrated and verified the Rust component in the iPhone package."
+   ],
+   "number": 107,
+   "photos": []
+  },
+  {
+   "title": "Interface size adjustment",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Added a live interface-size slider and preview in Appearance.",
+    "Verified navigation, relaunch and maximum accessibility text size."
+   ],
+   "number": 106,
+   "photos": []
+  },
+  {
+   "title": "Route guidance and setup",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Refined route guidance and setup.",
+    "Simulator checks covered map gestures, accessible route controls, search recovery and backup export."
+   ],
+   "number": 105,
+   "photos": []
+  },
+  {
+   "title": "Native tab navigation",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Kept native tab navigation across appearance settings.",
+    "Verified route context and route jumps in simulator checks."
+   ],
+   "number": 104,
+   "photos": []
+  },
+  {
+   "title": "Route reading and marker previews",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Kept the selected direction stable while reading and improved scrolling at larger text sizes.",
+    "Matched marker previews to the selected map palette."
+   ],
+   "number": 103,
+   "photos": []
+  },
+  {
+   "title": "Course-up navigation",
+   "version": "2.6.1",
+   "release": "Development build",
+   "notes": [
+    "Added course-up follow and native directions paging.",
+    "Separated map icon choices."
+   ],
+   "number": 102,
+   "photos": []
+  },
+  {
+   "title": "Swipe between route guidance and search",
+   "version": "2.6.1",
+   "release": "Development build",
+   "notes": [
+    "Added swipe navigation between the guidance and search views while following a route."
+   ],
+   "number": 101,
+   "photos": []
+  },
+  {
+   "title": "Route pacing and map controls",
+   "version": "2.6.1",
+   "release": "Development build",
+   "notes": [
+    "Updated route cleanup and stop pacing.",
+    "Refined selective import, reset choices and map camera controls."
+   ],
+   "number": 100,
+   "photos": []
+  },
+  {
+   "title": "Movement pacing and traffic lights",
+   "version": "2.6.1",
+   "release": "Historical release record",
+   "notes": [
+    "Preserved elapsed-time pacing across pauses, restarts and green waypoints.",
+    "Included simulated traffic lights in route timing and avoided bursts after delayed location writes."
+   ],
+   "number": 98,
+   "photos": []
+  },
+  {
+   "title": "Files, address cards and cellular Stop",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Preserved track names through GPX review and kept long addresses readable.",
+    "Added cellular Stop confirmation and introduced simulated traffic lights."
+   ],
+   "number": 97,
+   "photos": []
+  },
+  {
+   "title": "Map controls and import review",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Added marker-symbol selection and improved route-start camera focus.",
+    "Refined backup review and path choices when changing a leg’s movement mode."
+   ],
+   "number": 96,
+   "photos": []
+  },
+  {
+   "title": "Pairing privacy and backup recovery",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Redacted pairing PINs from exported diagnostics.",
+    "Checked saved trips before presenting an export and restored the precise copy selected in recovery."
+   ],
+   "number": 95,
+   "photos": []
+  },
+  {
+   "title": "Saved-route editing",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Adding a stop from map search updates the original saved route.",
+    "Retained its favorite and folder, while unsaved routes could still be saved as new."
+   ],
+   "number": 94,
+   "photos": []
+  },
+  {
+   "title": "Route search and connection continuity",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Separated Add stop from Save pin during route search.",
+    "Reused matching developer connections during network changes and corrected update comparisons."
+   ],
+   "number": 93,
+   "photos": []
+  },
+  {
+   "title": "GPX corners and recovery copies",
+   "version": "2.6.1",
+   "release": "Development build",
+   "notes": [
+    "Preserved original GPX corners during interpolation.",
+    "Improved recovery-history export, individual-copy restore and import cancellation."
+   ],
+   "number": 92,
+   "photos": []
+  },
+  {
+   "title": "GPX and saved-place recovery",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Review GPX tracks, routes and waypoints before adding them to the planner.",
+    "Added recovery tools for damaged saved-place data and reduced idle diagnostics."
+   ],
+   "number": 91,
+   "photos": []
+  },
+  {
+   "title": "Pin gestures and recovery selection",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Corrected saved-pin visibility during zoom and rotation.",
+    "Improved pin holds and maintained sweep selection while Recently Deleted rows update."
+   ],
+   "number": 90,
+   "photos": []
+  },
+  {
+   "title": "Routes, pins and a simpler Library",
+   "version": "2.6.1",
+   "release": "Public release",
+   "notes": [
+    "Published the route-leg, usual-speed, favorites, pin styling and backup changes on the stable update channel.",
+    "Uses the features and fixes from build 88."
+   ],
+   "url": "https://github.com/N3moStudio/Elsepin-Releases/releases/tag/v2.6.1",
+   "number": 89,
+   "photos": []
+  },
+  {
+   "title": "Native backup file selection",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Added explicit selection and cancellation in the native backup picker.",
+    "Read provider files in the background and retained pasted-text import."
+   ],
+   "number": 88,
+   "photos": []
+  },
+  {
+   "title": "Usual speeds and reusable itineraries",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Applied usual speeds to new routes and newly selected modes.",
+    "Let saved itineraries be recalculated without entering the stops again."
+   ],
+   "number": 87,
+   "photos": []
+  },
+  {
+   "title": "Live pin visibility while zooming",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Updated saved pins during pinch gestures.",
+    "Kept the visibility threshold consistent when the map rotates."
+   ],
+   "number": 86,
+   "photos": []
+  },
+  {
+   "title": "Pairing cancellation and recovery",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Fixed races affecting pairing cancellation, retry and import.",
+    "Clarified recovery messages."
+   ],
+   "number": 85,
+   "photos": []
+  },
+  {
+   "title": "Map tray spacing",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Corrected the bottom spacing of the idle and active-route trays."
+   ],
+   "number": 84,
+   "photos": []
+  },
+  {
+   "title": "Adaptive map controls",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Wrapped map controls and kept route commands reachable.",
+    "Improved search retry and accessibility."
+   ],
+   "number": 83,
+   "photos": []
+  },
+  {
+   "title": "Map scale and pin visibility",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Added a native map scale and a pin-visibility range from 0.5 to 20 miles across.",
+    "Included the visibility setting in backups."
+   ],
+   "number": 82,
+   "photos": []
+  },
+  {
+   "title": "Pin editing and search",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Stabilized the pin editor and made custom emoji explicit.",
+    "Refined zoom filtering, pin and route search, and cancellation of a queued route."
+   ],
+   "number": 81,
+   "photos": []
+  },
+  {
+   "title": "Planner maps and cycling routes",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Kept the planner map visible and added city or area search.",
+    "Improved cycling fallback, preservation of paths and pin editing."
+   ],
+   "number": 80,
+   "photos": []
+  },
+  {
+   "title": "Favorites and larger editing maps",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Added separate save and favorite actions and larger editing maps.",
+    "Added Redo for area corners, next-route handoff and emoji choices."
+   ],
+   "number": 79,
+   "photos": []
+  },
+  {
+   "title": "Pin labels and route actions",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Displayed pin names during routes and simplified the map trays.",
+    "Separated destination and Add stop actions and clarified when paths would be recalculated."
+   ],
+   "number": 78,
+   "photos": []
+  },
+  {
+   "title": "Saved-pin crash fix",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Fixed the saved-pin annotation crash identified on an iPhone running build 76."
+   ],
+   "number": 77,
+   "photos": []
+  },
+  {
+   "title": "Demo library and sweep selection",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Isolated development data from the main Library.",
+    "Added sweep selection in Recently Deleted and hardened map input."
+   ],
+   "number": 76,
+   "photos": []
+  },
+  {
+   "title": "Route previews and Library swipes",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Kept route previews after a failed start and improved route smoothing.",
+    "Added swipe actions and grouped import review."
+   ],
+   "number": 75,
+   "photos": []
+  },
+  {
+   "title": "Keep or recalculate a route",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Added explicit path choices, leg controls and destination options.",
+    "Expanded the Add stop map and improved Back gestures."
+   ],
+   "number": 74,
+   "photos": []
+  },
+  {
+   "title": "Edit individual route legs",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Allowed separate speed and movement mode for individual legs.",
+    "Protected route previews and retained planned routes in Recents."
+   ],
+   "number": 73,
+   "photos": []
+  },
+  {
+   "title": "Route and connection handoff",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Refreshed service connections for movement and Stop and repaired search transitions.",
+    "Bounded directions requests and added incident diagnostics."
+   ],
+   "number": 72,
+   "photos": []
+  },
+  {
+   "title": "Pin controls and endpoint checks",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Made larger pins selectable and compacted the selection controls.",
+    "Improved endpoint checks, Stop text and resource diagnostics."
+   ],
+   "number": 71,
+   "photos": []
+  },
+  {
+   "title": "Saved map layers",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Added switches for saved pins and area outlines.",
+    "Map layers persist and saved overlays are reused."
+   ],
+   "number": 70,
+   "photos": []
+  },
+  {
+   "title": "Independent pins and favorites",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Separated saving from favoriting and added favorite routes and recent routes.",
+    "Added area search and bounded along-route and category search."
+   ],
+   "number": 69,
+   "photos": []
+  },
+  {
+   "title": "Trip recovery and compact route card",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Added bounded automatic trip recovery and clearer interrupted-session status.",
+    "Made the route card collapsible."
+   ],
+   "number": 68,
+   "photos": []
+  },
+  {
+   "title": "Request progress indicators",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Added native progress indicators for active requests.",
+    "Used static feedback with reduced motion or low power."
+   ],
+   "number": 67,
+   "photos": []
+  },
+  {
+   "title": "Incident exports and helper status",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Added bounded incident exports and session events.",
+    "Separated provider errors and shared helper polling."
+   ],
+   "number": 66,
+   "photos": []
+  },
+  {
+   "title": "Native compiler fixes",
+   "version": "2.6.1",
+   "release": "Development build",
+   "notes": [
+    "Resolved compiler warnings in certificate and location delegate code.",
+    "Native compilation was validated."
+   ],
+   "number": 65,
+   "photos": []
+  },
+  {
+   "title": "Route touches and stop search",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Improved how map touches select a route.",
+    "Added along-route stop discovery."
+   ],
+   "number": 64,
+   "photos": []
+  },
+  {
+   "title": "Route search and arrival estimates",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Improved search submission and cancellation.",
+    "Updated simulated arrival estimates and location-write pacing."
+   ],
+   "number": 63,
+   "photos": []
+  },
+  {
+   "title": "Setup guide and compact route controls",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Updated theme and setup presentation, including all travel modes in the pairing guide.",
+    "Refined compact route and Dynamic Island layouts."
+   ],
+   "number": 62,
+   "photos": []
+  },
+  {
+   "title": "Pairing codes during setup",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Show pairing codes in Live Activities and notifications.",
+    "Refined the native setup flow and Settings search spacing."
+   ],
+   "number": 61,
+   "photos": []
+  },
+  {
+   "title": "Bloom and simpler appearance controls",
+   "version": "2.6.1",
+   "release": "Verified test package",
+   "notes": [
+    "Made Bloom the default and mapped older Abyss preferences to Bloom.",
+    "Simplified type and surface controls while retaining earlier backup compatibility."
+   ],
+   "number": 60,
+   "photos": []
+  },
+  {
+   "title": "Shift becomes Elsepin",
+   "version": "2.6.0",
+   "release": "Public release",
+   "notes": [
+    "Updated the app name across setup, notifications, Live Activities and backup exports.",
+    "Made Prism Jumpgate the initial Home Screen icon and retained the existing appearance choices."
+   ],
+   "url": "https://github.com/N3moStudio/Elsepin-Releases/releases/tag/v2.6.0",
+   "number": 59,
+   "photos": []
+  },
+  {
+   "title": "Six themes and four icons",
+   "version": "2.5.8",
+   "release": "Historical public release",
+   "notes": [
+    "Added six themes and four icon choices.",
+    "Promoted the tested candidate with the route, cloud and motion updates to the official Shift release."
+   ],
+   "number": 58,
+   "photos": []
+  },
+  {
+   "title": "Nearby alerts and reset controls",
+   "version": "2.5.8",
+   "release": "Verified test package",
+   "notes": [
+    "Introduced experimental Nearby alerts and simplified cloud setup.",
+    "Updated map tray and joystick interruption handling, scoped resets and bulk selection in Recently Deleted."
+   ],
+   "number": 57,
+   "photos": []
+  },
+  {
+   "title": "Location widgets and saved areas",
+   "version": "2.5.7",
+   "release": "Historical public release",
+   "notes": [
+    "Added configurable location widgets with manual confirmation.",
+    "Improved selective import and nearby area outlines."
+   ],
+   "number": 56,
+   "photos": []
+  },
+  {
+   "title": "Selective backup review",
+   "version": "2.5.6",
+   "release": "Verified test package",
+   "notes": [
+    "Review individual settings before and after import.",
+    "Export settings separately and select individual saved routes, places and areas."
+   ],
+   "number": 55,
+   "photos": []
+  },
+  {
+   "title": "Backup file and text import",
+   "version": "2.5.5",
+   "release": "Verified test package",
+   "notes": [
+    "Repaired importing backup data from Files and pasted JSON.",
+    "Added limits on the amount of data read."
+   ],
+   "number": 54,
+   "photos": []
+  },
+  {
+   "title": "Stable update channel",
+   "version": "2.5.4",
+   "release": "Historical public release",
+   "notes": [
+    "Promoted the preceding update-check changes to the official release channel."
+   ],
+   "number": 53,
+   "photos": []
+  },
+  {
+   "title": "Daily release checks",
+   "version": "2.5.4",
+   "release": "Prerelease",
+   "notes": [
+    "Added daily checks for official updates, with caching, dismissible update cards and release links."
+   ],
+   "number": 52,
+   "photos": []
+  },
+  {
+   "title": "Life360 and Live Activities",
+   "version": "2.5.3",
+   "release": "Prerelease",
+   "notes": [
+    "Added support for cloud Life360 checks and shared provider rows in Live Activities.",
+    "Refined the Dynamic Island layout and helper error messages."
+   ],
+   "number": 51,
+   "photos": []
+  },
+  {
+   "title": "Longer stop durations",
+   "version": "2.5.2",
+   "release": "Prerelease",
+   "notes": [
+    "Choose hours, minutes and seconds for each stop, up to 24 hours.",
+    "Saved routes retain their stop durations."
+   ],
+   "number": 50,
+   "photos": []
+  },
+  {
+   "title": "Route timeline and preview",
+   "version": "2.5.1",
+   "release": "Verified test package",
+   "notes": [
+    "Added a scrubbable route preview, wait presets and a compact timeline.",
+    "Improved icon switching and route-control accessibility."
+   ],
+   "number": 49,
+   "photos": []
+  },
+  {
+   "title": "Movement units and stop timing",
+   "version": "2.5.0",
+   "release": "Verified test package",
+   "notes": [
+    "Added seconds-based route stops and a choice of mph or km/h.",
+    "Updated notification routing and pairing validation."
+   ],
+   "number": 48,
+   "photos": []
+  },
+  {
+   "title": "Native notifications",
+   "release": "Public build",
+   "version": "2.4.4",
+   "notes": [
+    "Removed the test-banner settings section, preview scheduler and preview messages introduced in 2.4.3.",
+    "Retained native alternate-icon selection and existing pairing, reminder and connection notifications. No extra timer, polling or background activity was added.",
+    "Preserved the 2.4.1 launch fix, native tab navigation, all icon choices, helper protocols and app identities. An iOS-cached notification icon is not claimed to be fixed.",
+    "Corrected the default icon filenames and updated package validation for Xcode icon assets."
+   ],
+   "number": 47,
+   "photos": []
+  },
+  {
+   "title": "Temporary notification preview",
+   "release": "Recorded version",
+   "version": "2.4.3",
+   "notes": [
+    "Added a one-shot Send Test Banner action to App Icon settings, with permission/error handling and a five-second trigger.",
+    "Used an ordinary system notification to inspect the current icon. it did not override the banner icon or clear iOS caches.",
+    "This feature was removed in 2.4.4 and is not part of the current interface."
+   ],
+   "number": 46,
+   "photos": []
+  },
+  {
+   "title": "Native glass navigation and complete icon sizes",
+   "release": "Recorded version",
+   "version": "2.4.2",
+   "notes": [
+    "Moved Map, Library and Settings to the current native Tab API with filled symbols and the selected style’s accent. Kept the bar expanded during map navigation and intentionally hidden in drawing editors.",
+    "Renamed the map-panel switch to Liquid Glass Map Controls. system navigation remains governed by iOS appearance and accessibility.",
+    "Corrected portable-build linked-SDK metadata to the actual iOS 27.1 SDK instead of the iOS 18 deployment target.",
+    "Bundled notification/settings/search/Home Screen sizes for all nine portable icon choices and added a package validator for icon resources and linked SDK metadata.",
+    "Kept regular notification badges system-controlled. the Live Activity’s own mark follows the selected icon design."
+   ],
+   "number": 45,
+   "photos": []
+  },
+  {
+   "title": "First-launch crash repair",
+   "release": "Recorded version",
+   "version": "2.4.1",
+   "notes": [
+    "Fixed an appearance-anchor exception caused by reading a custom trait override before one existed. The anchor now reads the resolved trait collection before updating overrides.",
+    "Removed the diagnostic launch screen/handlers. Preserved appearance choices, app data and bundle IDs."
+   ],
+   "number": 44,
+   "photos": []
+  },
+  {
+   "title": "Launch investigation",
+   "release": "Diagnostic build",
+   "version": "2.4.0",
+   "notes": [
+    "Temporary launch-check builds recorded startup stages and captured the appearance-trait exception after the main screen opened.",
+    "These were diagnostic iterations of 2.4.0, not separate feature releases. Their launch gate is absent from the normal 2.4.1+ builds."
+   ],
+   "number": 43,
+   "photos": []
+  },
+  {
+   "title": "Launch investigation",
+   "release": "Diagnostic build",
+   "version": "2.4.0",
+   "notes": [
+    "Temporary launch-check builds recorded startup stages and captured the appearance-trait exception after the main screen opened.",
+    "These were diagnostic iterations of 2.4.0, not separate feature releases. Their launch gate is absent from the normal 2.4.1+ builds."
+   ],
+   "number": 42,
+   "photos": []
+  },
+  {
+   "title": "Three styles, nine icons",
+   "release": "Recorded version",
+   "version": "2.4.0",
+   "notes": [
+    "Added Glacier (ice blue/silver), Afterhours (ink/violet) and Porcelain (chalk/graphite), each with light/dark palettes, setup treatment, control shapes, settings surfaces and widget/activity colors.",
+    "Added Default, Dark and Tinted icon choices for each family, independent of interface style. Saved selection only after iOS confirmed the icon change.",
+    "Included native appearance asset catalogs and portable manual icon choices. Appearance changes add no network, location or polling work.",
+    "This initial appearance build had a first-launch crash, repaired in 2.4.1. do not use it in preference to the current release."
+   ],
+   "number": 41,
+   "photos": []
+  },
+  {
+   "title": "Stable area drafts and simpler helpers",
+   "release": "Recorded version",
+   "version": "2.3.2",
+   "notes": [
+    "Moved named-area presentation out of reusable list sections, retained one draft identity/camera/corner list, and separated it from recurring session-status updates. Added discard confirmation.",
+    "Added a 3–15 second Connection checks setting (default 10) for held-session evidence and Live Activity freshness. Route/joystick movement and Apple helper polling remain separate.",
+    "Unified Find My checks around Cloud helper and Windows helper. Added direct Render URL/key connection, compatible setup-file import and an authenticated readiness test that does not start monitoring.",
+    "Added Windows local-address detection and protected persistent pairing identity. Restarts on the same address retain pairing. changed addresses or renewed credentials require re-import.",
+    "Added Windows session evidence to Live Activities, one-active-helper selection and specific connection errors.",
+    "Changed generated pairing/export/helper branding to Shift while retaining legacy imports, storage IDs and deep links.",
+    "Prepared reusable public source without a built-in personal Render URL, helper key, account or deployed service."
+   ],
+   "number": 40,
+   "photos": []
+  },
+  {
+   "title": "Touch capture, map-relative joystick and quieter idle work",
+   "release": "Recorded version",
+   "version": "2.3.1",
+   "notes": [
+    "Moved route/area input onto a fixed surface above MapKit so taps and freehand input do not compete with native map recognizers. Coordinated second-finger cancellation, pan, pinch and parent scrolling.",
+    "Made joystick movement follow the visible map heading on each tick, using the fixed pad rather than the moving thumb as its coordinate space.",
+    "Reduced initial setup to a Wi-Fi / LocalDevVPN / pairing checklist with one readiness-driven primary action and expandable pairing options.",
+    "In a follow-up under the same version, limited idle foreground location demand to visible map use and made the device-origin picker one bounded, cancellable request.",
+    "Added eight saved battery/reliability results and two-run comparisons with foreground/away time, Low Power Mode, charging, interruption and configuration context. Observes battery notifications only during a test. does not claim app-only energy measurement."
+   ],
+   "number": 39,
+   "photos": []
+  },
+  {
+   "title": "Map, library and setup redesign",
+   "release": "Recorded version",
+   "version": "2.3.0",
+   "notes": [
+    "Introduced the Map / Library / Settings navigation structure, refreshed setup/settings/editor surfaces, and a new default/dark/tinted icon direction.",
+    "Reworked map drawing navigation to address vertical drift and parent-sheet scrolling during two-finger pan/zoom, including projection and anchoring checks.",
+    "Expanded accessible point editing and directional movement controls, with reduced-motion/transparency support.",
+    "Restyled helper pages and setup directions while preserving existing URLs, authentication and setup-file formats. Follow-up input corrections shipped in 2.3.1."
+   ],
+   "number": 38,
+   "photos": []
+  },
+  {
+   "title": "Paused routes and buffered logs",
+   "release": "Recorded version",
+   "version": "2.2.6",
+   "notes": [
+    "Changed paused-route work from frequent wake-ups to control/connection signals. Resume, seek and cancellation wake it. paused time is not added to the next movement step.",
+    "Grouped routine command and activity log writes into 32 KiB batches or five-second flushes. Failures, user actions, exports and lifecycle changes flush promptly.",
+    "Kept held-location refresh and clear-command ordering. A sudden exit can lose the last buffered routine log entries. battery savings were not measured."
+   ],
+   "number": 37,
+   "photos": []
+  },
+  {
+   "title": "Less unnecessary background work",
+   "release": "Recorded version",
+   "version": "2.2.5",
+   "notes": [
+    "Shared the session monitor with remote Find My, reused its network session, and added bounded failure backoff with manual retry.",
+    "Let the held-location monitor sleep until relevant deadlines. stopped movement timers for an untouched joystick.",
+    "Paused status timers and automatic camera following where their views are inactive or hidden. Skipped unchanged Live Activity evidence and helper-only recovery writes.",
+    "Preserved location-command timing, evidence expiry and helper credentials. No fixed battery-saving percentage was claimed."
+   ],
+   "number": 36,
+   "photos": []
+  },
+  {
+   "title": "Find My freshness and activity evidence",
+   "release": "Recorded version",
+   "version": "2.2.4",
+   "notes": [
+    "Displayed remote Find My evidence separately from successful spoofing commands in Live Activities and Dynamic Island. distinguished Apple report age from helper reply age.",
+    "Corrected a helper cache path that returned before a due refresh. Concurrent checks share one refresh and wait briefly for a fresh snapshot without duplicate Apple requests.",
+    "Preserved Apple timestamps, freshness limits and rate limiting. Old reports remain old. the change cannot force Apple to update."
+   ],
+   "number": 35,
+   "photos": []
+  },
+  {
+   "title": "Render browser setup",
+   "release": "Recorded version",
+   "version": "2.2.3",
+   "notes": [
+    "Added private browser-based helper setup: unlock, Apple sign-in/verification, choose a device, download pairing and reconnect from the phone.",
+    "Added HTTPS Render pairing alongside the existing pinned-certificate and Windows formats, plus a public health endpoint without private data.",
+    "Stable helper keys preserve phone pairing across server restarts. the Apple login must be renewed. Health pings do not extend an inactive monitoring session."
+   ],
+   "number": 34,
+   "photos": []
+  },
+  {
+   "title": "Native recognizer attachment repair",
+   "release": "Recorded version",
+   "version": "2.2.2",
+   "notes": [
+    "Corrected two map gesture attachment sites to use the supported native recognizer modifier instead of SwiftUI simultaneousGesture.",
+    "Preserved callbacks, coordinate conversions, simultaneous map navigation and the smaller view components from 2.2.1."
+   ],
+   "number": 33,
+   "photos": []
+  },
+  {
+   "title": "Map expression build repair",
+   "release": "Recorded version",
+   "version": "2.2.1",
+   "notes": [
+    "Split the oversized map expression into smaller content, gesture and overlay functions after a Swift type-check timeout.",
+    "Kept pin adjustment, magnifier, saved-place appearance, search and duplication behavior. A further native modifier correction followed in 2.2.2."
+   ],
+   "number": 32,
+   "photos": []
+  },
+  {
+   "title": "Precise pins and personal places",
+   "release": "Recorded version",
+   "version": "2.2.0",
+   "notes": [
+    "Added hold-and-drag pin adjustment with a magnifier. release remains a preview until Teleport is tapped.",
+    "Added saved-place names, ten icons and six colors, preserving them through backups and Recently Deleted.",
+    "Added local Settings search with everyday aliases and visible trip duplication actions. Copies retain route settings and do not start movement."
+   ],
+   "number": 31,
+   "photos": []
+  },
+  {
+   "title": "Map input and route-planner cleanup",
+   "release": "Recorded version",
+   "version": "2.1.5",
+   "notes": [
+    "Captured map touches at first contact in map coordinates and removed pin insertion animation. restricted route-hold recognition to existing routes.",
+    "Grouped route endpoints, compacted mode/speed controls, and reorganized optional stops, arrival and movement settings.",
+    "Smoothed drawing presentation and batched coalesced touch samples with a stable overlay and cached distance, reducing repeated work."
+   ],
+   "number": 30,
+   "photos": []
+  },
+  {
+   "title": "Glass settings",
+   "release": "Recorded version",
+   "version": "2.1.4",
+   "notes": [
+    "Added grouped glass settings surfaces, featured Appearance/Live Activities choices, clearer icons and full-width rows.",
+    "Added accessible large-text layouts and solid contrast/transparency fallbacks. Kept all settings destinations and existing engine behavior."
+   ],
+   "number": 29,
+   "photos": []
+  },
+  {
+   "title": "Settings build fixes",
+   "release": "Recorded version",
+   "version": "2.1.3",
+   "notes": [
+    "Corrected the Experimental Features section declaration and moved battery conversion into the session-test model after Battery Saver removal.",
+    "Added battery-reading validation tests. retained the simplified settings from 2.1.2."
+   ],
+   "number": 28,
+   "photos": []
+  },
+  {
+   "title": "Calmer settings",
+   "release": "Recorded version",
+   "version": "2.1.2",
+   "notes": [
+    "Shortened rows and repeated explanations. moved experimental service checks and reliability tools into their own area.",
+    "Reduced helper setup to small steps with direct import for existing setup files. Kept export/privacy warnings and current errors visible."
+   ],
+   "number": 27,
+   "photos": []
+  },
+  {
+   "title": "Removed the app-specific Battery Saver",
+   "release": "Recorded version",
+   "version": "2.1.1",
+   "notes": [
+    "Removed the separate Shift Battery Saver, exception controls, confirmation prompts and activity battery cutoff.",
+    "Returned glass and Live Activities to their own switches. iPhone Low Power Mode and accessibility remain system controls.",
+    "Kept old backups compatible while ignoring retired Saver fields and removing the retired shortcut."
+   ],
+   "number": 26,
+   "photos": []
+  },
+  {
+   "title": "Remote Find My prototype",
+   "release": "Recorded version",
+   "version": "2.1.0",
+   "notes": [
+    "Added opt-in cloud helper checks during active sessions, timestamp-based report comparisons and expiring match evidence.",
+    "Added helper/sign-in/mismatch warnings and a no-recent-confirmation reminder, without claiming force-close detection.",
+    "Introduced bounded server-memory monitoring leases and scoped device helper-key storage. No Find My People integration or independent push service."
+   ],
+   "number": 25,
+   "photos": []
+  },
+  {
+   "title": "Simpler setup and helper onboarding",
+   "release": "Recorded version",
+   "version": "2.0.1",
+   "notes": [
+    "Refreshed first-use cards, shortened connection instructions and tucked optional import controls away.",
+    "Moved timeline/problem markers into Export or import. added dedicated Windows helper setup and shareable helper downloads.",
+    "Clarified recovery requirements, compacted joystick/naming controls, and added Battery Saver exceptions that were later removed in 2.1.1."
+   ],
+   "number": 24,
+   "photos": []
+  },
+  {
+   "title": "Locus becomes Shift",
+   "release": "Recorded version",
+   "version": "2.0.0",
+   "notes": [
+    "Introduced Shift by N3mo Studio, the original ribbon mark, sea-glass/ink palette and a full-screen map with capsule search and a glass dock.",
+    "Redesigned the planner, saved library, search, setup, settings, editors, widgets and Live Activities while keeping explicit preview/start controls.",
+    "Added bundled source credits and license notices with packaging checks.",
+    "Preserved the Locus app/group/storage identities, pairing and library formats for in-place upgrades. The original engine was not replaced."
+   ],
+   "number": 23,
+   "photos": []
+  },
+  {
+   "title": "Timeline, saved search and edit history",
+   "release": "Recorded version",
+   "version": "1.12.0",
+   "notes": [
+    "Added a local session timeline and explicit problem markers tied to the developer log, without automatic uploads.",
+    "Added saved place/trip name search alongside Apple results.",
+    "Kept up to three distinct earlier saved-trip versions with preview, restore/undo, stale-edit protection and atomic persistence. Current-trip export excludes historical versions."
+   ],
+   "number": 22,
+   "photos": []
+  },
+  {
+   "title": "Alert logging build fix",
+   "release": "Recorded version",
+   "version": "1.11.1",
+   "notes": [
+    "Added the missing alert-helper overload used by trip rename, preserving popup behavior and presentation logging."
+   ],
+   "number": 21,
+   "photos": []
+  },
+  {
+   "title": "Recovery and developer logs",
+   "release": "Recorded version",
+   "version": "1.11.0",
+   "notes": [
+    "Clarified unfinished-session recovery and failed clear operations instead of reporting success without evidence.",
+    "Improved continuous hold-to-drag route marker interaction and coordinate alignment.",
+    "Added a local, exportable 48-hour developer log with bounded storage, explicit event markers, credential exclusions and honest gaps after suspension/termination."
+   ],
+   "number": 20,
+   "photos": []
+  },
+  {
+   "title": "Editing, widgets and optional computer checks",
+   "release": "Recorded version",
+   "version": "1.10.0",
+   "notes": [
+    "Added explicit Map / Draw / Pan tools, a below-finger drawing cursor, and point/corner editing with insertion, movement, deletion and undo/redo.",
+    "Added 30-day Recently Deleted for saved places, trips and areas, with safe persistence and restore behavior.",
+    "Added Home Screen shortcuts/widgets, connection details and optional iPhone readback evidence.",
+    "Added the Windows Find My Devices/Life360 helper prototype and compatible backup settings.",
+    "Added an app-specific Battery Saver. it was subsequently removed in Shift 2.1.1."
+   ],
+   "number": 19,
+   "photos": []
+  },
+  {
+   "title": "Removed tutorials and simplified drawing",
+   "release": "Recorded version",
+   "version": "1.9.1",
+   "notes": [
+    "Removed tutorials, quizzes and tutorial menus while retaining connection setup.",
+    "Kept Export or import at the bottom of Settings. made the compact map panel default to clear glass without resizing the map.",
+    "Simplified tap/freehand drawing and two-finger navigation, and changed new-install location-name privacy defaults. The explicit Pan tool returned in 1.10.0."
+   ],
+   "number": 18,
+   "photos": []
+  },
+  {
+   "title": "Named areas and better library organization",
+   "release": "Recorded version",
+   "version": "1.9.0",
+   "notes": [
+    "Treated VPN-interface detection as a hint rather than a connection gate. setup checks the actual developer connection.",
+    "Added named areas with polygon containment/overlap rules, persistent place names, rename controls and labels throughout routes and activities.",
+    "Added route place/stop names and waits, selective export/import for places/areas, trips and settings, and compatibility with 1.8 backups.",
+    "Refined panel collapse and app-switcher privacy explanations. An intermediate build correction was issued under the same version."
+   ],
+   "number": 17,
+   "photos": []
+  },
+  {
+   "title": "Recovery, reliability and library backups",
+   "release": "Recorded version",
+   "version": "1.8.0",
+   "notes": [
+    "Added recoverable trip checkpoints and explicit Resume. reopening alone never starts travel.",
+    "Added a session reliability test, arrival choices, configurable panel shortcuts, folders and saved-library search.",
+    "Added duplicate-and-edit trips and previewed library backup import/merge, excluding pairing, app-lock and other private connection state."
+   ],
+   "number": 16,
+   "photos": []
+  },
+  {
+   "title": "Preview-first journeys and compact controls",
+   "release": "Recorded version",
+   "version": "1.7.0",
+   "notes": [
+    "Separated Show route from Start route, isolated planner drafts from running sessions, and introduced per-mode usual-speed presets.",
+    "Added future stops during playback, improved route-jump selection and changed Undo jump to ten seconds.",
+    "Refined activity wording, compact controls and temporary place naming. added an activity battery cutoff that was later removed.",
+    "Added optional tutorials and settings grouping. Tutorials were removed in 1.9.1."
+   ],
+   "number": 15,
+   "photos": []
+  },
+  {
+   "title": "Setup, practice and privacy tools",
+   "release": "Recorded version",
+   "version": "1.6.0",
+   "notes": [
+    "Added guided Wi-Fi/tunnel/pairing/connection verification with cancellation and expiring setup evidence.",
+    "Added per-section route modes, draggable stops/endpoint editing and route practice without location commands.",
+    "Added optional device-authentication app lock, app-switcher protection and recent-location retention controls.",
+    "Added explicit, previewed problem-report sharing with an allowlisted set of diagnostic fields."
+   ],
+   "number": 14,
+   "photos": []
+  },
+  {
+   "title": "Touch targets and readable places",
+   "release": "Recorded version",
+   "version": "1.5.3",
+   "notes": [
+    "Removed irrelevant idle speed controls and expanded button hit areas.",
+    "Changed smooth movement’s default to off, retaining later explicit choices and per-trip settings.",
+    "Added temporary session/place labels governed by activity privacy choices and optional clear glass controls.",
+    "Clarified the distinction between an airplane-mode/network change, an active developer connection and successfully clearing a simulated location."
+   ],
+   "number": 13,
+   "photos": []
+  },
+  {
+   "title": "Map coordinates and compiler correction",
+   "release": "Recorded version",
+   "version": "1.5.2",
+   "notes": [
+    "Included the map-coordinate and route-timing changes introduced in build 11.",
+    "Corrected a compiler issue under version 1.5.2."
+   ],
+   "number": 12,
+   "photos": []
+  },
+  {
+   "title": "Precise map coordinates and route timing",
+   "release": "Recorded version",
+   "version": "1.5.2",
+   "notes": [
+    "Changed search teleport selection to pin preview before an explicit location command.",
+    "Unified touch/map coordinate spaces, refined freehand sampling and route-marker snapping, and used flat map geometry.",
+    "Made route pacing account for command duration while bounding catch-up after long execution gaps.",
+    "Added honest device-origin selection without treating a simulated fix as fresh physical GPS, plus separate activity-surface privacy/progress preferences."
+   ],
+   "number": 11,
+   "photos": []
+  },
+  {
+   "title": "Stable viewport and cancellable actions",
+   "release": "Recorded version",
+   "version": "1.5.1",
+   "notes": [
+    "Kept the map viewport fixed under an overlay tray and removed competing whole-map gestures.",
+    "Improved route-marker hit targets, explicit Teleport/Plan search choices and cancellation of stale search results.",
+    "Preserved paused route state during retry, queued explicit teleport behind in-flight writes and reduced redundant state/geometry updates."
+   ],
+   "number": 10,
+   "photos": []
+  },
+  {
+   "title": "Saved trips and stops",
+   "release": "Recorded version",
+   "version": "1.5.0",
+   "notes": [
+    "Added saved trips with atomic persistence, rename/delete and full route/settings restoration into a preview.",
+    "Added stops and waiting times, route pauses, reorder controls and continued wait-state handling.",
+    "Added optional gradual acceleration/braking/turn slowing and Undo jump with stop-history restoration.",
+    "Changed status wording to distinguish the last accepted command from independent proof of another app’s location."
+   ],
+   "number": 9,
+   "photos": []
+  }
+ ]
+}

@@ -41,9 +41,26 @@
     }
   }
   document.addEventListener('keydown', event => {
-    if (event.key !== 'Escape' || dialog?.open) return;
+    if (dialog?.open || event.defaultPrevented) return;
     const viewer = document.querySelector('.photo-viewer[open]');
-    if (viewer) closePhoto(viewer, viewer.contains(document.activeElement));
+    if (!viewer) return;
+    if (event.key === 'Escape') {
+      closePhoto(viewer, viewer.contains(document.activeElement));
+      return;
+    }
+    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    if (!viewer.contains(document.activeElement) && document.activeElement !== document.body) return;
+    const photos = Array.from(document.querySelectorAll('#experience .capture-photo'));
+    if (photos.length < 2) return;
+    // The hero shows the same route photo as the first gallery card.
+    const current = Math.max(0, photos.indexOf(viewer));
+    const step = event.key === 'ArrowLeft' ? -1 : 1;
+    const next = photos[(current + step + photos.length) % photos.length];
+    event.preventDefault();
+    closePhoto(viewer);
+    next.open = true;
+    next.querySelector('summary').focus({preventScroll:true});
   });
   document.addEventListener('click', event => {
     const viewer = document.querySelector('.photo-viewer[open]');

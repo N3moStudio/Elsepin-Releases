@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#070707">
+  <title>Build archive — Elsepin</title>
+  <meta name="description" content="Browse Elsepin’s build history and explore original iPhone screenshots from each available build.">
+  <link data-site-icon rel="icon" type="image/png" href="../assets/prism.png">
+  <link data-site-icon rel="apple-touch-icon" href="../assets/prism.png">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="archive.css">
+  <script defer src="../catalog.js"></script>
+  <script defer src="../site-icon.js"></script>
+  <script defer src="../app.js"></script>
+  <script defer src="archive.js"></script>
+</head>
+<body class="document-page archive-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header shell">
+  <a class="wordmark" href="../index.html" aria-label="Elsepin home"><img data-site-icon src="../assets/prism.png" width="38" height="38" alt="">elsepin</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu <svg class="icon" aria-hidden="true"><use href="../symbols.svg#menu"/></svg></button>
+  <nav id="navigation" aria-label="Main navigation">
+    <a href="../index.html#experience">Inside the app</a>
+    <a href="../index.html#studio">Appearance</a>
+    <a href="../index.html#pricing">Pricing</a>
+    <a href="./" aria-current="page">Archive</a>
+    <a class="nav-cta" href="../guide.html">Setup guide <svg class="icon" aria-hidden="true"><use href="../symbols.svg#arrow"/></svg></a>
+  </nav>
+</header>
+<main id="main" class="shell" tabindex="-1">
+  <header class="archive-heading">
+    <a id="all-builds" href="./" hidden><svg class="icon back-arrow" aria-hidden="true"><use href="../symbols.svg#arrow"/></svg> All builds</a>
+    <div class="archive-title-row">
+      <h1 id="archive-title">Build archive</h1>
+      <label id="picker-label" hidden><span>Jump to build</span><select id="build-picker"><option value="">All builds</option></select></label>
+    </div>
+    <p id="archive-summary" role="status">Loading builds…</p>
+    <noscript>Enable JavaScript to browse the archive.</noscript>
+  </header>
+  <section id="build-index" hidden aria-label="Builds with screenshots"><div id="build-cards"></div></section>
+  <section id="other-builds" hidden aria-labelledby="other-title">
+    <h2 id="other-title">Builds without screenshots</h2>
+    <div id="build-links"></div>
+    <p><a href="https://github.com/N3moStudio/Elsepin-Releases/blob/11318e49aca059a5039239c6e45394e84e646142/CHANGELOG.md?plain=1#L1078">Earlier changelogs for versions 1.1.0–1.4.0</a></p>
+  </section>
+  <section id="release-info" hidden aria-label="Release information">
+    <div id="release-meta"></div>
+    <details id="changelog"><summary>Changelog</summary><ul id="release-notes"></ul></details>
+  </section>
+  <section id="gallery" hidden aria-label="Build screenshots">
+    <div id="photo-grid"></div>
+  </section>
+</main>
+<dialog id="archive-viewer" aria-labelledby="viewer-caption">
+  <div class="viewer-top"><span id="viewer-count"></span><button type="button" id="close-viewer" aria-label="Close screenshot" autofocus><svg class="icon" aria-hidden="true"><use href="../symbols.svg#close"/></svg></button></div>
+  <div class="viewer-stage"><img id="viewer-image" alt=""></div>
+  <div class="viewer-bottom">
+    <button type="button" id="previous-photo" aria-label="Previous screenshot"><svg class="icon back-arrow" aria-hidden="true"><use href="../symbols.svg#arrow"/></svg></button>
+    <p id="viewer-caption" aria-live="polite"></p>
+    <button type="button" id="next-photo" aria-label="Next screenshot"><svg class="icon" aria-hidden="true"><use href="../symbols.svg#arrow"/></svg></button>
+  </div>
+</dialog>
+<footer class="site-footer shell">
+  <div><a class="wordmark" href="../index.html" aria-label="Elsepin home"><img data-site-icon src="../assets/prism.png" width="38" height="38" alt="">elsepin</a><p>Location simulation for iPhone.</p></div>
+  <nav aria-label="Footer"><a href="../guide.html">Setup guide</a><a href="../privacy.html">Website privacy</a><a href="../licenses.html">Licenses &amp; credits</a></nav>
+  <small>© 2026 Elsepin. Independent software. No affiliation with Apple or Life360.</small>
+</footer>
+</body>
+</html>
