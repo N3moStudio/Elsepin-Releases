@@ -3,6 +3,7 @@
   const $ = id => document.getElementById(id);
   const menu = document.querySelector('.nav-toggle');
   const navigation = $('navigation');
+  const dialog = $('preview-dialog');
   document.documentElement.classList.add('js');
 
   // Navigation works on every page, even if the optional preview catalog fails.
@@ -20,7 +21,7 @@
   navigation?.querySelectorAll('a').forEach(link => link.addEventListener('click', () => closeMenu()));
   document.addEventListener('keydown', event => {
     document.documentElement.classList.add('keyboard-input');
-    if (event.key === 'Escape' && menu?.getAttribute('aria-expanded') === 'true') closeMenu(true);
+    if (event.key === 'Escape' && !dialog?.open && menu?.getAttribute('aria-expanded') === 'true') closeMenu(true);
   });
   document.addEventListener('pointerdown', () => document.documentElement.classList.remove('keyboard-input'), {passive:true});
   matchMedia('(min-width: 761px)').addEventListener('change', event => {
@@ -28,22 +29,47 @@
   });
 
   // The native disclosure remains usable with JavaScript disabled.
-  function closePhoto(viewer, restoreFocus) {
+  const photoPositions = new WeakMap();
+  function closePhoto(viewer, returnToOpener = false) {
+    const position = photoPositions.get(viewer);
+    const returnScroll = position && Math.abs(scrollY - position.adjusted) < 2 ? position.original : scrollY;
+    photoPositions.delete(viewer);
     viewer.open = false;
-    if (restoreFocus) viewer.querySelector('summary').focus({preventScroll:true});
+    if (returnToOpener) {
+      viewer.querySelector('summary').focus({preventScroll:true});
+      if (scrollY !== returnScroll) scrollTo({top:returnScroll,behavior:'instant'});
+    }
   }
   document.addEventListener('keydown', event => {
-    if (event.key !== 'Escape') return;
+    if (event.key !== 'Escape' || dialog?.open) return;
     const viewer = document.querySelector('.photo-viewer[open]');
     if (viewer) closePhoto(viewer, viewer.contains(document.activeElement));
   });
   document.addEventListener('click', event => {
     const viewer = document.querySelector('.photo-viewer[open]');
-    if (viewer && !viewer.contains(event.target)) closePhoto(viewer, false);
+    if (viewer && !viewer.contains(event.target)) closePhoto(viewer);
   });
   document.querySelectorAll('.photo-viewer').forEach(viewer => {
+    viewer.querySelector('summary').addEventListener('click', event => {
+      if (!viewer.open) return;
+      event.preventDefault();
+      closePhoto(viewer, true);
+    });
     viewer.addEventListener('toggle', () => {
-      if (viewer.open) viewer.querySelector('.photo-scroll').scrollTop = 0;
+      if (!viewer.open) {
+        photoPositions.delete(viewer);
+        return;
+      }
+      viewer.querySelector('.photo-scroll').scrollTop = 0;
+      const close = viewer.querySelector('.photo-close').getBoundingClientRect();
+      const top = window.visualViewport?.offsetTop ?? 0;
+      const bottom = top + (window.visualViewport?.height ?? innerHeight);
+      const offset = close.bottom > bottom - 8 ? close.bottom - bottom + 8 : Math.min(0, close.top - top - 8);
+      if (offset) {
+        const original = scrollY;
+        scrollBy({top:offset,behavior:'instant'});
+        photoPositions.set(viewer, {original, adjusted:scrollY});
+      }
     });
   });
 
@@ -60,13 +86,17 @@
   }
   const atlas = $('route-atlas');
   if (atlas && window.ElsepinGlass) {
-    window.ElsepinGlass.create(atlas, {
-      background: 'city-map.svg',
-      rimWidth: 23,
-      bend: 4,
-      dispersion: 0.24,
-      zoom: 1
-    });
+    try {
+      window.ElsepinGlass.create(atlas, {
+        background: 'city-map.svg',
+        rimWidth: 23,
+        bend: 4,
+        dispersion: 0.24,
+        zoom: 1
+      });
+    } catch {
+      // The photo uses its CSS background if the optional lens cannot start.
+    }
   }
   reducedMotion.addEventListener('change', () => {
     if (reducedMotion.matches) {
@@ -76,23 +106,35 @@
   });
 
   // One live studio moves into the native dialog, preserving state and IDs.
-  const dialog = $('preview-dialog');
-  let previewTrigger, previousScroll = 0, dialogAnimation;
-  if (dialog) {
+  const catalog = window.ELSEPIN_CATALOG;
+  const catalogReady = catalog?.themes?.length && catalog?.icons?.length;
+  if (catalogReady && typeof dialog?.showModal === 'function') {
     const studio = $('studio-body'), slot = $('studio-slot');
-    document.querySelectorAll('[data-open-preview]').forEach(button => button.addEventListener('click', event => {
-      if (dialog.open) return;
-      previewTrigger = button; previousScroll = scrollY; closeMenu();
-      slot.style.minHeight = slot.offsetHeight + 'px';
-      $('dialog-body').append(studio);
-      document.body.classList.add('preview-open');
-      dialog.showModal(); dialog.scrollTop = 0;
-      $('close-preview').focus({preventScroll:true});
-      if (!reducedMotion.matches && event.detail !== 0) {
-        dialogAnimation = dialog.animate([{opacity:0,transform:'translateY(10px) scale(.97)'},{opacity:1,transform:'none'}], {duration:250,easing:'cubic-bezier(.23,1,.32,1)'});
-      }
-    }));
-    $('close-preview').addEventListener('click', () => dialog.close());
+    const content = dialog.querySelector('.dialog-scroll');
+    const close = $('close-preview');
+    let previewTrigger, previousScroll = 0, dialogAnimation;
+    document.querySelectorAll('[data-open-preview]').forEach(trigger => {
+      trigger.addEventListener('click', event => {
+        if (dialog.open || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        previousScroll = scrollY;
+        try { dialog.showModal(); }
+        catch { return; }
+        // The anchor keeps its inline fallback until the modal actually opens.
+        event.preventDefault();
+        previewTrigger = trigger;
+        slot.style.minHeight = slot.offsetHeight + 'px';
+        document.body.classList.add('preview-open');
+        $('dialog-body').append(studio);
+        content.scrollTop = 0;
+        close.focus({preventScroll:true});
+        if (!reducedMotion.matches && event.detail !== 0) {
+          dialogAnimation = dialog.animate([{opacity:.92},{opacity:1}], {duration:140,easing:'ease-out'});
+        }
+      });
+      trigger.setAttribute('aria-haspopup', 'dialog');
+      trigger.hidden = false;
+    });
+    close.addEventListener('click', () => dialog.close());
     document.querySelector('.dialog-close-bottom').addEventListener('click', () => dialog.close());
     dialog.addEventListener('click', event => {
       if (event.target !== dialog) return;
@@ -110,8 +152,7 @@
 
   const phone = $('phone');
   if (!phone) return;
-  const catalog = window.ELSEPIN_CATALOG;
-  if (!catalog?.themes?.length || !catalog?.icons?.length) {
+  if (!catalogReady) {
     const status = $('studio-status');
     status.hidden = false;
     status.textContent = 'The preview could not load. Refresh to try again.';
