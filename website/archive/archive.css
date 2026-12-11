@@ -54,3 +54,10 @@ body:has(#archive-viewer[open]) { overflow:hidden; }
 .archive-title-row { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:1rem 2rem; }
 #picker-label { display:grid; gap:.25rem; font-size:.8rem; color:var(--muted); }
 #build-picker { padding:.5rem 2.5rem .5rem .75rem; min-height:44px; background:#171517; color:var(--ink); border:1px solid var(--line); border-radius:.5rem; font-size:.95rem; }
+
+.early-versions { margin-top:2.5rem; max-width:70ch; }
+.early-versions summary { padding:.65rem 0; cursor:pointer; font-weight:650; }
+.early-versions details { border-bottom:1px solid var(--line); }
+.early-versions ul { color:var(--muted); padding-left:1.5rem; margin:.25rem 0 1rem; }
+.early-versions li + li { margin-top:.5rem; }
+.early-versions > a { display:inline-block; margin-top:1rem; color:var(--mint); }

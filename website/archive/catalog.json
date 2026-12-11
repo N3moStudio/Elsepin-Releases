@@ -1,12 +1,14 @@
 {
  "builds": [
   {
-   "title": "Library, map and route controls",
+   "title": "A flatter Library, better route jumps and clearer map controls",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Revised Library navigation, spacing in the map panel and the placement of marker settings.",
-    "Updated route playback, onboarding confirmation, backup controls and update checks."
+    "Favorites, Pins, Routes and Areas now show flat lists. The idle map gives “Where to next?” more room, and the map style button opens the style choices. Marker settings moved to Appearance.",
+    "After a jump on a moving route, the app waits for the location update before advancing from the new point. Drive speeds are capped at 90 mph, including older saved routes that used a higher value.",
+    "Choosing a restricted welcome answer now waits for Continue before applying the installation restriction. You have time to change an accidental selection.",
+    "Choose backup file and Export backup gained full-width tap targets. The app checks for updates when opened, and a manual check that finds no new release shows a message for two seconds."
    ],
    "number": 119,
    "photos": [
@@ -893,11 +895,12 @@
    ]
   },
   {
-   "title": "Welcome flow and package update",
+   "title": "Updated onboarding audio and a matched test package",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Updated the bundled onboarding audio resource and aligned the app and extension build numbers for packaging."
+    "The change to the welcome flow was a replacement of the bundled audio file for the restricted-answer screen. The change record confirms which resource was updated. It does not establish that playback was audible on a particular iPhone.",
+    "The package also aligned the build number reported by the app and its extension. Both identify this test package as build 118."
    ],
    "number": 118,
    "photos": [
@@ -1820,12 +1823,13 @@
    ]
   },
   {
-   "title": "Map and Settings refinements",
+   "title": "Grouped Settings, folder contents and optional pairing",
    "version": "2.6.1",
    "release": "Development build",
    "notes": [
-    "Restored the build 115 visual baseline, with grouped Settings rows and indented folder contents.",
-    "Added swipe removal for map shortcuts and optional iPhone pairing before the map."
+    "Map and Settings return to the build 115 layout. Map search shows the selected app icon, and the scale ruler has space below its distance line.",
+    "In the four-tab Library, expanding a pin or route folder indents its contents. Settings groups related rows, and a swipe removes a panel shortcut.",
+    "After the welcome comparison, the iPhone setup checklist lets you verify the connection or choose Set up later and open the map. An interrupted checklist resumes on relaunch."
    ],
    "number": 117,
    "photos": [
@@ -3084,12 +3088,13 @@
    ]
   },
   {
-   "title": "Coastal welcome and Favorites-first Library",
+   "title": "Coastal welcome and a Favorites-first Library",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Added the coastal welcome and simplified the first run.",
-    "Put Favorites first in the four Library tabs, removed Library search and refined route controls."
+    "The welcome screen gained the coastal-road artwork. A first-run walkthrough takes you from the welcome flow into the map and Library.",
+    "Favorites is the first of four Library tabs, followed by Pins, Routes and Areas. Each opens directly on its saved items, and the search field was removed from all four tabs.",
+    "The demo pin restored during the walkthrough gained its own identity so the example can be distinguished from a pin the user saves."
    ],
    "number": 116,
    "photos": [
@@ -3676,12 +3681,12 @@
    ]
   },
   {
-   "title": "Shorter welcome and Library actions",
+   "title": "Nine-feature comparison and clearer empty Library actions",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Added a dedicated nine-feature comparison.",
-    "Gave the empty Library full-width Find a place and Create a route actions."
+    "The welcome flow shortens the introduction to two questions, then gives the feature comparison its own page. That page compares nine features across Elsepin, Vanish Mobile and GeoPort for iOS.",
+    "An empty Library offers two full-width actions. Find a place opens the search flow and Create a route starts planning. The category dividers sit between choices so each action has a clear tap area."
    ],
    "number": 115,
    "photos": [
@@ -4064,12 +4069,12 @@
    ]
   },
   {
-   "title": "Guided welcome and app comparison",
+   "title": "A guided welcome with two preference questions",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Added a skippable welcome, two preference questions and a three-app comparison.",
-    "Added a way to replay the welcome guide from Settings."
+    "The new welcome flow asks what you want to do and what matters to you, then introduces a comparison of three location tools. The guide is skippable.",
+    "Existing installations can replay the flow from Welcome guide in Settings. The Ready screen reserves space for its artwork as the page scrolls."
    ],
    "number": 114,
    "photos": [
@@ -4472,22 +4477,24 @@
    ]
   },
   {
-   "title": "Welcome, Map and Library redesign",
+   "title": "A new first-launch map and settings preview",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Packaged the interface revision covering the welcome flow, map, Library and Appearance."
+    "The first-launch screen named the two ways to start using the app. You could explore its interface straight away or begin pairing, then return to Connection in Settings when ready.",
+    "The welcome screen explained that Elsepin requires no account or subscription. This package captured the revised Map, Library and Appearance screens together as a private test build."
    ],
    "number": 113,
    "photos": []
   },
   {
-   "title": "Stop, joystick and map feedback",
+   "title": "Stop immediately and keep track of an unconfirmed clear",
    "version": "2.6.1",
    "release": "Development build",
    "notes": [
-    "Stopped local movement immediately while retaining an unacknowledged clear in Connection details.",
-    "Refined joystick tracking and feedback for search and direction controls."
+    "Tapping Stop ends movement in the app immediately. If the iPhone has yet to acknowledge that it cleared the simulated location, Connection details keeps that outstanding request visible.",
+    "A fresh Teleport checks that the connection is available. Old requests expire so a delayed response from an earlier attempt cannot start the wrong move.",
+    "The map also gained clearer joystick tracking and feedback when switching between search and directions. Map preset controls show a preview of what will remain on screen."
    ],
    "number": 112,
    "photos": [
@@ -4514,45 +4521,47 @@
    ]
   },
   {
-   "title": "Route jumps and map presets",
+   "title": "Edit a route leg and jump to a point on it",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Added acknowledged jumps, leg editing and map presets.",
-    "Added compact interface options and a speed shortcut."
+    "When changing travel modes for a leg, you can keep the existing path or ask for new directions. A separate Restore choice lets you return to the prior path.",
+    "Jumping along a route now tracks the location acknowledgement. At higher speeds the map marker can trace short corners along the known path between acknowledged positions.",
+    "Minimize UI gained configurable map presets and compact sizes. You can also put Speed on the panel for quick access during a trip."
    ],
    "number": 111,
    "photos": []
   },
   {
-   "title": "Direct Wi-Fi connection test",
+   "title": "Test a direct Wi-Fi connection for Teleport",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Added Development VPN controls to Settings and the map.",
-    "Added a direct Wi-Fi pairing test for sending location commands."
+    "Development VPN gained a Settings entry and a shortcut on the map. The one-minute signing check remains available as its own action.",
+    "A separate direct Wi-Fi test checks whether the paired service answers at the iPhone’s Wi-Fi address. A successful handshake makes that path available to Teleport and Stop. This was an experimental phone test."
    ],
    "number": 110,
    "photos": []
   },
   {
-   "title": "Development VPN phone test",
+   "title": "Try the experimental VPN on a signed iPhone",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Packaged the host app, Live Activity extension and experimental development tunnel for a phone test.",
-    "Added a one-minute connection test and native VPN status controls."
+    "Connection settings gained an optional, one-minute test of the bundled VPN extension. You can see the native connection status, cancel the attempt, disconnect or remove the test configuration.",
+    "This build packaged the extension alongside the app for a signing check on an iPhone. The test checks whether iOS can start the extension with the chosen signing setup. Sending location commands through it was a separate question."
    ],
    "number": 109,
    "photos": []
   },
   {
-   "title": "Map markers and joystick timing",
+   "title": "Smoother joystick tracking on a loaded map",
    "version": "2.6.1",
    "release": "Development build",
    "notes": [
-    "Used acknowledged movement timing for the joystick.",
-    "Updated marker animation, map zoom handling and the planner."
+    "Joystick tracking measures a movement update from the time the location writer acknowledges it. The map combines tiny movements until they add up to a visible point, reducing redraws at walking speeds.",
+    "Automatic following preserves zoom and heading and anticipates when the marker is approaching a map control. The camera can keep the marker in view as you move toward the edge of the usable map.",
+    "Collapsing the route or joystick tray frees more of the map. Prepared routes keep Start route and Dismiss within reach in the compact layout."
    ],
    "number": 108,
    "photos": [
@@ -4691,516 +4700,561 @@
    ]
   },
   {
-   "title": "Route search and Live Activities",
+   "title": "Find stops along a route and read upcoming turns",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Refined route search, directions, Live Activities and themed controls.",
-    "Integrated and verified the Rust component in the iPhone package."
+    "Search along route shows matching stops on the map and in a list, with addresses and detour information when available. Fit route takes you out to the full path, and Return to route detail takes you back.",
+    "Directions show the distance left in the current step. When choosing a point ahead on the route, the jump preview gives its distance from the start and explains how waits or speed changes affect the estimated lead time.",
+    "Long route shapes are prepared off the main thread. A reusable route index helps the app look up positions along the same path without rebuilding its geometry each time."
    ],
    "number": 107,
    "photos": []
   },
   {
-   "title": "Interface size adjustment",
+   "title": "Adjust the size of the interface in Appearance",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Added a live interface-size slider and preview in Appearance.",
-    "Verified navigation, relaunch and maximum accessibility text size."
+    "The Interface size slider updates its preview as you move it. Tapping either end makes it easier to select the smallest or largest setting precisely.",
+    "The selected size also affects spacing in Appearance rows. Backup review identifies the preference as Interface size so you can recognize it when restoring settings.",
+    "The choice persists when you leave Appearance and when you reopen the app."
    ],
    "number": 106,
    "photos": []
   },
   {
-   "title": "Route guidance and setup",
+   "title": "Turn distances and clearer pairing recovery",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Refined route guidance and setup.",
-    "Simulator checks covered map gestures, accessible route controls, search recovery and backup export."
+    "Route guidance shows how far remains in the current step alongside the instruction. After you place a jump marker, its placement hint disappears so you can see the selected point.",
+    "Map options label the two marker choices “When stopped” and “While moving.” Choosing Automatic for the moving marker lets the travel mode determine its symbol.",
+    "Connection setup gives different next steps for missing Wi-Fi, a canceled check and a previous check that is still running. If you cancel, you can start another check when you are ready."
    ],
    "number": 105,
    "photos": []
   },
   {
-   "title": "Native tab navigation",
+   "title": "Keep your place when switching tabs",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Kept native tab navigation across appearance settings.",
-    "Verified route context and route jumps in simulator checks."
+    "Map, Library and Settings use the native tab bar across appearances. Switching tabs preserves the screen you had opened within each tab.",
+    "The simulator checks for this package followed the route-jump controls through choosing and confirming a point. The package record distinguishes that interaction check from pairing and movement on a physical iPhone."
    ],
    "number": 104,
    "photos": []
   },
   {
-   "title": "Route reading and marker previews",
+   "title": "Read a turn without losing your place",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Kept the selected direction stable while reading and improved scrolling at larger text sizes.",
-    "Matched marker previews to the selected map palette."
+    "Opening the directions list and reading another step now keeps that step selected while the live route advances. The details view scrolls so a longer instruction can be read in full.",
+    "The marker preview uses the selected map palette. You can see how a symbol will look against that appearance before returning to the route."
    ],
    "number": 103,
    "photos": []
   },
   {
-   "title": "Course-up navigation",
+   "title": "Face the direction of travel",
    "version": "2.6.1",
    "release": "Development build",
    "notes": [
-    "Added course-up follow and native directions paging.",
-    "Separated map icon choices."
+    "Course-up following turns the map to face the direction you are traveling. You can switch back to a north-up view when you want to orient yourself.",
+    "Map options gained separate symbol choices for a held location and a moving one. Changing how the vehicle appears during travel leaves the stopped marker alone.",
+    "The directions panel gained native paging so you can move through route guidance on the map."
    ],
    "number": 102,
    "photos": []
   },
   {
-   "title": "Swipe between route guidance and search",
+   "title": "Swipe between directions and search",
    "version": "2.6.1",
    "release": "Development build",
    "notes": [
-    "Added swipe navigation between the guidance and search views while following a route."
+    "While following a route, swipe the guidance panel to switch from the current instruction to search. Swipe back to return to the directions while the same route keeps running.",
+    "The panel also has a labeled Search or Directions button for making the same switch with a tap. Only the visible page responds to touches."
    ],
    "number": 101,
    "photos": []
   },
   {
-   "title": "Route pacing and map controls",
+   "title": "Ending trips, leaving stops and importing selected items",
    "version": "2.6.1",
    "release": "Development build",
    "notes": [
-    "Updated route cleanup and stop pacing.",
-    "Refined selective import, reset choices and map camera controls."
+    "Ending a saved route now clears its active link to the Library. You can delete the saved route after ending the trip, and a previous jump or leg-speed override no longer carries over.",
+    "When a wait expires or you tap Continue at a stop, movement starts on a fresh clock. The time spent waiting no longer counts as distance the route should cover.",
+    "A settings-only backup can be imported even if routes already on the phone exceed the backup point limit. The review checks capacity for the kinds of items you actually selected."
    ],
    "number": 100,
    "photos": []
   },
   {
-   "title": "Movement pacing and traffic lights",
+   "title": "Smoother travel through traffic lights and delays",
    "version": "2.6.1",
    "release": "Historical release record",
    "notes": [
-    "Preserved elapsed-time pacing across pauses, restarts and green waypoints.",
-    "Included simulated traffic lights in route timing and avoided bursts after delayed location writes."
+    "When an iPhone took longer to accept a location update, route and joystick movement avoided a burst of catch-up steps. Pacing stayed consistent after pausing or restarting.",
+    "Passing a green simulated light kept the route moving through the waypoint. A red light added a short wait, and the trip estimate accounted for the signal. Fixed waits remained available for stops with a known duration."
    ],
    "number": 98,
    "photos": []
   },
   {
-   "title": "Files, address cards and cellular Stop",
+   "title": "Named GPX tracks and clearer pin addresses",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Preserved track names through GPX review and kept long addresses readable.",
-    "Added cellular Stop confirmation and introduced simulated traffic lights."
+    "Selecting a track in a GPX file carried its name and points from the Files review into the route planner. A malformed or oversized file could be rejected and retried.",
+    "A pin with a long address could show the full text while keeping its actions reachable. Selecting a place at its exact coordinates gave its chosen label priority.",
+    "Stop asked for confirmation on cellular. Large recent routes moved out of preferences, with existing route history migrated into the new storage.",
+    "Selected stops gained simulated traffic lights, and route and joystick movement began using elapsed time to set the pace."
    ],
    "number": 97,
    "photos": []
   },
   {
-   "title": "Map controls and import review",
+   "title": "Start at the right point and review imports",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Added marker-symbol selection and improved route-start camera focus.",
-    "Refined backup review and path choices when changing a leg’s movement mode."
+    "Starting a route framed its start or saved checkpoint. Fit switched between a trip overview and a detailed view, and search looked near the beginning, middle and end for places along the route.",
+    "Holding the current teleport marker opened its symbol choices. Starting the joystick used your usual speed for the selected mode, and long addresses could wrap onto additional lines.",
+    "An import from Files or pasted JSON showed the proposed additions before you confirmed with Import. The reset review spelled out which data would be erased and which you would keep.",
+    "In the leg editor, Keep path and New directions appeared above Speed when you changed the travel mode. You could review both choices before tapping Done."
    ],
    "number": 96,
    "photos": []
   },
   {
-   "title": "Pairing privacy and backup recovery",
+   "title": "Pairing privacy and backups you can verify",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Redacted pairing PINs from exported diagnostics.",
-    "Checked saved trips before presenting an export and restored the precise copy selected in recovery."
+    "Pairing notifications recorded delivery details without the PIN. Diagnostic exports also removed PINs from older notification records, and reopening the app triggered a check for stale pairing alerts.",
+    "Exporting a backup that included trips checked whether the trip file could actually be read before opening Files. If it failed, the app explained the problem and kept settings-only export available.",
+    "Saved-place recovery restored the same validated copy you had reviewed. Switching routes while an Add stop confirmation was open dismissed that old prompt and let the replacement route keep moving."
    ],
    "number": 95,
    "photos": []
   },
   {
-   "title": "Saved-route editing",
+   "title": "Save a new stop to the original Library route",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Adding a stop from map search updates the original saved route.",
-    "Retained its favorite and folder, while unsaved routes could still be saved as new."
+    "If you opened a saved route and added a stop through Map search, Save changes updated that same Library entry. Its favorite status and folder stayed attached.",
+    "This also worked when all 50 saved-route slots were occupied because the edit updated the existing entry. Cancelling preserved the stored itinerary, and saving a previously unsaved route still created a new entry."
    ],
    "number": 94,
    "photos": []
   },
   {
-   "title": "Route search and connection continuity",
+   "title": "Find a stop along a long route",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Separated Add stop from Save pin during route search.",
-    "Reused matching developer connections during network changes and corrected update comparisons."
+    "Route search first showed the full path and included both ends when looking for places along a long trip. You could pick a search area for a section in between while keeping the route visible.",
+    "Adding a stop and saving a pin became distinct actions. Cancelling a route edit cleared its pending choice before the next search.",
+    "Update checks compared the build number as well as the version, so a newer build of the same version could appear without repeatedly offering an equal or older package.",
+    "A change to the network used for setup could reuse a matching, active developer connection for sending locations and Stop commands. Physical Wi-Fi handoff still needed an iPhone check."
    ],
    "number": 93,
    "photos": []
   },
   {
-   "title": "GPX corners and recovery copies",
+   "title": "Large GPX files retain their corners",
    "version": "2.6.1",
    "release": "Development build",
    "notes": [
-    "Preserved original GPX corners during interpolation.",
-    "Improved recovery-history export, individual-copy restore and import cancellation."
+    "A large GPX import kept every corner supplied by the recording. The app limited the extra points it inserted between those corners so an accepted route could still be saved.",
+    "Files could pass in documents from storage providers even when their file-type labels were incomplete. The importer checked the selected file’s format and size and reused the preview you chose.",
+    "Recovery let you export a damaged history file immediately and restore one selected copy while retaining the other originals. Turning developer logging off also stopped its optional energy sampling."
    ],
    "number": 92,
    "photos": []
   },
   {
-   "title": "GPX and saved-place recovery",
+   "title": "Review a GPX route and recover saved places",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Review GPX tracks, routes and waypoints before adding them to the planner.",
-    "Added recovery tools for damaged saved-place data and reduced idle diagnostics."
+    "Opening a GPX file showed its tracks, routes or waypoints for review. If a recording contained gaps, you could choose a separate section or explicitly connect the sections. Importing prepared the route for editing and left movement stopped.",
+    "The app read GPX files in the background and let you cancel an import. Settings backups still supported both Files and pasted text.",
+    "If a saved-place file became unreadable, the Library and Import & export offered recovery. You could export its original bytes, restore a readable copy or discard a damaged copy while keeping readable pins."
    ],
    "number": 91,
    "photos": []
   },
   {
-   "title": "Pin gestures and recovery selection",
+   "title": "More reliable pin gestures and route edits",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Corrected saved-pin visibility during zoom and rotation.",
-    "Improved pin holds and maintained sweep selection while Recently Deleted rows update."
+    "Holding near the lower edge of a saved pin let you adjust its preview. Releasing your finger kept the adjustment, and the hold target followed the pin size you had chosen.",
+    "In Recently Deleted, dragging across rows kept selecting items even when the list refreshed under your finger.",
+    "Reopening or reversing a saved route preserved the movement mode and speed for each incoming leg. Adding a pause and then editing a different leg kept the split leg’s settings intact.",
+    "The map remembered its selected style. Leaving the pairing screen also cleaned up that attempt without interrupting a newer one."
    ],
    "number": 90,
    "photos": []
   },
   {
-   "title": "Routes, pins and a simpler Library",
+   "title": "Version 2.6.1 reaches the stable channel",
    "version": "2.6.1",
    "release": "Public release",
    "notes": [
-    "Published the route-leg, usual-speed, favorites, pin styling and backup changes on the stable update channel.",
-    "Uses the features and fixes from build 88."
+    "The official 2.6.1 download brought the preceding test builds’ backup picker, usual speeds and itinerary recalculation to the stable release.",
+    "The app and its extension were rebuilt with the official build number. Update checks recognized an installation of 2.6.1 as current, so the same release did not prompt you to install it again."
    ],
    "url": "https://github.com/N3moStudio/Elsepin-Releases/releases/tag/v2.6.1",
    "number": 89,
    "photos": []
   },
   {
-   "title": "Native backup file selection",
+   "title": "Choose a backup directly from Files",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Added explicit selection and cancellation in the native backup picker.",
-    "Read provider files in the background and retained pasted-text import."
+    "The native Files picker let you select a backup or cancel the import. A provider could omit the JSON file type and the app would still let you select the document.",
+    "After selection, the app read the file in the background and checked its contents. Paste backup text remained available for backups copied to the clipboard."
    ],
    "number": 88,
    "photos": []
   },
   {
-   "title": "Usual speeds and reusable itineraries",
+   "title": "Reuse an itinerary with a different travel mode",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Applied usual speeds to new routes and newly selected modes.",
-    "Let saved itineraries be recalculated without entering the stops again."
+    "New planned routes, drawn paths and next-route drafts picked up your Usual speeds. Reopening a saved route preserved the speed you had set for each leg.",
+    "When switching a leg to another travel mode, you could keep its exact path or ask for fresh directions. This also worked with drawn and imported GPX paths.",
+    "Recalculate with another mode created a draft with the original start, destination, stop names, order and waits. You could try new directions without overwriting the Library copy, and a failed request restored the previous path."
    ],
    "number": 87,
    "photos": []
   },
   {
-   "title": "Live pin visibility while zooming",
+   "title": "Saved pins update as you pinch the map",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Updated saved pins during pinch gestures.",
-    "Kept the visibility threshold consistent when the map rotates."
+    "Saved pins appeared or disappeared as soon as the visible ground width crossed your chosen limit. You could see the result while your fingers were still on the map.",
+    "Rotating the map at the same zoom level kept the same pins visible. Both the main map and the Library pin editor measured ground width across the center of the screen."
    ],
    "number": 86,
    "photos": []
   },
   {
-   "title": "Pairing cancellation and recovery",
+   "title": "A cleaner retry after cancelling pairing",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Fixed races affecting pairing cancellation, retry and import.",
-    "Clarified recovery messages."
+    "Cancelling a pairing attempt now stopped its pending work. If the old attempt finished late, its result could no longer overwrite a pairing file you had imported.",
+    "Retry gave the first attempt a moment to finish cleaning up. If it was still stuck, the app explained when to reopen it.",
+    "Setup clarified that another device’s Wi-Fi hotspot could provide the network connection for LocalDevVPN. The Stop instructions also explained why force-closing the app could leave the last location in place."
    ],
    "number": 85,
    "photos": []
   },
   {
-   "title": "Map tray spacing",
+   "title": "Map controls clear the bottom tabs",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Corrected the bottom spacing of the idle and active-route trays."
+    "The idle map panel had been floating above the tab bar because the layout reserved the bottom margin twice. Build 84 gave that space back to the map.",
+    "During a route, the details panel gained room for its contents. Pause and Stop stayed within reach with either Solid or Liquid Glass navigation, including at the largest accessibility text size."
    ],
    "number": 84,
    "photos": []
   },
   {
-   "title": "Adaptive map controls",
+   "title": "Keep trip controls reachable on small screens",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Wrapped map controls and kept route commands reachable.",
-    "Improved search retry and accessibility."
+    "Map controls wrapped on narrow screens. Long route details could scroll while the movement controls stayed accessible.",
+    "A starting trip showed Starting or Checking until the first update was accepted. Failed directions offered retry guidance, repeated search submissions were ignored, and changing a query canceled the previous search.",
+    "Library empty states and long names became easier to read, with named accessibility actions and support for reduced motion and transparency. Testing also exposed extra space beneath the idle tray, corrected in build 84."
    ],
    "number": 83,
    "photos": []
   },
   {
-   "title": "Map scale and pin visibility",
+   "title": "A distance scale and wider visibility for saved pins",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Added a native map scale and a pin-visibility range from 0.5 to 20 miles across.",
-    "Included the visibility setting in backups."
+    "A compact distance scale appeared below the main map controls.",
+    "Pin visibility followed the width of ground visible across the map. Saved pins appeared at widths up to five miles by default, with a 0.5–20 mile adjustment shared by the main map and the Library pin editor.",
+    "The visibility preference survived relaunch and selective backup import or export. Older backups kept the range already set on the iPhone."
    ],
    "number": 82,
    "photos": []
   },
   {
-   "title": "Pin editing and search",
+   "title": "Separate recent pins from recent routes",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Stabilized the pin editor and made custom emoji explicit.",
-    "Refined zoom filtering, pin and route search, and cancellation of a queued route."
+    "Search grouped recent pins and recent routes separately and identified saved pins and saved routes in results. “Plan a route here” made the destination action clearer.",
+    "The Library pin editor kept a steady layout while you positioned a pin. Choosing Custom emoji revealed an input that accepted complete emoji sequences.",
+    "Zooming out to a city or country hid ordinary saved pins while preserving the selected pin and route markers. An active trip’s menu gained Cancel next route for removing a queued trip independently."
    ],
    "number": 81,
    "photos": []
   },
   {
-   "title": "Planner maps and cycling routes",
+   "title": "Preserve exact routes and reposition saved pins",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Kept the planner map visible and added city or area search.",
-    "Improved cycling fallback, preservation of paths and pin editing."
+    "The planner kept a map visible before endpoints were chosen and after a directions failure. Fit framed the current draft, and searches for stops or destinations could use a chosen city or map area.",
+    "An unchanged saved path kept its geometry. Refresh or Swap asked before replacing it, and a failed recalculation offered to restore the previous route. Reversing a mixed-mode trip preserved the speed and mode of each segment.",
+    "A pin editor opened close to the pin and let you move it while retaining its favorite, style, folder and widget association. A manually placed pin started with a blank name.",
+    "Bike and e-bike searches tried cycling directions first. When Apple returned no cycling path, a labeled walking-path fallback kept the selected playback mode and speed."
    ],
    "number": 80,
    "photos": []
   },
   {
-   "title": "Favorites and larger editing maps",
+   "title": "Queue a next route and personalize saved pins",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Added separate save and favorite actions and larger editing maps.",
-    "Added Redo for area corners, next-route handoff and emoji choices."
+    "You could plan one follow-up route from the current destination, set a wait and optionally start it automatically. Automatic continuation started off and cleared if the trip stopped or the connection broke.",
+    "Pin and area editors gained taller maps, full-screen editing and search. Pins supported an emoji and a theme-following or fixed color. Area drawing gained Redo corner alongside Undo.",
+    "The route star opened the existing Library entry, including for a route reopened from Recents. An unsaved route offered Save to Library or Save & Favorite.",
+    "Drag selection in Recently Deleted followed the actual edges of rows with different heights."
    ],
    "number": 79,
    "photos": []
   },
   {
-   "title": "Pin labels and route actions",
+   "title": "Read pin names without disturbing a route",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Displayed pin names during routes and simplified the map trays.",
-    "Separated destination and Add stop actions and clarified when paths would be recalculated."
+    "Selecting a saved pin on a prepared or active route revealed its name while keeping the route destination in place.",
+    "The planner separated searching for an additional stop from placing a pause on an exact path. Arrival behavior gained a menu, and recalculating a saved or drawn path required confirmation.",
+    "The dropped-pin and held-location cards lost an extra collapse control. The joystick showed its own speed controls, and smoothing stayed with the route."
    ],
    "number": 78,
    "photos": []
   },
   {
-   "title": "Saved-pin crash fix",
+   "title": "Fix a crash while drawing saved pins",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Fixed the saved-pin annotation crash identified on an iPhone running build 76."
+    "A crash report from starting Demo Garden Walk traced the exit to the saved-pin symbol being laid out on the map after three successful location updates.",
+    "The main map began passing pin size and label appearance directly to each marker, so a marker recreated by iOS could draw with the settings it needed. The native build and 652 checks passed. Repeating the gesture on an iPhone was still pending."
    ],
    "number": 77,
    "photos": []
   },
   {
-   "title": "Demo library and sweep selection",
+   "title": "Explore a sample Library in Dev Mode",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Isolated development data from the main Library.",
-    "Added sweep selection in Recently Deleted and hardened map input."
+    "Dev Mode opened a separate demo Library with eight pins, six routes, two areas and sample history. You could explore a route with a wait or practice restoring a deleted item while keeping your personal Library intact.",
+    "In Recently Deleted, dragging down the selection circles selected a range. Dragging elsewhere still scrolled the list.",
+    "Pin saves wrote their metadata in one operation. Map taps waited for the gesture to finish before calculating coordinates, and optional diagnostics captured memory readings during investigations into exits while zooming."
    ],
    "number": 76,
    "photos": []
   },
   {
-   "title": "Route previews and Library swipes",
+   "title": "Keep a prepared route through a failed start",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Kept route previews after a failed start and improved route smoothing.",
-    "Added swipe actions and grouped import review."
+    "A route stayed prepared until the first confirmed location write. A start that failed before sending a location returned to the preview for another try.",
+    "Smooth movement became a per-route choice that survived saving, recovery and recalculation. Naming a stop or destination labeled it within that itinerary.",
+    "Pins and routes gained swipe actions for Favorite and Delete. Recently Deleted supported Restore and confirmed deletion, and backup import grouped selected additions with the exact settings that would change."
    ],
    "number": 75,
    "photos": []
   },
   {
-   "title": "Keep or recalculate a route",
+   "title": "Keep the path when changing travel modes",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Added explicit path choices, leg controls and destination options.",
-    "Expanded the Add stop map and improved Back gestures."
+    "When a change of travel mode called for a different road or path network, the planner offered Keep current path and Recalculate.",
+    "The Start menu gained Name route. Stop and destination menus handled local names, and the destination row held the arrival behavior.",
+    "Add Stop gained an expanded map with search results, custom pin placement and confirmation before adding. Editors also regained the standard iPhone back swipe."
    ],
    "number": 74,
    "photos": []
   },
   {
-   "title": "Edit individual route legs",
+   "title": "Edit the mode and speed between two stops",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Allowed separate speed and movement mode for individual legs.",
-    "Protected route previews and retained planned routes in Recents."
+    "Tapping the movement row between stops let you edit just that leg, including on a saved or drawn path. A speed change kept the existing path.",
+    "Prepared routes appeared in Recents before their first trip. Tapping a recent route reopened the planner, and an incidental tap on a pin left the prepared route in place.",
+    "The map tray gained inline shortcuts and the planner grouped less-used controls under Options. Map styles labeled the imagery with place names “Satellite + labels.”"
    ],
    "number": 73,
    "photos": []
   },
   {
-   "title": "Route and connection handoff",
+   "title": "Recover more reliably after a VPN change",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Refreshed service connections for movement and Stop and repaired search transitions.",
-    "Bounded directions requests and added incident diagnostics."
+    "Explicit movement and Stop reopened the developer connection after a VPN change. Canceling the first connection check no longer left a false unfinished-session warning.",
+    "The planner applied a chosen endpoint or stop after the search screen closed. Directions requests gained a timeout and clearer feedback when a cycling preview was unavailable.",
+    "The Live Activity labeled the age of the latest location update “Sent” and hid the timer in unverified states. Optional local diagnostics recorded route and network stages to help investigate interruptions."
    ],
    "number": 72,
    "photos": []
   },
   {
-   "title": "Pin controls and endpoint checks",
+   "title": "Select a saved pin and check the connection before moving",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Made larger pins selectable and compacted the selection controls.",
-    "Improved endpoint checks, Stop text and resource diagnostics."
+    "Tapping a saved map pin selected it for a separate Teleport action. Pins grew larger by default, with a 22–64 point size control in Appearance.",
+    "Starring a pin or route took one tap. Pins without a name appeared as “Unnamed pin” until you chose to name them.",
+    "Explicit movement and Stop checked that the iPhone’s developer connection was reachable. The app displayed connecting, stopping and failed states, and offered a retry when clearing the simulated location failed.",
+    "People recording diagnostics could mark the moment their phone felt warm and compare it with local memory, CPU and thermal readings."
    ],
    "number": 71,
    "photos": []
   },
   {
-   "title": "Saved map layers",
+   "title": "Choose which saved layers appear on the map",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Added switches for saved pins and area outlines.",
-    "Map layers persist and saved overlays are reused."
+    "Saved areas appeared as outlines on the main map. Map options let you show or hide Pins and Areas independently alongside the Standard, Hybrid and Satellite map styles.",
+    "Layer choices survived a relaunch and could travel with a settings backup. Hiding a layer kept the saved places in your Library and left the active route visible.",
+    "The app reused area outlines between Library edits and reused pin filtering until the map view or saved places changed."
    ],
    "number": 70,
    "photos": []
   },
   {
-   "title": "Independent pins and favorites",
+   "title": "Saved pins and favorites get separate homes",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Separated saving from favoriting and added favorite routes and recent routes.",
-    "Added area search and bounded along-route and category search."
+    "You could name and edit a pin without starring it. Favorites collected both pins and routes, and tapping a saved pin symbol on the map revealed its name.",
+    "Recent routes gained their own history and actions. During a trip, Search along route let you find and save a nearby place while keeping the current itinerary.",
+    "The area editor gained place search that preserved an outline in progress. When cycling directions were unavailable, the planner asked before using a walking path."
    ],
    "number": 69,
    "photos": []
   },
   {
-   "title": "Trip recovery and compact route card",
+   "title": "Recover an interrupted route",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Added bounded automatic trip recovery and clearer interrupted-session status.",
-    "Made the route card collapsible."
+    "The active trip card could collapse while keeping progress, distance remaining, Pause or Resume, Stop and important warnings within reach.",
+    "On reopening Elsepin, an interrupted trip restored its saved position. A trip that had been running within the past 24 hours could make one reconnect attempt once the iPhone was unlocked, paired and connected.",
+    "Movement resumed after the iPhone accepted the saved point. Time spent away added no distance or waiting time. Paused and older trips waited for a manual Resume."
    ],
    "number": 68,
    "photos": []
   },
   {
-   "title": "Request progress indicators",
+   "title": "Search and connection checks show progress",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Added native progress indicators for active requests.",
-    "Used static feedback with reduced motion or low power."
+    "A small animated indicator appeared alongside the existing labels while a place search, route-stop search or manual cloud connection check was running.",
+    "Reduce Motion and Low Power Mode kept the indicator still. VoiceOver announced the label once, and the app stopped animating when the screen closed or became inactive."
    ],
    "number": 67,
    "photos": []
   },
   {
-   "title": "Incident exports and helper status",
+   "title": "Share the minutes around a problem",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Added bounded incident exports and session events.",
-    "Separated provider errors and shared helper polling."
+    "With local recording enabled, you could mark a problem in the Session timeline and export its notes and up to five minutes of events on either side. The export identified missing or truncated sections.",
+    "The timeline linked a route hold, jump, retry or Undo to the corresponding location write and outcome, making it easier to follow one attempt.",
+    "Nearby and optional location checks could share a recent provider reading while keeping its original timestamp. A temporary provider timeout preserved the sign-in, and the downloadable helpers included their Python version and corrected setup instructions."
    ],
    "number": 66,
    "photos": []
   },
   {
-   "title": "Native compiler fixes",
+   "title": "Certificate handling and location build maintenance",
    "version": "2.6.1",
    "release": "Development build",
    "notes": [
-    "Resolved compiler warnings in certificate and location delegate code.",
-    "Native compilation was validated."
+    "The Windows companion and self-hosted helper adopted the current Apple API for reading a server certificate. The existing certificate fingerprint and host checks stayed in force.",
+    "Elsepin updated how it declared its Core Location delegate. The iPhone app and its extension compiled without warnings, and all 565 automated checks passed. This maintenance build introduced no new screens or route controls."
    ],
    "number": 65,
    "photos": []
   },
   {
-   "title": "Route touches and stop search",
+   "title": "Find a stop along your route",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Improved how map touches select a route.",
-    "Added along-route stop discovery."
+    "Add Stop gained Along route and Everywhere search scopes, plus shortcuts for coffee, food, groceries and parks. Results showed addresses and distance from the path.",
+    "You could inspect a result on the map, insert it into the draft and review the updated itinerary before starting. Long-route searches indicated when only parts of the route had been searched.",
+    "Holding or dragging a route marker used the map’s own coordinate conversion. Moving the marker still previewed a jump until you chose Teleport. The reported exit still needed a phone retest."
    ],
    "number": 64,
    "photos": []
   },
   {
-   "title": "Route search and arrival estimates",
+   "title": "Choose search results and see a better trip estimate",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Improved search submission and cancellation.",
-    "Updated simulated arrival estimates and location-write pacing."
+    "Submitting a place search from the keyboard or Search button displayed matching names and addresses so you could choose a destination.",
+    "With Smooth movement enabled, Elsepin included acceleration, corners, leg speeds and waits in its duration estimate. Apple Maps’ travel estimate appeared separately where available.",
+    "Route updates accounted for the time the iPhone took to acknowledge the previous update, reducing bursts after a slow response. A shorter Live Activity kept the route name, progress, remaining distance and ETA together.",
+    "The build changed how a held route marker tracked a touch. Phone testing subsequently reproduced the exit on hold and prompted another revision in build 64."
    ],
    "number": 63,
    "photos": []
   },
   {
-   "title": "Setup guide and compact route controls",
+   "title": "A three-step pairing guide and five visible travel modes",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Updated theme and setup presentation, including all travel modes in the pairing guide.",
-    "Refined compact route and Dynamic Island layouts."
+    "On-device pairing presented three steps in the order you needed them. The guide used your selected theme and kept the live pairing status and code in view.",
+    "The route planner showed all five travel modes in a wrapping grid. At accessibility text sizes the modes stacked into one column, keeping each choice readable and reachable."
    ],
    "number": 62,
    "photos": []
   },
   {
-   "title": "Pairing codes during setup",
+   "title": "See the pairing code in the Dynamic Island",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Show pairing codes in Live Activities and notifications.",
-    "Refined the native setup flow and Settings search spacing."
+    "While switching to iPhone Settings to pair, you could read the six-digit code and follow progress in a Live Activity or the expanded Dynamic Island. The app and notifications also supplied the code.",
+    "Pairing cleared the code when an attempt ended and limited how long it stayed on screen. Codes stayed out of backups and diagnostic logs.",
+    "The main Settings card opened Appearance and displayed the current theme and surface. Solid became the default for new or reset settings, and the optional backup-text helper opened in an in-app Safari sheet."
    ],
    "number": 61,
    "photos": []
   },
   {
-   "title": "Bloom and simpler appearance controls",
+   "title": "Bloom becomes the default theme",
    "version": "2.6.1",
    "release": "Verified test package",
    "notes": [
-    "Made Bloom the default and mapped older Abyss preferences to Bloom.",
-    "Simplified type and surface controls while retaining earlier backup compatibility."
+    "New installations opened in Bloom. People who previously used Abyss moved to Bloom when they upgraded or imported their settings.",
+    "Elsepin adopted compact, rounded lettering throughout the app. Text still scaled with the iPhone’s accessibility settings, and Appearance retained eight themes, two surface treatments and thirteen app icons.",
+    "Older backup files still opened. Import review skipped the retired font, text-size and color-mode options."
    ],
    "number": 60,
    "photos": []
@@ -5210,420 +5264,427 @@
    "version": "2.6.0",
    "release": "Public release",
    "notes": [
-    "Updated the app name across setup, notifications, Live Activities and backup exports.",
-    "Made Prism Jumpgate the initial Home Screen icon and retained the existing appearance choices."
+    "The app, setup prompts, notifications, Live Activities and helper downloads adopted the Elsepin name. Prism Jumpgate became the primary icon. Existing app data, widget links and older backups remained compatible.",
+    "Control the color mode, surface, font design and relative text size independently. A reset restores the selected theme’s defaults. Ion received a dark olive canvas and citron accents.",
+    "Settings gained an Appearance card and a manual software-update check. Automatic checks run in the foreground at most once daily.",
+    "The public website introduced interactive previews for nine themes and thirteen icons, plus setup and privacy pages."
    ],
    "url": "https://github.com/N3moStudio/Elsepin-Releases/releases/tag/v2.6.0",
    "number": 59,
    "photos": []
   },
   {
-   "title": "Six themes and four icons",
+   "title": "Six more themes and four new icons",
    "version": "2.5.8",
    "release": "Historical public release",
    "notes": [
-    "Added six themes and four icon choices.",
-    "Promoted the tested candidate with the route, cloud and motion updates to the official Shift release."
+    "Ion, Ember, Abyss, Bloom, Blueprint and Titanium joined Glacier, Afterhours and Porcelain. Each has light and dark palettes that carry into widgets and Live Activities.",
+    "Four new icon choices brought the total to thirteen. The interface theme and app icon remain independently selectable.",
+    "The stable release included the preceding test build’s Nearby rules, map-control interruption fixes and bulk selection in Recently Deleted. The tested IPA became the official download after an iPhone check."
    ],
    "number": 58,
    "photos": []
   },
   {
-   "title": "Nearby alerts and reset controls",
+   "title": "Nearby alerts and interruption-safe map controls",
    "version": "2.5.8",
    "release": "Verified test package",
    "notes": [
-    "Introduced experimental Nearby alerts and simplified cloud setup.",
-    "Updated map tray and joystick interruption handling, scoped resets and bulk selection in Recently Deleted."
+    "The optional helper added experimental enter and leave rules for fixed places using a selected Find My device or authorized Life360 Circle members. Rules can be paused, and reminders can be stopped.",
+    "Cloud settings gained connection testing and a compact setup flow. The helper website gained a dedicated place editor, dark mode and Reduce Motion support.",
+    "The tray returns to its previous position after a canceled drag. The joystick stops on release or interruption and requires a fresh touch to move again.",
+    "Recently Deleted gained bulk selection, alongside more targeted reset controls."
    ],
    "number": 57,
    "photos": []
   },
   {
-   "title": "Location widgets and saved areas",
+   "title": "Per-widget locations and safer area editing",
    "version": "2.5.7",
    "release": "Historical public release",
    "notes": [
-    "Added configurable location widgets with manual confirmation.",
-    "Improved selective import and nearby area outlines."
+    "Small and medium Location widgets can each point to a different saved place or route start. Tapping prepares a map preview and leaves Teleport or Start to you.",
+    "Existing areas appear as labeled outlines while drawing. An overlapping interior identifies the conflicting area, while shared edges and corners are allowed.",
+    "Backup review puts changed settings first and counts new library items. You can review backups and import library items during a session. Applying movement-related settings requires stopping first."
    ],
    "number": 56,
    "photos": []
   },
   {
-   "title": "Selective backup review",
+   "title": "Choose individual items to import",
    "version": "2.5.6",
    "release": "Verified test package",
    "notes": [
-    "Review individual settings before and after import.",
-    "Export settings separately and select individual saved routes, places and areas."
+    "Import & export recognizes settings-only, library-only and combined backups. Its review compares all 25 portable settings with the current values and starts each one unchecked.",
+    "Select individual routes, places and areas. Duplicate items keep their local edits, and capacity checks use the chosen items.",
+    "Export just Settings, the saved library, or Everything. Existing Shift and Locus backup formats remain readable."
    ],
    "number": 55,
    "photos": []
   },
   {
-   "title": "Backup file and text import",
+   "title": "Recover backups through Files or Paste",
    "version": "2.5.5",
    "release": "Verified test package",
    "notes": [
-    "Repaired importing backup data from Files and pasted JSON.",
-    "Added limits on the amount of data read."
+    "Choose a backup through the native document picker or paste its complete JSON in Files & backups. Both paths open the same preview before anything is merged.",
+    "File reads hold access to the selected document and enforce a 32 MiB limit. A failed or canceled import preserves an existing valid preview.",
+    "Added LiveContainer’s Fix File Picker instructions and a sample backup with two places and a drawn route for testing recovery."
    ],
    "number": 54,
    "photos": []
   },
   {
-   "title": "Stable update channel",
+   "title": "Stable release of the 2.5 route and helper updates",
    "version": "2.5.4",
    "release": "Historical public release",
    "notes": [
-    "Promoted the preceding update-check changes to the official release channel."
+    "Version 2.5.4 brought the route timeline, scrub preview, mph and km/h controls, and waits up to 24 hours to the stable channel.",
+    "The release included independent Find My and Life360 status rows and the daily update notice tested in the preceding builds.",
+    "Build 52 beta users could discover this official release even though both used version 2.5.4. Stable installs recognize build 53 as current."
    ],
    "number": 53,
    "photos": []
   },
   {
-   "title": "Daily release checks",
+   "title": "Daily notices for official updates",
    "version": "2.5.4",
    "release": "Prerelease",
    "notes": [
-    "Added daily checks for official updates, with caching, dismissible update cards and release links."
+    "When the app becomes active or Settings opens, it checks for an official release at most once every 24 hours. It remembers the attempt across launches, including offline attempts.",
+    "A notice in Settings opens the exact release page. Dismissing it hides that version across launches, and a later release can appear separately.",
+    "The checker recognizes when a beta’s version has reached the stable channel. Downloads remain a manual choice."
    ],
    "number": 52,
    "photos": []
   },
   {
-   "title": "Life360 and Live Activities",
+   "title": "Find My and Life360 status in one Live Activity",
    "version": "2.5.3",
    "release": "Prerelease",
    "notes": [
-    "Added support for cloud Life360 checks and shared provider rows in Live Activities.",
-    "Refined the Dynamic Island layout and helper error messages."
+    "The optional Render helper can sign in to an authorized Life360 account, select a Circle and profile, and disconnect. Its switch starts off, and each provider can be enabled independently.",
+    "The Live Activity and expanded Dynamic Island show a separate status and report age for each service. Hiding a row leaves its checks running.",
+    "Connection tests report each provider’s readiness and distinguish problems such as a sleeping server, wrong key or rate limit."
    ],
    "number": 51,
    "photos": []
   },
   {
-   "title": "Longer stop durations",
+   "title": "Stop waits from one second to 24 hours",
    "version": "2.5.2",
    "release": "Prerelease",
    "notes": [
-    "Choose hours, minutes and seconds for each stop, up to 24 hours.",
-    "Saved routes retain their stop durations."
+    "Set a wait with labeled hours, minutes and seconds, or choose a preset such as 15 seconds, five minutes or one day. Large accessibility text switches the wheels to labeled menus.",
+    "The longer waits work in planned routes, inserted stops, saved trips and backup imports. You can apply a duration to all stops or edit just one.",
+    "Rehearsal and live countdowns display hours, minutes and seconds. A multi-stop trip can have more than 24 hours of total waiting time."
    ],
    "number": 50,
    "photos": []
   },
   {
-   "title": "Route timeline and preview",
+   "title": "Numbered stops and a seekable route preview",
    "version": "2.5.1",
    "release": "Verified test package",
    "notes": [
-    "Added a scrubbable route preview, wait presets and a compact timeline.",
-    "Improved icon switching and route-control accessibility."
+    "A numbered timeline shows the start, intermediate stops and destination. Set a wait with a 0, 5, 15, 30 or 60-second shortcut and optionally apply it to all stops.",
+    "Scrub through the route preview or jump directly to a stop. Seeking pauses the preview and going back restores the stop’s wait.",
+    "The active route panel keeps speed, distance, progress, Pause or Resume, and Stop spoofing together. More movement controls are in the menu."
    ],
    "number": 49,
    "photos": []
   },
   {
-   "title": "Movement units and stop timing",
+   "title": "Speed units and second-by-second stop waits",
    "version": "2.5.0",
    "release": "Verified test package",
    "notes": [
-    "Added seconds-based route stops and a choice of mph or km/h.",
-    "Updated notification routing and pairing validation."
+    "Choose mph or km/h in planning, movement controls, saved trips and history. Existing trips retain their stored speeds when switching units.",
+    "Route stops accept waits from zero to 3,600 seconds, including waits under one minute.",
+    "Empty Library categories offer Find a place and Create a route. Tapping a session notification opens its details.",
+    "Shift gained its own app identity and app group. Pairing files are checked before replacing the installed file."
    ],
    "number": 48,
    "photos": []
   },
   {
-   "title": "Native notifications",
+   "title": "Native notifications and direct IPA downloads",
    "release": "Public build",
    "version": "2.4.4",
    "notes": [
-    "Removed the test-banner settings section, preview scheduler and preview messages introduced in 2.4.3.",
-    "Retained native alternate-icon selection and existing pairing, reminder and connection notifications. No extra timer, polling or background activity was added.",
-    "Preserved the 2.4.1 launch fix, native tab navigation, all icon choices, helper protocols and app identities. An iOS-cached notification icon is not claimed to be fixed.",
-    "Corrected the default icon filenames and updated package validation for Xcode icon assets."
+    "Removed the test-banner scheduler and its settings. Pairing, reminder and connection notifications continued to use native iOS delivery.",
+    "Corrected the default icon’s dark and tinted filenames and added package checks for their exact spelling.",
+    "The build workflow offered the versioned IPA directly as Shift 2.4.4.ipa. The maintainer confirmed installation and launch on an iPhone."
    ],
    "number": 47,
    "photos": []
   },
   {
-   "title": "Temporary notification preview",
+   "title": "Preview the notification icon",
    "release": "Recorded version",
    "version": "2.4.3",
    "notes": [
-    "Added a one-shot Send Test Banner action to App Icon settings, with permission/error handling and a five-second trigger.",
-    "Used an ordinary system notification to inspect the current icon. it did not override the banner icon or clear iOS caches.",
-    "This feature was removed in 2.4.4 and is not part of the current interface."
+    "App Icon settings gained a temporary Send Test Banner action. After permission is granted, it schedules one system notification five seconds later.",
+    "The banner showed the icon chosen by iOS so people could inspect its appearance. Build 47 removed this test control."
    ],
    "number": 46,
    "photos": []
   },
   {
-   "title": "Native glass navigation and complete icon sizes",
+   "title": "Native tabs and complete app icon sizes",
    "release": "Recorded version",
    "version": "2.4.2",
    "notes": [
-    "Moved Map, Library and Settings to the current native Tab API with filled symbols and the selected style’s accent. Kept the bar expanded during map navigation and intentionally hidden in drawing editors.",
-    "Renamed the map-panel switch to Liquid Glass Map Controls. system navigation remains governed by iOS appearance and accessibility.",
-    "Corrected portable-build linked-SDK metadata to the actual iOS 27.1 SDK instead of the iOS 18 deployment target.",
-    "Bundled notification/settings/search/Home Screen sizes for all nine portable icon choices and added a package validator for icon resources and linked SDK metadata.",
-    "Kept regular notification badges system-controlled. the Live Activity’s own mark follows the selected icon design."
+    "Map, Library and Settings use native tabs, filled symbols and the current style’s accent. The tab bar stays expanded during map navigation and hides in drawing editors.",
+    "Liquid Glass Map Controls became the label for the map-panel setting. The Live Activity mark follows the selected app icon.",
+    "The package includes notification, Settings, search and Home Screen sizes for all nine portable icon choices."
    ],
    "number": 45,
    "photos": []
   },
   {
-   "title": "First-launch crash repair",
+   "title": "Repair the first-launch crash",
    "release": "Recorded version",
    "version": "2.4.1",
    "notes": [
-    "Fixed an appearance-anchor exception caused by reading a custom trait override before one existed. The anchor now reads the resolved trait collection before updating overrides.",
-    "Removed the diagnostic launch screen/handlers. Preserved appearance choices, app data and bundle IDs."
+    "Fixed a crash during appearance setup. The app now reads the appearance supplied by iOS before applying a custom override.",
+    "Removed the temporary diagnostic launch screen and handlers. Existing appearance choices and saved app data carry forward."
    ],
    "number": 44,
    "photos": []
   },
   {
-   "title": "Launch investigation",
+   "title": "Tracing the appearance crash",
    "release": "Diagnostic build",
    "version": "2.4.0",
    "notes": [
-    "Temporary launch-check builds recorded startup stages and captured the appearance-trait exception after the main screen opened.",
-    "These were diagnostic iterations of 2.4.0, not separate feature releases. Their launch gate is absent from the normal 2.4.1+ builds."
+    "Build 43 belongs to the same startup investigation as build 42. The two-build record places the failure after the main screen appeared, during appearance setup.",
+    "The next build used that finding to repair first launch and remove the temporary diagnostics."
    ],
    "number": 43,
    "photos": []
   },
   {
-   "title": "Launch investigation",
+   "title": "First-launch diagnostics",
    "release": "Diagnostic build",
    "version": "2.4.0",
    "notes": [
-    "Temporary launch-check builds recorded startup stages and captured the appearance-trait exception after the main screen opened.",
-    "These were diagnostic iterations of 2.4.0, not separate feature releases. Their launch gate is absent from the normal 2.4.1+ builds."
+    "The historical record groups builds 42 and 43 as diagnostic versions of 2.4.0. Temporary launch checks recorded how far the app got through startup.",
+    "The shared investigation captured an appearance exception after the main screen opened. The record attributes that finding to the pair."
    ],
    "number": 42,
    "photos": []
   },
   {
-   "title": "Three styles, nine icons",
+   "title": "Three interface styles and nine icon choices",
    "release": "Recorded version",
    "version": "2.4.0",
    "notes": [
-    "Added Glacier (ice blue/silver), Afterhours (ink/violet) and Porcelain (chalk/graphite), each with light/dark palettes, setup treatment, control shapes, settings surfaces and widget/activity colors.",
-    "Added Default, Dark and Tinted icon choices for each family, independent of interface style. Saved selection only after iOS confirmed the icon change.",
-    "Included native appearance asset catalogs and portable manual icon choices. Appearance changes add no network, location or polling work.",
-    "This initial appearance build had a first-launch crash, repaired in 2.4.1. do not use it in preference to the current release."
+    "Glacier introduced ice blue and silver, Afterhours paired ink with violet, and Porcelain used chalk and graphite. Each style includes light and dark palettes for the app, widgets and Live Activities.",
+    "Each family offers Default, Dark and Tinted icons. The icon selection is independent of the interface style and saves after iOS confirms the change.",
+    "A first-launch crash affected this build. Build 44 contains the repair."
    ],
    "number": 41,
    "photos": []
   },
   {
-   "title": "Stable area drafts and simpler helpers",
+   "title": "Keep area drafts and reconnect helpers",
    "release": "Recorded version",
    "version": "2.3.2",
    "notes": [
-    "Moved named-area presentation out of reusable list sections, retained one draft identity/camera/corner list, and separated it from recurring session-status updates. Added discard confirmation.",
-    "Added a 3–15 second Connection checks setting (default 10) for held-session evidence and Live Activity freshness. Route/joystick movement and Apple helper polling remain separate.",
-    "Unified Find My checks around Cloud helper and Windows helper. Added direct Render URL/key connection, compatible setup-file import and an authenticated readiness test that does not start monitoring.",
-    "Added Windows local-address detection and protected persistent pairing identity. Restarts on the same address retain pairing. changed addresses or renewed credentials require re-import.",
-    "Added Windows session evidence to Live Activities, one-active-helper selection and specific connection errors.",
-    "Changed generated pairing/export/helper branding to Shift while retaining legacy imports, storage IDs and deep links.",
-    "Prepared reusable public source without a built-in personal Render URL, helper key, account or deployed service."
+    "An area draft keeps its corners and camera position when session status changes. Closing an unfinished draft asks whether to discard it.",
+    "Choose a held-session connection check interval from 3 to 15 seconds. The default is 10 seconds. The setting updates connection evidence and Live Activity freshness.",
+    "Connect a cloud helper by Render URL and key, or import a setup file. A readiness test checks the connection before monitoring starts.",
+    "Windows helper restarts preserve pairing when the address and credentials stay the same. Windows connection evidence can appear in the Live Activity."
    ],
    "number": 40,
    "photos": []
   },
   {
-   "title": "Touch capture, map-relative joystick and quieter idle work",
+   "title": "Draw on the map and steer by its heading",
    "release": "Recorded version",
    "version": "2.3.1",
    "notes": [
-    "Moved route/area input onto a fixed surface above MapKit so taps and freehand input do not compete with native map recognizers. Coordinated second-finger cancellation, pan, pinch and parent scrolling.",
-    "Made joystick movement follow the visible map heading on each tick, using the fixed pad rather than the moving thumb as its coordinate space.",
-    "Reduced initial setup to a Wi-Fi / LocalDevVPN / pairing checklist with one readiness-driven primary action and expandable pairing options.",
-    "In a follow-up under the same version, limited idle foreground location demand to visible map use and made the device-origin picker one bounded, cancellable request.",
-    "Added eight saved battery/reliability results and two-run comparisons with foreground/away time, Low Power Mode, charging, interruption and configuration context. Observes battery notifications only during a test. does not claim app-only energy measurement."
+    "Drawing uses a fixed touch surface so a route stroke can hand off to a two-finger pan or pinch. The joystick follows the visible map heading as the map rotates.",
+    "Initial setup became a Wi-Fi, LocalDevVPN and pairing checklist with one primary action based on what is ready.",
+    "The app limits idle foreground location requests to visible map use. Choosing the device as a route origin makes one cancellable location request."
    ],
    "number": 39,
    "photos": []
   },
   {
-   "title": "Map, library and setup redesign",
+   "title": "Map, Library and Settings tabs",
    "release": "Recorded version",
    "version": "2.3.0",
    "notes": [
-    "Introduced the Map / Library / Settings navigation structure, refreshed setup/settings/editor surfaces, and a new default/dark/tinted icon direction.",
-    "Reworked map drawing navigation to address vertical drift and parent-sheet scrolling during two-finger pan/zoom, including projection and anchoring checks.",
-    "Expanded accessible point editing and directional movement controls, with reduced-motion/transparency support.",
-    "Restyled helper pages and setup directions while preserving existing URLs, authentication and setup-file formats. Follow-up input corrections shipped in 2.3.1."
+    "The app gained three destinations for navigating the map, browsing saved items and changing settings. Setup and the route editors adopted the new layout.",
+    "Two-finger pan and zoom received anchoring changes to reduce vertical drift and accidental sheet scrolling while drawing.",
+    "Point editing and directional movement gained accessibility controls and support for Reduce Motion and Reduce Transparency."
    ],
    "number": 38,
    "photos": []
   },
   {
-   "title": "Paused routes and buffered logs",
+   "title": "Paused routes wait for input",
    "release": "Recorded version",
    "version": "2.2.6",
    "notes": [
-    "Changed paused-route work from frequent wake-ups to control/connection signals. Resume, seek and cancellation wake it. paused time is not added to the next movement step.",
-    "Grouped routine command and activity log writes into 32 KiB batches or five-second flushes. Failures, user actions, exports and lifecycle changes flush promptly.",
-    "Kept held-location refresh and clear-command ordering. A sudden exit can lose the last buffered routine log entries. battery savings were not measured."
+    "Pausing a route suspends its movement loop until a control or connection event wakes it. Resuming starts from the paused point without jumping ahead for time spent waiting.",
+    "Routine activity and command logs now write in batches of up to 32 KiB or five seconds. Errors, exports and user actions still flush promptly."
    ],
    "number": 37,
    "photos": []
   },
   {
-   "title": "Less unnecessary background work",
+   "title": "Quieter monitoring while idle",
    "release": "Recorded version",
    "version": "2.2.5",
    "notes": [
-    "Shared the session monitor with remote Find My, reused its network session, and added bounded failure backoff with manual retry.",
-    "Let the held-location monitor sleep until relevant deadlines. stopped movement timers for an untouched joystick.",
-    "Paused status timers and automatic camera following where their views are inactive or hidden. Skipped unchanged Live Activity evidence and helper-only recovery writes.",
-    "Preserved location-command timing, evidence expiry and helper credentials. No fixed battery-saving percentage was claimed."
+    "A held location waits until its next check is due, and an untouched joystick stops its movement timer.",
+    "Hidden views pause status timers and camera following. Repeated identical evidence no longer causes another Live Activity update.",
+    "Remote Find My checks reuse the existing connection and space out retries after failures. You can still retry manually."
    ],
    "number": 36,
    "photos": []
   },
   {
-   "title": "Find My freshness and activity evidence",
+   "title": "See how old a Find My report is",
    "release": "Recorded version",
    "version": "2.2.4",
    "notes": [
-    "Displayed remote Find My evidence separately from successful spoofing commands in Live Activities and Dynamic Island. distinguished Apple report age from helper reply age.",
-    "Corrected a helper cache path that returned before a due refresh. Concurrent checks share one refresh and wait briefly for a fresh snapshot without duplicate Apple requests.",
-    "Preserved Apple timestamps, freshness limits and rate limiting. Old reports remain old. the change cannot force Apple to update."
+    "The Live Activity and Dynamic Island distinguish the last successful location command from the latest Find My report. A fresh reply from the helper now preserves the age of Apple’s original report.",
+    "Fixed a cache issue that could skip a due refresh. Simultaneous checks share a single request to Apple."
    ],
    "number": 35,
    "photos": []
   },
   {
-   "title": "Render browser setup",
+   "title": "Pair a Render helper in the browser",
    "release": "Recorded version",
    "version": "2.2.3",
    "notes": [
-    "Added private browser-based helper setup: unlock, Apple sign-in/verification, choose a device, download pairing and reconnect from the phone.",
-    "Added HTTPS Render pairing alongside the existing pinned-certificate and Windows formats, plus a public health endpoint without private data.",
-    "Stable helper keys preserve phone pairing across server restarts. the Apple login must be renewed. Health pings do not extend an inactive monitoring session."
+    "Open the helper’s private setup page to sign in to Apple, complete verification and choose the device to monitor. Download the pairing file and open it on your phone.",
+    "The phone can reconnect after a helper restart using the same key. The Apple session still needs a fresh sign-in after a restart.",
+    "The public health page reports whether the helper is reachable and keeps account and device details private."
    ],
    "number": 34,
    "photos": []
   },
   {
-   "title": "Native recognizer attachment repair",
+   "title": "Repair native map gesture attachment",
    "release": "Recorded version",
    "version": "2.2.2",
    "notes": [
-    "Corrected two map gesture attachment sites to use the supported native recognizer modifier instead of SwiftUI simultaneousGesture.",
-    "Preserved callbacks, coordinate conversions, simultaneous map navigation and the smaller view components from 2.2.1."
+    "Two spots on the map attached gesture recognizers through the wrong SwiftUI modifier. This build changed both to the supported native recognizer attachment.",
+    "The gestures retained their coordinate conversion and callbacks, allowing map navigation to work alongside them. The smaller map components introduced in build 32 stayed in place."
    ],
    "number": 33,
    "photos": []
   },
   {
-   "title": "Map expression build repair",
+   "title": "Map compilation repair",
    "release": "Recorded version",
    "version": "2.2.1",
    "notes": [
-    "Split the oversized map expression into smaller content, gesture and overlay functions after a Swift type-check timeout.",
-    "Kept pin adjustment, magnifier, saved-place appearance, search and duplication behavior. A further native modifier correction followed in 2.2.2."
+    "Swift’s compiler timed out while checking the map view. This build split the map content, gestures and overlays into smaller functions.",
+    "The refactor kept the magnifier, pin adjustment, saved-place styling, search and trip duplication from build 31. The remaining gesture attachment correction followed in build 33."
    ],
    "number": 32,
    "photos": []
   },
   {
-   "title": "Precise pins and personal places",
+   "title": "Drag a pin precisely and personalize saved places",
    "release": "Recorded version",
    "version": "2.2.0",
    "notes": [
-    "Added hold-and-drag pin adjustment with a magnifier. release remains a preview until Teleport is tapped.",
-    "Added saved-place names, ten icons and six colors, preserving them through backups and Recently Deleted.",
-    "Added local Settings search with everyday aliases and visible trip duplication actions. Copies retain route settings and do not start movement."
+    "Holding and dragging a pin opened a magnifier for fine placement. Lifting the finger left a preview on the map, and tapping Teleport applied it.",
+    "Saved places gained names, ten icons and six colors. Backups and Recently Deleted retained those choices.",
+    "Settings search recognized everyday terms. A visible Duplicate action copied a trip and its route settings and left the copy ready for review."
    ],
    "number": 31,
    "photos": []
   },
   {
-   "title": "Map input and route-planner cleanup",
+   "title": "More precise map input and a compact planner",
    "release": "Recorded version",
    "version": "2.1.5",
    "notes": [
-    "Captured map touches at first contact in map coordinates and removed pin insertion animation. restricted route-hold recognition to existing routes.",
-    "Grouped route endpoints, compacted mode/speed controls, and reorganized optional stops, arrival and movement settings.",
-    "Smoothed drawing presentation and batched coalesced touch samples with a stable overlay and cached distance, reducing repeated work."
+    "The map captured the point where the finger first touched down and placed a pin without an insertion animation. Holding the map looked for a route only when one existed.",
+    "The planner grouped its start and destination, put mode and speed in compact controls, and reorganized optional stops, arrival behavior and movement settings.",
+    "Freehand drawing gathered touch samples in batches. A stable drawing overlay and cached distance reduced repeated work while the line was being drawn."
    ],
    "number": 30,
    "photos": []
   },
   {
-   "title": "Glass settings",
+   "title": "Glass Settings and full-width rows",
    "release": "Recorded version",
    "version": "2.1.4",
    "notes": [
-    "Added grouped glass settings surfaces, featured Appearance/Live Activities choices, clearer icons and full-width rows.",
-    "Added accessible large-text layouts and solid contrast/transparency fallbacks. Kept all settings destinations and existing engine behavior."
+    "Settings grouped related controls on glass surfaces. Appearance and Live Activities received featured entries with clearer icons and full-width rows.",
+    "Settings layouts adapted to larger text. Solid surfaces provided alternatives when contrast or transparency preferences called for them.",
+    "Existing Settings destinations remained available through the revised layout."
    ],
    "number": 29,
    "photos": []
   },
   {
-   "title": "Settings build fixes",
+   "title": "Settings and battery-reading build repairs",
    "release": "Recorded version",
    "version": "2.1.3",
    "notes": [
-    "Corrected the Experimental Features section declaration and moved battery conversion into the session-test model after Battery Saver removal.",
-    "Added battery-reading validation tests. retained the simplified settings from 2.1.2."
+    "Corrected the declaration for the Experimental Features section introduced with the Settings cleanup.",
+    "Moved battery conversion into the session-test model after the app-specific Battery Saver was removed. New validation tests covered battery readings.",
+    "The shorter Settings rows and helper setup from build 27 carried forward."
    ],
    "number": 28,
    "photos": []
   },
   {
-   "title": "Calmer settings",
+   "title": "Shorter Settings rows and simpler helper setup",
    "release": "Recorded version",
    "version": "2.1.2",
    "notes": [
-    "Shortened rows and repeated explanations. moved experimental service checks and reliability tools into their own area.",
-    "Reduced helper setup to small steps with direct import for existing setup files. Kept export/privacy warnings and current errors visible."
+    "Settings rows became shorter and repeated explanations were removed. Experimental service checks and reliability tools moved together into their own area.",
+    "Helper setup was broken into smaller steps. Someone who already had a setup file could import it directly.",
+    "Export and privacy warnings stayed visible, as did current errors that required attention."
    ],
    "number": 27,
    "photos": []
   },
   {
-   "title": "Removed the app-specific Battery Saver",
+   "title": "Independent glass and Live Activity switches",
    "release": "Recorded version",
    "version": "2.1.1",
    "notes": [
-    "Removed the separate Shift Battery Saver, exception controls, confirmation prompts and activity battery cutoff.",
-    "Returned glass and Live Activities to their own switches. iPhone Low Power Mode and accessibility remain system controls.",
-    "Kept old backups compatible while ignoring retired Saver fields and removing the retired shortcut."
+    "Shift removed its separate Battery Saver along with its exceptions, confirmation prompts, activity battery cutoff and shortcut.",
+    "Glass and Live Activities returned to individual switches. iPhone Low Power Mode and accessibility settings remained under system control.",
+    "Existing backups continued to import. The importer skipped values belonging to the retired saver."
    ],
    "number": 26,
    "photos": []
   },
   {
-   "title": "Remote Find My prototype",
+   "title": "Optional remote Find My checks",
    "release": "Recorded version",
    "version": "2.1.0",
    "notes": [
-    "Added opt-in cloud helper checks during active sessions, timestamp-based report comparisons and expiring match evidence.",
-    "Added helper/sign-in/mismatch warnings and a no-recent-confirmation reminder, without claiming force-close detection.",
-    "Introduced bounded server-memory monitoring leases and scoped device helper-key storage. No Find My People integration or independent push service."
+    "During an active session, the app could ask a cloud helper for a device report. The report’s timestamp determined how long a location match counted as recent evidence.",
+    "Status messages distinguished helper problems, sign-in problems and location mismatches. A reminder appeared when there had been no recent confirmation.",
+    "Monitoring used time-limited sessions held in server memory, and credentials were scoped to the device. The prototype covered Find My device reports."
    ],
    "number": 25,
    "photos": []
   },
   {
-   "title": "Simpler setup and helper onboarding",
+   "title": "Shorter setup and Windows helper onboarding",
    "release": "Recorded version",
    "version": "2.0.1",
    "notes": [
-    "Refreshed first-use cards, shortened connection instructions and tucked optional import controls away.",
-    "Moved timeline/problem markers into Export or import. added dedicated Windows helper setup and shareable helper downloads.",
-    "Clarified recovery requirements, compacted joystick/naming controls, and added Battery Saver exceptions that were later removed in 2.1.1."
+    "First-use cards used shorter connection instructions, and optional import controls moved out of the initial setup path.",
+    "Windows helper setup gained its own instructions and shareable downloads. Recovery guidance clarified what was required to resume.",
+    "The timeline and its problem markers moved into Export or import. Joystick and naming controls became more compact.",
+    "Battery Saver gained exception controls in this version. Build 26 later retired the app-specific saver."
    ],
    "number": 24,
    "photos": []
@@ -5633,183 +5694,186 @@
    "release": "Recorded version",
    "version": "2.0.0",
    "notes": [
-    "Introduced Shift by N3mo Studio, the original ribbon mark, sea-glass/ink palette and a full-screen map with capsule search and a glass dock.",
-    "Redesigned the planner, saved library, search, setup, settings, editors, widgets and Live Activities while keeping explicit preview/start controls.",
-    "Added bundled source credits and license notices with packaging checks.",
-    "Preserved the Locus app/group/storage identities, pairing and library formats for in-place upgrades. The original engine was not replaced."
+    "Shift by N3mo Studio introduced a ribbon mark, a sea-glass and ink palette, and a full-screen map with a capsule search field and glass dock.",
+    "The planner, Library, search, setup, Settings and editors received the new design. Route preview and starting a route remained separate actions.",
+    "Widgets and Live Activities adopted the Shift appearance. Credits and license notices were bundled with the app.",
+    "The upgrade retained the existing app and storage identities, pairing and Library formats. Existing installs could carry their data forward."
    ],
    "number": 23,
    "photos": []
   },
   {
-   "title": "Timeline, saved search and edit history",
+   "title": "Search saved places and restore trip edits",
    "release": "Recorded version",
    "version": "1.12.0",
    "notes": [
-    "Added a local session timeline and explicit problem markers tied to the developer log, without automatic uploads.",
-    "Added saved place/trip name search alongside Apple results.",
-    "Kept up to three distinct earlier saved-trip versions with preview, restore/undo, stale-edit protection and atomic persistence. Current-trip export excludes historical versions."
+    "Search returned matching saved-place and saved-trip names alongside Apple search results.",
+    "Each saved trip kept up to three distinct earlier versions. An earlier version could be previewed and restored, and the restoration could be undone. Protection against stale edits prevented an older editing session from overwriting newer work.",
+    "Exporting a trip included the current version. Earlier revisions stayed in its local history.",
+    "The session timeline gained explicit problem markers linked to developer-log events. The timeline remained on the device until shared."
    ],
    "number": 22,
    "photos": []
   },
   {
-   "title": "Alert logging build fix",
+   "title": "Trip rename alert build fix",
    "release": "Recorded version",
    "version": "1.11.1",
    "notes": [
-    "Added the missing alert-helper overload used by trip rename, preserving popup behavior and presentation logging."
+    "The trip rename flow called an alert helper that was missing a matching function signature. This build supplied that signature.",
+    "Renaming a trip kept its existing popup and continued recording when the popup was presented in the developer log."
    ],
    "number": 21,
    "photos": []
   },
   {
-   "title": "Recovery and developer logs",
+   "title": "Interrupted-session recovery and local logs",
    "release": "Recorded version",
    "version": "1.11.0",
    "notes": [
-    "Clarified unfinished-session recovery and failed clear operations instead of reporting success without evidence.",
-    "Improved continuous hold-to-drag route marker interaction and coordinate alignment.",
-    "Added a local, exportable 48-hour developer log with bounded storage, explicit event markers, credential exclusions and honest gaps after suspension/termination."
+    "Recovery distinguished an unfinished session from a failed attempt to clear the location. The app could show that a clear was still unresolved.",
+    "Holding and dragging a route marker maintained the gesture as the finger moved. Coordinate alignment was refined so the marker tracked the intended point.",
+    "An exportable developer log kept up to 48 hours of events locally with bounded storage. It supported explicit event markers, excluded credentials and showed gaps when the app was suspended or terminated."
    ],
    "number": 20,
    "photos": []
   },
   {
-   "title": "Editing, widgets and optional computer checks",
+   "title": "Drawing tools, Recently Deleted and widgets",
    "release": "Recorded version",
    "version": "1.10.0",
    "notes": [
-    "Added explicit Map / Draw / Pan tools, a below-finger drawing cursor, and point/corner editing with insertion, movement, deletion and undo/redo.",
-    "Added 30-day Recently Deleted for saved places, trips and areas, with safe persistence and restore behavior.",
-    "Added Home Screen shortcuts/widgets, connection details and optional iPhone readback evidence.",
-    "Added the Windows Find My Devices/Life360 helper prototype and compatible backup settings.",
-    "Added an app-specific Battery Saver. it was subsequently removed in Shift 2.1.1."
+    "Map, Draw and Pan became explicit tools. The drawing cursor sat below the finger, and existing points and corners could be inserted, moved or deleted with Undo and Redo.",
+    "Recently Deleted retained removed places, trips and areas for 30 days and let the user restore them.",
+    "Home Screen widgets and shortcuts arrived alongside connection details and optional evidence read back from the iPhone.",
+    "An optional Windows helper prototype added Find My Devices and Life360 checks, with corresponding backup settings. An app-specific Battery Saver also debuted in this build."
    ],
    "number": 19,
    "photos": []
   },
   {
-   "title": "Removed tutorials and simplified drawing",
+   "title": "Simpler drawing and a compact map panel",
    "release": "Recorded version",
    "version": "1.9.1",
    "notes": [
-    "Removed tutorials, quizzes and tutorial menus while retaining connection setup.",
-    "Kept Export or import at the bottom of Settings. made the compact map panel default to clear glass without resizing the map.",
-    "Simplified tap/freehand drawing and two-finger navigation, and changed new-install location-name privacy defaults. The explicit Pan tool returned in 1.10.0."
+    "The map panel used clear glass by default and opened at its compact size without resizing the map underneath.",
+    "Tap drawing, freehand drawing and two-finger map navigation were simplified. The separate Pan tool returned in build 19.",
+    "Tutorials, quizzes and their menus were removed. Connection setup stayed available, and Export or import stayed at the bottom of Settings.",
+    "Fresh installations received updated location-name privacy defaults."
    ],
    "number": 18,
    "photos": []
   },
   {
-   "title": "Named areas and better library organization",
+   "title": "Named areas, places and route stops",
    "release": "Recorded version",
    "version": "1.9.0",
    "notes": [
-    "Treated VPN-interface detection as a hint rather than a connection gate. setup checks the actual developer connection.",
-    "Added named areas with polygon containment/overlap rules, persistent place names, rename controls and labels throughout routes and activities.",
-    "Added route place/stop names and waits, selective export/import for places/areas, trips and settings, and compatibility with 1.8 backups.",
-    "Refined panel collapse and app-switcher privacy explanations. An intermediate build correction was issued under the same version."
+    "Named areas used polygon boundaries to determine whether a location fell inside an area or overlapped another. Saved place names could be edited and appeared in routes and activities.",
+    "Routes retained place names, stop names and waits. Import and export could include selected categories of places, areas, trips and settings and could read backups from version 1.8.",
+    "During setup, detecting a VPN interface became a hint. The app checked the developer connection itself to establish readiness.",
+    "The update also refined panel collapse and the explanation of app-switcher privacy. The project records an intermediate correction under the same version."
    ],
    "number": 17,
    "photos": []
   },
   {
-   "title": "Recovery, reliability and library backups",
+   "title": "Recover a trip and back up the Library",
    "release": "Recorded version",
    "version": "1.8.0",
    "notes": [
-    "Added recoverable trip checkpoints and explicit Resume. reopening alone never starts travel.",
-    "Added a session reliability test, arrival choices, configurable panel shortcuts, folders and saved-library search.",
-    "Added duplicate-and-edit trips and previewed library backup import/merge, excluding pairing, app-lock and other private connection state."
+    "A trip stored a checkpoint for later recovery. After reopening the app, the user could review the interrupted trip and tap Resume to continue.",
+    "Saved-library search and folders made trips easier to find. Duplicate and edit created a working copy of an existing trip.",
+    "Library backup import showed a preview before merging records. Pairing information, app-lock state and private connection settings stayed outside the Library backup.",
+    "Panel shortcuts became configurable, and sessions gained arrival choices and a reliability test."
    ],
    "number": 16,
    "photos": []
   },
   {
-   "title": "Preview-first journeys and compact controls",
+   "title": "Preview a route before starting it",
    "release": "Recorded version",
    "version": "1.7.0",
    "notes": [
-    "Separated Show route from Start route, isolated planner drafts from running sessions, and introduced per-mode usual-speed presets.",
-    "Added future stops during playback, improved route-jump selection and changed Undo jump to ten seconds.",
-    "Refined activity wording, compact controls and temporary place naming. added an activity battery cutoff that was later removed.",
-    "Added optional tutorials and settings grouping. Tutorials were removed in 1.9.1."
+    "Show route opened a preview. Start route began travel. Edits to a planner draft stayed separate from a trip already underway.",
+    "Each movement mode gained a usual-speed preset. During a trip, new stops could be added ahead of the current position.",
+    "Jump selection was refined, and Undo jump stayed available for ten seconds. Compact controls, temporary place names and activity messages also received updates.",
+    "Optional tutorials and grouped Settings arrived in this version. The tutorials were later removed in build 18, and the activity battery cutoff was retired in build 26."
    ],
    "number": 15,
    "photos": []
   },
   {
-   "title": "Setup, practice and privacy tools",
+   "title": "Guided pairing, route practice and privacy controls",
    "release": "Recorded version",
    "version": "1.6.0",
    "notes": [
-    "Added guided Wi-Fi/tunnel/pairing/connection verification with cancellation and expiring setup evidence.",
-    "Added per-section route modes, draggable stops/endpoint editing and route practice without location commands.",
-    "Added optional device-authentication app lock, app-switcher protection and recent-location retention controls.",
-    "Added explicit, previewed problem-report sharing with an allowlisted set of diagnostic fields."
+    "Setup walked through Wi-Fi, the tunnel, pairing and a connection check. A check could be cancelled, and an old result expired.",
+    "A route could use a different travel mode for each section. Stops could be dragged, endpoints edited and the route rehearsed without sending location commands.",
+    "Optional device authentication protected the app. Separate controls covered the app-switcher preview and how long recent locations were kept.",
+    "A problem report showed a preview before sharing and included only the diagnostic fields chosen for that report format."
    ],
    "number": 14,
    "photos": []
   },
   {
-   "title": "Touch targets and readable places",
+   "title": "Larger touch targets and temporary place labels",
    "release": "Recorded version",
    "version": "1.5.3",
    "notes": [
-    "Removed irrelevant idle speed controls and expanded button hit areas.",
-    "Changed smooth movement’s default to off, retaining later explicit choices and per-trip settings.",
-    "Added temporary session/place labels governed by activity privacy choices and optional clear glass controls.",
-    "Clarified the distinction between an airplane-mode/network change, an active developer connection and successfully clearing a simulated location."
+    "Map controls gained larger tap areas, and idle sessions hid the speed controls.",
+    "Smooth movement started switched off by default. An explicit choice and settings on previously saved trips were retained.",
+    "Temporary place and session names followed the activity privacy settings. Clear glass became an option for the controls.",
+    "Connection messages distinguished a network change, an active developer connection and a confirmed location clear. Switching to airplane mode could then be described accurately."
    ],
    "number": 13,
    "photos": []
   },
   {
-   "title": "Map coordinates and compiler correction",
+   "title": "Compiler correction for version 1.5.2",
    "release": "Recorded version",
    "version": "1.5.2",
    "notes": [
-    "Included the map-coordinate and route-timing changes introduced in build 11.",
-    "Corrected a compiler issue under version 1.5.2."
+    "Build 12 corrected a compiler issue within the same 1.5.2 update. The changelog groups its map and route changes with build 11.",
+    "That shared update included previewing a search result before teleporting, snapping markers to the drawn route and accounting for command time during playback."
    ],
    "number": 12,
    "photos": []
   },
   {
-   "title": "Precise map coordinates and route timing",
+   "title": "Pin previews and more precise route drawing",
    "release": "Recorded version",
    "version": "1.5.2",
    "notes": [
-    "Changed search teleport selection to pin preview before an explicit location command.",
-    "Unified touch/map coordinate spaces, refined freehand sampling and route-marker snapping, and used flat map geometry.",
-    "Made route pacing account for command duration while bounding catch-up after long execution gaps.",
-    "Added honest device-origin selection without treating a simulated fix as fresh physical GPS, plus separate activity-surface privacy/progress preferences."
+    "The shared 1.5.2 notes for builds 11 and 12 describe a new search flow. Choosing a teleport result first placed a preview pin, and a separate action sent the location.",
+    "Finger input, the freehand path and route markers used a common map coordinate system. This improved how a drawn line followed the finger and how a marker snapped to a route.",
+    "Route pacing accounted for time spent sending each location command and limited catch-up after a long interruption.",
+    "Choosing the device as a route origin accounted for whether the available reading was simulated. Privacy and progress display also gained separate activity preferences."
    ],
    "number": 11,
    "photos": []
   },
   {
-   "title": "Stable viewport and cancellable actions",
+   "title": "A steadier map and clearer search actions",
    "release": "Recorded version",
    "version": "1.5.1",
    "notes": [
-    "Kept the map viewport fixed under an overlay tray and removed competing whole-map gestures.",
-    "Improved route-marker hit targets, explicit Teleport/Plan search choices and cancellation of stale search results.",
-    "Preserved paused route state during retry, queued explicit teleport behind in-flight writes and reduced redundant state/geometry updates."
+    "Opening the bottom tray kept the map at the same size and position. Removing competing gestures made route markers easier to tap.",
+    "Search offered separate Teleport and Plan actions. Cancelling a search discarded late results from the cancelled request.",
+    "Retrying a paused route preserved the pause. If a location command was already underway, a newly requested teleport waited its turn."
    ],
    "number": 10,
    "photos": []
   },
   {
-   "title": "Saved trips and stops",
+   "title": "Saved trips, timed stops and Undo jump",
    "release": "Recorded version",
    "version": "1.5.0",
    "notes": [
-    "Added saved trips with atomic persistence, rename/delete and full route/settings restoration into a preview.",
-    "Added stops and waiting times, route pauses, reorder controls and continued wait-state handling.",
-    "Added optional gradual acceleration/braking/turn slowing and Undo jump with stop-history restoration.",
-    "Changed status wording to distinguish the last accepted command from independent proof of another app’s location."
+    "A saved trip reopened in preview with its route and settings. Trips could be renamed or deleted, and each save wrote the complete record together.",
+    "Stops gained a wait time and could be reordered. A route could be paused during a wait and continue the stop when resumed.",
+    "Optional movement settings added gradual acceleration, braking and slower turns. Undo jump also restored the route’s stop history.",
+    "The status message identified the last location command the iPhone had accepted. Confirmation from another app was a separate observation."
    ],
    "number": 9,
    "photos": []
