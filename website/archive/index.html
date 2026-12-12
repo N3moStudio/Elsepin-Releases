@@ -1,78 +1,12 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#070707">
-  <title>Build archive — Elsepin</title>
-  <meta name="description" content="Browse Elsepin’s build history and explore original iPhone screenshots from each available build.">
-  <link data-site-icon rel="icon" type="image/png" href="../assets/prism.png">
-  <link data-site-icon rel="apple-touch-icon" href="../assets/prism.png">
-  <link rel="stylesheet" href="../styles.css">
-  <link rel="stylesheet" href="archive.css">
-  <script defer src="../catalog.js"></script>
-  <script defer src="../site-icon.js"></script>
-  <script defer src="../app.js"></script>
-  <script defer src="archive.js"></script>
-</head>
-<body class="document-page archive-page">
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header shell">
-  <a class="wordmark" href="../index.html" aria-label="Elsepin home"><img data-site-icon src="../assets/prism.png" width="38" height="38" alt="">elsepin</a>
-  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu <svg class="icon" aria-hidden="true"><use href="../symbols.svg#menu"/></svg></button>
-  <nav id="navigation" aria-label="Main navigation">
-    <a href="../index.html#experience">Inside the app</a>
-    <a href="../index.html#studio">Appearance</a>
-    <a href="../index.html#pricing">Pricing</a>
-    <a href="./" aria-current="page">Archive</a>
-    <a class="nav-cta" href="../guide.html">Setup guide <svg class="icon" aria-hidden="true"><use href="../symbols.svg#arrow"/></svg></a>
-  </nav>
-</header>
-<main id="main" class="shell" tabindex="-1">
-  <header class="archive-heading">
-    <a id="all-builds" href="./" hidden><svg class="icon back-arrow" aria-hidden="true"><use href="../symbols.svg#arrow"/></svg> All builds</a>
-    <div class="archive-title-row">
-      <h1 id="archive-title">Build archive</h1>
-      <label id="picker-label" hidden><span>Jump to build</span><select id="build-picker"><option value="">All builds</option></select></label>
-    </div>
-    <p id="archive-summary" role="status">Loading builds…</p>
-    <noscript>Enable JavaScript to browse the archive.</noscript>
-  </header>
-  <section id="build-index" hidden aria-label="Builds with screenshots"><div id="build-cards"></div></section>
-  <section id="other-builds" hidden aria-labelledby="other-title">
-    <h2 id="other-title">Builds without screenshots</h2>
-    <div id="build-links"></div>
-    <section class="early-versions" aria-labelledby="early-title">
-      <h2 id="early-title">Earlier versions</h2>
-      <details><summary>Version 1.4.0 · Draw a route and change its pace</summary><ul><li>Build a path by tapping individual points or drawing freehand. You can pan, undo a change and review the path before starting.</li><li>Each travel mode remembers its own speed. During a trip you can change mode or speed, and a jump shows the proposed destination before you confirm.</li></ul></details>
-      <details><summary>Version 1.3.1 · Separate planning from movement</summary><ul><li>Start route gained a fixed place on the screen. Searching or editing a route keeps that draft separate from the pin used for Teleport.</li><li>The joystick opens once a session exists. Pause, Continue, End route and Stop spoofing have distinct actions, and a late response after cancellation cannot restart travel.</li></ul></details>
-      <details><summary>Version 1.3.0 · Edit a journey and follow it live</summary><ul><li>You can edit the start and destination and compare available routes by distance, source and travel advice. A separate estimate shows how long the simulation will take.</li><li>Once underway, pause or resume the trip, recenter on your progress or zoom out to see the whole journey. Live Activities show journey details outside the app.</li></ul></details>
-      <details><summary>Version 1.2.0 · Plan cycling and e-bike trips</summary><ul><li>You can request cycling directions and save an e-bike speed for both planned routes and the joystick. Route information identifies the source and shows an estimated travel time.</li><li>When a new directions request replaces an earlier one, a late result from the earlier search is discarded. Unavailable cycling coverage and request errors are reported.</li></ul></details>
-      <details><summary>Version 1.1.0 · Control a location session from the map</summary><ul><li>The custom map panel brought session actions, labeled controls and appearance choices together. The Lock Screen and Dynamic Island gained session information and privacy options.</li><li>Warnings include the time of the relevant command and expire. On relaunch, the app can report when the session still needs verification.</li><li>Stop waits for an outstanding location write to finish before reporting cleanup, so a delayed response cannot silently reverse the action.</li></ul></details>
-      <a href="https://github.com/N3moStudio/Elsepin-Releases/blob/11318e49aca059a5039239c6e45394e84e646142/CHANGELOG.md?plain=1#L1078">Original changelog</a>
-    </section>
-  </section>
-  <section id="release-info" hidden aria-label="Release information">
-    <div id="release-meta"></div>
-    <details id="changelog"><summary>Changelog</summary><ul id="release-notes"></ul></details>
-  </section>
-  <section id="gallery" hidden aria-label="Build screenshots">
-    <div id="photo-grid"></div>
-  </section>
-</main>
-<dialog id="archive-viewer" aria-labelledby="viewer-caption">
-  <div class="viewer-top"><span id="viewer-count"></span><button type="button" id="close-viewer" aria-label="Close screenshot" autofocus><svg class="icon" aria-hidden="true"><use href="../symbols.svg#close"/></svg></button></div>
-  <div class="viewer-stage"><img id="viewer-image" alt=""></div>
-  <div class="viewer-bottom">
-    <button type="button" id="previous-photo" aria-label="Previous screenshot"><svg class="icon back-arrow" aria-hidden="true"><use href="../symbols.svg#arrow"/></svg></button>
-    <p id="viewer-caption" aria-live="polite"></p>
-    <button type="button" id="next-photo" aria-label="Next screenshot"><svg class="icon" aria-hidden="true"><use href="../symbols.svg#arrow"/></svg></button>
-  </div>
-</dialog>
-<footer class="site-footer shell">
-  <div><a class="wordmark" href="../index.html" aria-label="Elsepin home"><img data-site-icon src="../assets/prism.png" width="38" height="38" alt="">elsepin</a><p>Location simulation for iPhone.</p></div>
-  <nav aria-label="Footer"><a href="../guide.html">Setup guide</a><a href="../privacy.html">Website privacy</a><a href="../licenses.html">Licenses &amp; credits</a></nav>
-  <small>© 2026 Elsepin. Independent software. No affiliation with Apple or Life360.</small>
-</footer>
-</body>
-</html>
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#080809"><link rel="icon" href="/prism.png">
+<title>Private access · Elsepin</title>
+<style>
+*{box-sizing:border-box}body{color-scheme:dark;background:#080809;color:#fafafa;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0;min-height:100svh;display:grid;place-items:center;padding:26px}
+main{width:min(100%,352px);text-align:center}img{display:block;margin:auto;border-radius:23%;height:68px;width:68px}h1{font-size:38px;letter-spacing:-2px;line-height:1.15;margin:16px 0 10px;font-weight:650}p{color:#b9b7c0;margin:0 0 27px}input,button{width:100%;font:inherit;border-radius:16px;padding:14px 18px;border:1px solid #303034;background:#18181b;color:white;outline-offset:4px;min-height:54px}button{margin-top:12px;background:#f8f8fc;color:#151419;border:0;font-weight:650;cursor:pointer}button:disabled{opacity:.6}button:hover{background:#e8ddff}input:focus-visible,button:focus-visible{outline:2px solid #cdb1ff}#status{font-size:14px;min-height:2.8em;color:#ffc2c5;margin:12px 0 0}input::placeholder{color:#afacb4}
+</style></head><body><main>
+<img src="/prism.png" alt=""><h1>elsepin</h1><p>Enter the password to continue.</p>
+<form id="unlock" method="post"><input type="password" autocomplete="current-password" required aria-label="Website password" placeholder="Password" autocapitalize="off" spellcheck="false"><button disabled>Continue</button></form>
+<p id="status" role="status"></p><noscript>Enable JavaScript to open Elsepin.</noscript>
+</main><script src="/unlock.js"></script></body></html>
