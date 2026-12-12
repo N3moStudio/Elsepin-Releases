@@ -10,11 +10,14 @@
   let displayedBuild;
   let currentPhoto = -1;
 
+  const keyFor = build => build.slug || String(build.number);
+  const titleFor = build => build.label || 'Build ' + build.number;
+
   function pageURL(build, photo) {
     const url = new URL(location.href);
     url.search = '';
     url.hash = '';
-    if (build) url.searchParams.set('build', build.number);
+    if (build) url.searchParams.set('build', keyFor(build));
     if (photo !== undefined) url.searchParams.set('photo', photo + 1);
     return url;
   }
@@ -41,6 +44,7 @@
   }
 
   function coverPhotos(build) {
+    if (build.slug) return build.photos.slice(0, 3);
     const groups = [
       ['map', 'home map glass', 'redesign 02 map', 'demo map idle light', 'pins repeat final'],
       ['library flat pins', 'library', 'redesign 03 library', 'demo library light', 'route planner after path restore'],
@@ -68,8 +72,8 @@
     for (const build of builds.values()) {
       const link = document.createElement('a');
       link.href = pageURL(build);
-      const name = 'Build ' + build.number;
-      byId('build-picker').add(new Option(name, build.number));
+      const name = titleFor(build);
+      byId('build-picker').add(new Option(name, keyFor(build)));
       if (!build.photos.length) {
         link.textContent = name;
         byId('build-links').append(link);
@@ -118,8 +122,8 @@
     const photo = build.photos[index];
     image.src = 'media/' + photo.id + '.webp';
     image.alt = photo.name;
-    byId('viewer-count').textContent = 'Build ' + build.number + ' · ' + (index + 1) + ' of ' + build.photos.length;
-    byId('viewer-caption').textContent = photo.name;
+    byId('viewer-count').textContent = titleFor(build) + ' · ' + (index + 1) + ' of ' + build.photos.length;
+    byId('viewer-caption').textContent = photo.revision ? photo.name + ' · ' + photo.revision : photo.name;
     byId('previous-photo').disabled = byId('next-photo').disabled = build.photos.length === 1;
     if (!viewer.open) viewer.showModal();
   }
@@ -127,17 +131,17 @@
   function route() {
     const params = new URLSearchParams(location.search);
     const requested = params.get('build');
-    const build = builds.get(Number(requested));
+    const build = builds.get(requested);
     if (build !== displayedBuild && build) showBuild(build);
     displayedBuild = build;
-    byId('build-picker').value = build ? String(build.number) : '';
+    byId('build-picker').value = build ? keyFor(build) : '';
     byId('all-builds').hidden = !requested;
     byId('build-index').hidden = Boolean(requested);
     byId('other-builds').hidden = Boolean(requested) || !byId('build-links').children.length;
     byId('gallery').hidden = !build?.photos.length;
     byId('release-info').hidden = !build;
     if (build) {
-      title.textContent = 'Build ' + build.number;
+      title.textContent = titleFor(build);
       const detail = build.title === title.textContent ? '' : build.title;
       const count = build.photos.length ? screenshotCount(build) : 'No screenshots have been recovered for this build.';
       summary.textContent = [detail, count].filter(Boolean).join(' · ');
@@ -146,7 +150,7 @@
       summary.textContent = 'This build does not appear in the recovered records.';
     } else {
       title.textContent = 'Build archive';
-      summary.textContent = builds.size + ' documented builds · ' + byId('build-cards').children.length + ' with screenshots';
+      summary.textContent = builds.size + ' archive entries · ' + byId('build-cards').children.length + ' with screenshots';
     }
     document.title = title.textContent + ' — Elsepin';
     const photo = Number(params.get('photo')) - 1;
@@ -174,7 +178,7 @@
   }
 
   byId('build-picker').addEventListener('change', event => {
-    location.assign(pageURL(builds.get(Number(event.target.value))));
+    location.assign(pageURL(builds.get(event.target.value)));
   });
   grid.addEventListener('click', event => {
     const link = event.target.closest('.archive-photo');
@@ -214,7 +218,8 @@
       const response = await fetch('catalog.json');
       if (!response.ok) throw new Error('Catalog unavailable');
       const catalog = await response.json();
-      for (const build of catalog.builds.sort((a, b) => b.number - a.number)) builds.set(build.number, build);
+      for (const preview of catalog.previews || []) builds.set(keyFor(preview), preview);
+      for (const build of catalog.builds.sort((a, b) => b.number - a.number)) builds.set(keyFor(build), build);
       buildIndex();
       window.addEventListener('popstate', route);
       route();

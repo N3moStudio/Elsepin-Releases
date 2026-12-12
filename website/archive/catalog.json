@@ -5878,5 +5878,338 @@
    "number": 9,
    "photos": []
   }
+ ],
+ "previews": [
+  {
+   "slug": "map-update",
+   "label": "Map update",
+   "title": "Safer previews and simpler route controls",
+   "version": "2.6.1",
+   "release": "After Build 119 · Integration preview",
+   "notes": [
+    "Dismiss a pin or select another place while directions load. The previous request can no longer replace your selection or open an error over it.",
+    "Route here opens the planner when you need a starting point. If you already hold a location, Stop remains available beside the route preview.",
+    "Simple keeps progress, remaining distance, Pause or Resume and Stop in view. Tap the destination for details. Advanced retains its expanded controls.",
+    "The Liquid Glass outline is lighter. Save pin keeps the same compact sheet whether you select a place on the map or along your route."
+   ],
+   "photos": [
+    {
+     "id": "46cae6b23780110df1eb",
+     "name": "Route preview while holding a location",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "b9b747a49de8133dfb53",
+     "name": "Paused route",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "3f40b21a546ccf605997",
+     "name": "Save a place along the route",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "700e9409b57de35feecc",
+     "name": "Save a pin from the map",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "dc873cbd7e58f5bc41f6",
+     "name": "Choose a starting point",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "42d658d9145354233ac8",
+     "name": "Selected place",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "d8d9a037742bdd7c9685",
+     "name": "Simple map",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "0aad00d79a962b5c05ba",
+     "name": "Appearance · Map view",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "8797823b04566d41c626",
+     "name": "Map with Solid controls",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "91701637acfa7f04d975",
+     "name": "Map with Liquid Glass controls",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "7a1165cf3f675bb8ded1",
+     "name": "Add stop or save pin",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "0db7cb8e1f91294cdb0c",
+     "name": "New stop in the planner",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "5f02d00a7b671d28c571",
+     "name": "Full destination in route details",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "9595014b689330491c3e",
+     "name": "One-line destination",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "90872664b8bc6bba0bb7",
+     "name": "Save pin with the keyboard open",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "2a70bf10ba62891dd79c",
+     "name": "Recently Deleted selection",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "6a3f60348cc766cb378e",
+     "name": "Save a recent pin",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "f5dd6bde99c40d3b2702",
+     "name": "Scale at 100 feet · Detail",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "1094587553d52ef930d9",
+     "name": "Scale at 100 feet",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "45f6a124a2cc2c3e377f",
+     "name": "Scale at 2 miles · Detail",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "57910d3182343cafe41f",
+     "name": "Scale at 2 miles",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "5ebd653177e3001fa4bc",
+     "name": "Place from search",
+     "revision": "7b5e1a7"
+    },
+    {
+     "id": "10059b559f2a722dde68",
+     "name": "Save a favorite",
+     "revision": "7b5e1a7"
+    }
+   ]
+  },
+  {
+   "slug": "simple-map",
+   "label": "Simple map",
+   "title": "The first Simple view and compact Save pin sheet",
+   "version": "2.6.1",
+   "release": "After Build 119 · Feature preview",
+   "notes": [
+    "Choose Simple or Advanced in Appearance. Simple leaves search and recenter on the map. Tap a place to see Teleport here, Route here and a star for saving a pin.",
+    "Save pin opens a short sheet above the map. Set a name and favorite status while keeping the selected coordinates fixed.",
+    "New and edited names allow up to 60 characters. Tap a shortened destination to read its full name. Existing longer names stay intact.",
+    "The export prompt points to the row you tapped. You can cancel without creating a file.",
+    "These simulator screenshots span the original development branch. Each full-size photo shows its source revision."
+   ],
+   "photos": [
+    {
+     "id": "397e54bc983ecb4426dc",
+     "name": "Simple map",
+     "revision": "4a11e5f"
+    },
+    {
+     "id": "4a550e20592a31a4905b",
+     "name": "Selected place",
+     "revision": "4a11e5f"
+    },
+    {
+     "id": "83bc9bea9c222e123f86",
+     "name": "Save pin with the keyboard open",
+     "revision": "91bc09e"
+    },
+    {
+     "id": "d17a6af99098162f1d4c",
+     "name": "Appearance · Map view",
+     "revision": "4a11e5f"
+    },
+    {
+     "id": "057ad08d88c836ccd796",
+     "name": "Place from search",
+     "revision": "4a11e5f"
+    },
+    {
+     "id": "faa5f88bc9ce1b9e72de",
+     "name": "Paused route",
+     "revision": "87ff9cb"
+    },
+    {
+     "id": "76bb918403a2cfbc9afc",
+     "name": "Confirm a backup export",
+     "revision": "63e0483"
+    },
+    {
+     "id": "adcac0f59e4163299cbd",
+     "name": "Add stop or save pin",
+     "revision": "4a11e5f"
+    },
+    {
+     "id": "407d70826456b5c9b0c7",
+     "name": "New stop in the planner",
+     "revision": "4a11e5f"
+    },
+    {
+     "id": "dca7dab60d1319628734",
+     "name": "Save a recent pin",
+     "revision": "4a11e5f"
+    },
+    {
+     "id": "f6b67842bf5bd13799fc",
+     "name": "Save a favorite",
+     "revision": "4a11e5f"
+    },
+    {
+     "id": "44faa295d5a5f11bb6af",
+     "name": "Export settings to Files",
+     "revision": "63e0483"
+    },
+    {
+     "id": "6ee06eedddb772432f84",
+     "name": "Export to this iPhone",
+     "revision": "63e0483"
+    },
+    {
+     "id": "fcbd5e44c67e1dabc7b4",
+     "name": "Select the original settings file",
+     "revision": "63e0483"
+    },
+    {
+     "id": "82344a28b2ae56b2a94f",
+     "name": "Choose what to import",
+     "revision": "63e0483"
+    },
+    {
+     "id": "22a12ed97ac60c957b5f",
+     "name": "Choose a valid backup",
+     "revision": "63e0483"
+    },
+    {
+     "id": "d1669c8e8e93097f776d",
+     "name": "Damaged backup warning",
+     "revision": "63e0483"
+    },
+    {
+     "id": "0c71119641e4fff38225",
+     "name": "Keep existing driving settings",
+     "revision": "63e0483"
+    },
+    {
+     "id": "5e3d7806117b3c7e90dc",
+     "name": "Imported settings after reopening",
+     "revision": "63e0483"
+    },
+    {
+     "id": "70fc3579ac769d603098",
+     "name": "Reimport an unchanged backup",
+     "revision": "63e0483"
+    },
+    {
+     "id": "146602af5f8ce18f76ed",
+     "name": "Import pasted backup text",
+     "revision": "63e0483"
+    },
+    {
+     "id": "061846856b6f226e0c1d",
+     "name": "Choose backup contents",
+     "revision": "63e0483"
+    },
+    {
+     "id": "9096d2a7b9cc7d396bf4",
+     "name": "Cancel an export",
+     "revision": "63e0483"
+    },
+    {
+     "id": "7f68a52ecf7ce8c10ede",
+     "name": "Review an import",
+     "revision": "63e0483"
+    },
+    {
+     "id": "0e4db96c9eb9a0529822",
+     "name": "Import and export",
+     "revision": "63e0483"
+    },
+    {
+     "id": "819e50b9ca92ae94f74e",
+     "name": "Export everything",
+     "revision": "63e0483"
+    },
+    {
+     "id": "4f510c1890fa7d698cc6",
+     "name": "Backup file in Files",
+     "revision": "63e0483"
+    },
+    {
+     "id": "3059089870aa503ee536",
+     "name": "Select a file in Files",
+     "revision": "63e0483"
+    },
+    {
+     "id": "b96a648b5ad1679753ca",
+     "name": "Map with Solid controls",
+     "revision": "87ff9cb"
+    },
+    {
+     "id": "e60d74f541bdb4242794",
+     "name": "Map with Liquid Glass controls",
+     "revision": "87ff9cb"
+    },
+    {
+     "id": "04ad2e08540a4928bc88",
+     "name": "Full destination in route details",
+     "revision": "87ff9cb"
+    },
+    {
+     "id": "b7484a9c9f187ca677cf",
+     "name": "One-line destination",
+     "revision": "87ff9cb"
+    },
+    {
+     "id": "d1103ff450000f6d2b88",
+     "name": "Recently Deleted selection",
+     "revision": "87ff9cb"
+    },
+    {
+     "id": "4d1b99b321a8ed70838a",
+     "name": "Scale at 100 feet · Detail",
+     "revision": "87ff9cb"
+    },
+    {
+     "id": "912f8a4f98dbb13e6cb0",
+     "name": "Scale at 100 feet",
+     "revision": "87ff9cb"
+    },
+    {
+     "id": "b1ffd7bc38aa6582e389",
+     "name": "Scale at 2 miles · Detail",
+     "revision": "87ff9cb"
+    },
+    {
+     "id": "56bfdcdbaae94b5791f0",
+     "name": "Scale at 2 miles",
+     "revision": "87ff9cb"
+    }
+   ]
+  }
  ]
 }
