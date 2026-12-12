@@ -29,37 +29,41 @@ async function handle(data){
  let raw;
  try{raw=await decrypt(bytes(config.wrapped),wrap,'site-key')}catch{return 'invalid'}
  const key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
- await session({key,version:config.salt,until:Date.now()+4*60*60*1000});
+ await session({key,version:'archive-'+config.salt,until:Date.now()+4*60*60*1000});
  return 'open'
 }
 self.addEventListener('message',event=>{
  if(!event.source || new URL(event.source.url).origin!==location.origin)return;
  event.waitUntil(handle(event.data).then(result=>event.ports[0]?.postMessage(result)).catch(()=>event.ports[0]?.postMessage('error')))
 });
+
+const archivePath=p=>p==='/archive'||p.startsWith('/archive/');
 self.addEventListener('install',event=>event.waitUntil(self.skipWaiting()));
-self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
-const types={html:'text/html;charset=utf-8',css:'text/css',js:'text/javascript',svg:'image/svg+xml',json:'application/json',txt:'text/plain;charset=utf-8',ttf:'font/ttf',png:'image/png',webp:'image/webp',ipa:'application/octet-stream'};
-async function openFile(req,p){
+self.addEventListener('activate',event=>event.waitUntil((async()=>{
+ // Older clients may still be on a response from the retired site-wide gate.
+ const existing=await self.clients.matchAll({type:'window'});
+ await self.clients.claim();
+ await Promise.allSettled(existing.filter(c=>!archivePath(new URL(c.url).pathname)).map(c=>c.navigate(c.url)));
+})()));
+const types={html:'text/html;charset=utf-8',css:'text/css',js:'text/javascript',json:'application/json',webp:'image/webp'};
+async function openArchive(req,url){
+ let p=url.pathname;
+ if(p==='/archive')return Response.redirect(location.origin+'/archive/'+url.search);
+ if(p==='/archive/')p+='index.html';
  const auth=await session();
- if(!auth||auth.version!==config.salt||auth.until<=Date.now()){
+ if(!auth||auth.version!=='archive-'+config.salt||auth.until<=Date.now()){
   if(auth)await session(null);
-  return req.mode==='navigate'?fetch('/index.html',{cache:'no-store'}):new Response('Locked',{status:401});
+  return req.mode==='navigate'?fetch('/archive/',{cache:'no-store'}):new Response('Locked',{status:401});
  }
- if(p==='/archive')return Response.redirect(location.origin+'/archive/'+new URL(req.url).search);
- if(p.endsWith('/'))p+='index.html';
- if(['/guide','/licenses','/privacy','/index'].includes(p))p+='.html';
- const response=await fetch('/sealed'+p+'.bin');
- if(!response.ok){
-  if(req.mode==='navigate'&&p!=='/404.html')return openFile(req,'/404.html');
-  return new Response(null,{status:404})
- }
- const headers={'Content-Type':types[p.split('.').pop()]||'application/octet-stream','Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer'};
- if(p.endsWith('.ipa'))headers['Content-Disposition']='attachment; filename="Elsepin-2.6.1.ipa"';
+ if(!/^\/archive\/(index\.html|archive\.(css|js)|session\.js|catalog\.json|media\/[a-f0-9]{20}(-thumb)?\.webp)$/.test(p))return new Response(null,{status:404});
+ const response=await fetch('/sealed'+p+'.bin',{cache:p.endsWith('catalog.json')?'no-cache':'default'});
+ if(!response.ok)return new Response(null,{status:response.status});
+ const headers={'Content-Type':types[p.split('.').pop()],'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer'};
  const payload=await decrypt(new Uint8Array(await response.arrayBuffer()),auth.key,p);
- return new Response(payload,{headers,status:p==='/404.html'?404:200})
+ return new Response(payload,{headers})
 }
 self.addEventListener('fetch',event=>{
  const url=new URL(event.request.url);
- if(url.origin!==location.origin||event.request.method!=='GET'||url.pathname.startsWith('/sealed/')||['/prism.png','/unlock.js','/gate-worker.js','/healthz','/robots.txt'].includes(url.pathname))return;
- event.respondWith(openFile(event.request,url.pathname).catch(()=>new Response('Unable to load this file. Reload to try again.',{status:503})));
+ if(url.origin!==location.origin||event.request.method!=='GET'||!archivePath(url.pathname))return;
+ event.respondWith(openArchive(event.request,url).catch(()=>new Response('Unable to load the archive. Reload to try again.',{status:503})));
 });

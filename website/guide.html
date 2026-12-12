@@ -1,12 +1,113 @@
-<!doctype html><html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#080809"><link rel="icon" href="/prism.png">
-<title>Private access · Elsepin</title>
-<style>
-*{box-sizing:border-box}body{color-scheme:dark;background:#080809;color:#fafafa;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0;min-height:100svh;display:grid;place-items:center;padding:26px}
-main{width:min(100%,352px);text-align:center}img{display:block;margin:auto;border-radius:23%;height:68px;width:68px}h1{font-size:38px;letter-spacing:-2px;line-height:1.15;margin:16px 0 10px;font-weight:650}p{color:#b9b7c0;margin:0 0 27px}input,button{width:100%;font:inherit;border-radius:16px;padding:14px 18px;border:1px solid #303034;background:#18181b;color:white;outline-offset:4px;min-height:54px}button{margin-top:12px;background:#f8f8fc;color:#151419;border:0;font-weight:650;cursor:pointer}button:disabled{opacity:.6}button:hover{background:#e8ddff}input:focus-visible,button:focus-visible{outline:2px solid #cdb1ff}#status{font-size:14px;min-height:2.8em;color:#ffc2c5;margin:12px 0 0}input::placeholder{color:#afacb4}
-</style></head><body><main>
-<img src="/prism.png" alt=""><h1>elsepin</h1><p>Enter the password to continue.</p>
-<form id="unlock" method="post"><input type="password" autocomplete="current-password" required aria-label="Website password" placeholder="Password" autocapitalize="off" spellcheck="false"><button disabled>Continue</button></form>
-<p id="status" role="status"></p><noscript>Enable JavaScript to open Elsepin.</noscript>
-</main><script src="/unlock.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#070707">
+  <title>Setup guide — Elsepin</title>
+  <meta name="description" content="Install Elsepin on your iPhone, pair it, and check your connection before using a pin or route.">
+  <link rel="icon" type="image/png" href="assets/prism.png" data-site-icon>
+  <link rel="apple-touch-icon" href="assets/prism.png" data-site-icon>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="site-icon.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body class="document-page">
+<a tabindex="0" class="skip" href="#main">Skip to content</a>
+<header class="site-header shell">
+  <a tabindex="0" class="wordmark" href="index.html" aria-label="Elsepin home"><img data-site-icon src="assets/prism.png" width="38" height="38" alt="">elsepin</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu <svg class="icon" aria-hidden="true"><use href="symbols.svg#menu"/></svg></button>
+  <nav id="navigation" aria-label="Main navigation">
+    <a tabindex="0" href="index.html#experience">Inside the app</a>
+    <a tabindex="0" href="index.html#studio">Appearance</a>
+    <a tabindex="0" href="index.html#pricing">Pricing</a>
+    <a tabindex="0" href="archive/">Archive</a>
+    <a tabindex="0" class="nav-cta" href="guide.html" aria-current="page">Setup guide <svg class="icon" aria-hidden="true"><use href="symbols.svg#arrow"/></svg></a>
+  </nav>
+</header>
+<main id="main" tabindex="-1" class="shell">
+  <header class="document-header">
+    <h1>Set up your <em>iPhone</em></h1>
+    <p class="lead">Install Elsepin, pair your iPhone, and check the connection.</p>
+  </header>
+  <div class="document-layout">
+    <nav class="document-nav" aria-label="On this page">
+      <p>In this guide</p>
+      <a tabindex="0" href="#install">1. Install Elsepin</a>
+      <a tabindex="0" href="#pair">2. Pair your iPhone</a>
+      <a tabindex="0" href="#check-connection">3. Check the connection</a>
+      <a tabindex="0" href="#start">Use a pin or route</a>
+      <a tabindex="0" href="#stop">Stop and reconnect</a>
+      <a tabindex="0" href="#appearance">Appearance and widgets</a>
+      <a tabindex="0" href="#checks">Optional provider checks</a>
+    </nav>
+    <div class="document-body">
+      <section id="install" aria-labelledby="install-title">
+        <h2 id="install-title">1. Install Elsepin</h2>
+        <p>Get the Elsepin IPA from the official release, then sign and install it using one of the options below. Elsepin is free. Signing services can charge separately.</p>
+        <a tabindex="0" class="button pale" download href="/Elsepin-2.6.1.ipa">Get Elsepin 2.6.1 <svg class="icon" aria-hidden="true"><use href="symbols.svg#arrow"/></svg></a>
+        <div class="install-options">
+          <article class="install-option">
+            <h3>On your iPhone</h3>
+            <p>Save the IPA to Files. Open it in the FlareStore app or Web Signer, then follow its sign and install prompts. You’ll need a certificate and provisioning profile for your iPhone.</p>
+            <a tabindex="0" class="text-link" href="https://flarestore.app/guide/ios/">FlareStore guide <svg class="icon" aria-hidden="true"><use href="symbols.svg#external"/></svg></a>
+          </article>
+          <article class="install-option">
+            <h3>On a Mac or PC</h3>
+            <p>Download the same IPA and use a compatible desktop signer, such as Sideloadly. Connect your iPhone and follow the signer’s installation instructions.</p>
+            <a tabindex="0" class="text-link" href="https://sideloadly.io/">Sideloadly instructions <svg class="icon" aria-hidden="true"><use href="symbols.svg#external"/></svg></a>
+          </article>
+        </div>
+        <p class="document-note">For widgets or Live Activities, choose a signing setup that keeps the bundled extension and its required capabilities, including shared App Group access for saved-place widgets.</p>
+      </section>
+      <section id="pair" aria-labelledby="pair-title">
+        <h2 id="pair-title">2. Pair your iPhone</h2>
+        <ol>
+          <li>Join Wi-Fi. Install and connect <a tabindex="0" href="https://apps.apple.com/us/app/localdevvpn/id6755608044">LocalDevVPN</a>.</li>
+          <li>In Elsepin, open Settings → Connection and follow the setup checklist. Allow Local Network access when prompted.</li>
+          <li>On supported iOS 27 versions, choose <strong>Pair on this iPhone</strong> if shown. Follow the Developer Mode and pairing code prompts. Enter your device passcode only in the iPhone’s system prompt.</li>
+        </ol>
+        <details>
+          <summary>Pair with a file</summary>
+          <p>If your iPhone doesn’t offer on-device pairing, create an RPPairing file with idevice_pair on a computer, then import it into Elsepin. SideStore pairing files use a different format. Keep pairing files private.</p>
+        </details>
+      </section>
+      <section id="check-connection" aria-labelledby="connection-title">
+        <h2 id="connection-title">3. Check the connection</h2>
+        <p>In the Elsepin setup checklist, tap <strong>Check connection</strong>. A successful check confirms Elsepin can connect to your iPhone. Keep LocalDevVPN connected while using location controls.</p>
+        <p>If the check fails, reconnect Wi-Fi and LocalDevVPN and try again. The default tunnel address is <code>10.7.0.1</code>.</p>
+      </section>
+      <section id="start" aria-labelledby="start-title">
+        <h2 id="start-title">Use a pin or route</h2>
+        <p>Search for a place or drop a pin. Review the selected spot and tap <strong>Teleport</strong> to change location.</p>
+        <p>To travel a route, choose the start, destination, and any stops in the planner. Review the path and speeds, tap <strong>Show route</strong>, then tap <strong>Start route</strong> on the map. Review any fallback notice for cycling and e-bike routes.</p>
+      </section>
+      <section id="stop" aria-labelledby="stop-title">
+        <h2 id="stop-title">Stop and reconnect</h2>
+        <p><strong>Pause</strong> holds your place on a route. <strong>Stop spoofing</strong> requests a return to your real location. Wait for confirmation and check your location in another app, which may take time to refresh.</p>
+        <p>If Elsepin can’t clear the location, connect to Wi-Fi, reconnect LocalDevVPN, and retry. Another device’s Wi-Fi hotspot can also work. Force-quitting Elsepin doesn’t confirm that it cleared.</p>
+      </section>
+      <section id="appearance" aria-labelledby="appearance-title">
+        <h2 id="appearance-title">Appearance and widgets</h2>
+        <p>Open <strong>Settings → Appearance</strong> in Elsepin to select a theme and customize the app icon. You can try combinations in the <a tabindex="0" href="index.html#studio">Appearance studio</a> first.</p>
+        <p>Saved-place widgets prepare a location in Elsepin. Starting a location change still takes a confirmation in the app.</p>
+      </section>
+      <section id="checks" aria-labelledby="checks-title">
+        <h2 id="checks-title">Optional provider checks</h2>
+        <p>Provider checks need a separately configured helper and your own account. These checks show the reported location and its age. Find My Devices and Find My People are separate services, and People support is experimental. Keep pairing files and helper credentials private.</p>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="site-footer shell">
+  <div><a tabindex="0" class="wordmark" href="index.html" aria-label="Elsepin home"><img data-site-icon src="assets/prism.png" width="38" height="38" alt="">elsepin</a><p>Location simulation for iPhone.</p></div>
+  <nav aria-label="Footer">
+    <a tabindex="0" href="guide.html" aria-current="page">Setup guide</a>
+    <a tabindex="0" href="privacy.html">Website privacy</a>
+    <a tabindex="0" href="licenses.html">Licenses &amp; credits</a>
+  </nav>
+  <small>© 2026 Elsepin. Independent software. No affiliation with Apple or Life360.</small>
+</footer>
+</body>
+</html>

@@ -26,5 +26,5 @@ form.onsubmit=async event=>{
   if(outcome!=='invalid')throw new Error();
   msg.textContent='Incorrect password. Try again.';
  }catch{msg.textContent='Couldn’t open the site. Reload and try again.'}
- button.disabled=false;button.textContent='Continue';input.focus()
+ button.disabled=false;button.textContent='Open archive';input.focus()
 }
